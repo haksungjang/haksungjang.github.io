@@ -36,7 +36,7 @@
     "autoprefixer": "^10.7.0",
     "hugo-extended": "0.170.1",
     "postcss-cli": "^11.0.0",
-    "rtlcss": "^4.3.0"
+    "rtlcss": "^4.4.0"
   },
   "optionalDependencies": {
     "npm-check-updates": "^23.1.1"
