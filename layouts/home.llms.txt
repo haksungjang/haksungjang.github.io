@@ -1,31 +1,20 @@
-{{ $homeMarkdownURL := .Site.Home.Permalink -}}
-{{ with .Site.Home.OutputFormats.Get "markdown" -}}
-  {{ $homeMarkdownURL = .Permalink -}}
+{{ $rootPage := partialCached "td/root-page.html" .Site -}}
+{{ $rootPageURL := $rootPage.Permalink -}}
+{{ with $rootPage.OutputFormats.Get "markdown" -}}
+  {{ $rootPageURL = .Permalink -}}
 {{ end -}}
 
 # {{ .Site.Title -}}
 
-{{ with .Description | strings.TrimSpace }}
+{{ with (or $rootPage.Description .Site.Home.Description) | strings.TrimSpace }}
 
 > {{ replace . "\n" "\n> " -}}
 
-{{ end -}}
-
-{{/* Main content ------------------------------------------------------- */}}
+{{ end }}
 
 ## Site index
 
-- [Home page]( {{- $homeMarkdownURL -}} )
-{{ with .Site.GetPage "AGENTS.md" -}}
-  {{ with .Permalink -}}
-    {{ $url := . -}}
-    {{ if hasSuffix $url "/" -}}
-      {{ $url = add $url "index.md" -}}
-    {{ end -}}
-    - [AGENTS.md]( {{- $url -}} ) {{- "\n" -}}
-  {{- end -}}
-{{ end -}}
-
+- [Home page]( {{- $rootPageURL -}} )
 {{ range .Site.Menus.main -}}
   {{ $url := "" -}}
   {{ $description := "" -}}
@@ -41,9 +30,7 @@
   - [{{ .Name }}]({{ $url }}){{ with $description }}: {{ . }}{{ end }} {{- "\n" -}}
 {{ end -}}
 
-{{/* Doc Sections ------------------------------------------------------ */ -}}
-
-{{ with .Site.GetPage "docs" -}}
+{{ with .Site.GetPage "/docs" -}}
   {{- if .Sections -}}
     {{ "\n" -}}
 
@@ -99,7 +86,6 @@
 {{ end -}}
 
 {{/* Multilingual sites ------------------------------------------------------- */ -}}
-
 {{ with hugo.Sites -}}
   {{ "\n" -}}
 
@@ -107,11 +93,16 @@
 
   {{- "\n\n" -}}
   {{ range . -}}
-    {{ $home := .Home -}}
-    {{ $url := $home.Permalink -}}
-    {{ with $home.OutputFormats.Get "markdown" -}}
+    {{/* Another site than the rendering one, so the call is keyed by it. Hugo
+      hashes a Site by its language, so two sites of one language (the site
+      matrix's version and role dimensions) would share an entry; a Hugo issue
+      for a complete key is planned. */ -}}
+    {{ $site := . -}}
+    {{ $localeRootPage := partialCached "td/root-page.html" $site $site -}}
+    {{ $url := $localeRootPage.Permalink -}}
+    {{ with $localeRootPage.OutputFormats.Get "markdown" -}}
       {{ $url = .Permalink -}}
     {{ end -}}
-    - [{{ $home.Language.LanguageName }}]({{ $url }}) {{- "\n" -}}
+    - [{{ $localeRootPage.Language.Label }}]({{ $url }}) {{- "\n" -}}
   {{ end -}}
 {{ end -}}

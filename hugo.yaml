@@ -40,7 +40,6 @@ permalinks:
 # Image processing configuration.
 imaging:
   resampleFilter: CatmullRom
-  quality: 75
   anchor: smart
 
 # Language configuration
@@ -125,20 +124,18 @@ params:
   bing_site_verification: "1119074DA0B972AAF7594CDA2BD17360"
   # bing_site_verification: ""
 
-  # Enable Mermaid diagram rendering for fenced ```mermaid code blocks.
+  # Docsy 0.18 부터 Mermaid 는 플러그인이다. 설정은 params.docsy.plugins.mermaid 의
+  # options(JSON 문자열)에 두고, 버전은 테마 기본 고정값을 따른다.
   # fontSize/themeVariables는 좁은 폭에서 한글 가독성을 위해 키운 값.
-  mermaid:
-    enable: true
-    theme: default
-    config:
-      themeVariables:
-        fontSize: "18px"
-      flowchart:
-        useMaxWidth: true
-        htmlLabels: true
-        curve: basis
-      timeline:
-        useMaxWidth: true
+  docsy:
+    plugins:
+      mermaid:
+        enable: true
+        options: >-
+          {"theme": "default",
+          "themeVariables": {"fontSize": "18px"},
+          "flowchart": {"useMaxWidth": true, "htmlLabels": true, "curve": "basis"},
+          "timeline": {"useMaxWidth": true}}
 
   taxonomy:
     # set taxonomyCloud = [] to hide taxonomy clouds
@@ -268,7 +265,7 @@ module:
   # workspace: docsy.work
   hugoVersion:
     extended: true
-    min: 0.110.0
+    min: 0.160.1
   imports:
-    - path: github.com/google/docsy
+    - path: github.com/docsy/docsy/theme
       disable: false
