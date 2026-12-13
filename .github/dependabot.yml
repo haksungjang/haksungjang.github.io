@@ -7,6 +7,11 @@ updates:
       interval: "daily"
       time: "20:00"
     open-pull-requests-limit: 10
+    # Hugo 0.170.0 부터 Docsy v0.15.0 의 CSS 빌드가 실패한다(Dart Sass 필요, 중첩 @import 거부).
+    # Docsy 를 올리기 전까지 0.169.x 에 머문다.
+    ignore:
+      - dependency-name: "hugo-extended"
+        versions: [">=0.170.0"]
 
   # 2. Go 모듈 (Docsy 테마 등)
   - package-ecosystem: "gomod"
