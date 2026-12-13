@@ -1,6 +1,6 @@
 # SPDX 3.0 소개와 기업 도입 전략
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

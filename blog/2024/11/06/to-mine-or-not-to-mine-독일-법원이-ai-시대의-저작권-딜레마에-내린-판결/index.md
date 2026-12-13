@@ -1,6 +1,6 @@
 # To Mine or Not To Mine: 독일 법원이 AI 시대의 저작권 딜레마에 내린 판결
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

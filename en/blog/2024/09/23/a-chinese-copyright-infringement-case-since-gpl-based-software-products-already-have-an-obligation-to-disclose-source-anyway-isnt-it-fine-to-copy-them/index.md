@@ -1,6 +1,6 @@
 # A Chinese Copyright Infringement Case: "Since GPL-Based Software Products Already Have an Obligation to Disclose Source Anyway, Isn't It Fine to Copy Them?"
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

@@ -1,6 +1,6 @@
 # 또 다시 Elasticsearch 라이선스 변경, 기업의 대응 방안은?
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

@@ -1,6 +1,6 @@
 # 2. 오픈소스 컴플라이언스 프로세스 (샘플)
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

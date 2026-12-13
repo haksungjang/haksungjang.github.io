@@ -1,6 +1,6 @@
 # 오픈소스 프로세스
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

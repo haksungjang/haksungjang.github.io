@@ -4,7 +4,7 @@
 
 ---
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 
@@ -53,7 +53,7 @@ Nevertheless, in 2005 the FSF recognized the need to revise the license to addre
 <!-- ![gplv3](./featured_gplv3.png) -->
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 310px">
-<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/featured_gplv3_hu_b19b90c5f3bdf8c7.png" width="300" height="149">
+<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/featured_gplv3_hu_2abe94db2ef9b78b.png" width="300" height="149">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -96,7 +96,7 @@ solely because modification has been made.”
 <!-- ![installationinformation](./installationinformation.jpg) -->
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 610px">
-<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/installationinformation_hu_3265d6769f0a6899.jpg" width="600" height="493">
+<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/installationinformation_hu_b56428b63604e7d5.jpg" width="600" height="493">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -123,7 +123,7 @@ Around 2006, when GPLv3, the new version of the GPL, was proposed, the FSF expre
 
 <!-- ![tivo](./tivo.jpeg) -->
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 460px">
-<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/tivo_hu_bd6ec548470434af.jpeg" width="450" height="392">
+<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/tivo_hu_f9854c0ce3fd9902.jpeg" width="450" height="392">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -148,7 +148,7 @@ Accordingly, in 2006 the FSF considered the inability to reinstall a modified ve
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i>“A <b>tyrant</b> is a malicious device that refuses to allow users to install a different operating system or a modified operating system. These devices have measures to block execution of anything other than the ‘approved’ system versions.”</i>[^17]
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 310px">
-<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/rms_hu_3fb0372c6fc5854c.jpeg" width="300" height="333">
+<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/rms_hu_cdf01b06d99a8cc5.jpeg" width="300" height="333">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -181,7 +181,7 @@ Although the FSF had long opposed the practice of 'Tivoization' (preventing the 
 This difference (between GPLv3, which prohibits 'Tivoization', and GPLv2, which permits it) was the decisive reason why Linus Torvalds, the author of the Linux kernel, decided not to change the license to GPLv3 and to keep it 'GPLv2 only'. 
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 460px">
-<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/torvalds_hu_44134ce259034e1.jpeg" width="450" height="338">
+<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/torvalds_hu_e3756ad3153bf70f.jpeg" width="450" height="338">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -312,7 +312,7 @@ compilation and installation of the executable.”
 ~~~
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 610px">
-<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/sourcecode_hu_e9a87e59036e1d66.jpeg" width="600" height="422">
+<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/sourcecode_hu_d8d27087e6932941.jpeg" width="600" height="422">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -368,7 +368,7 @@ Installation Information.”
 ~~~
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 610px">
-<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/userproduct_hu_6fb58d7fd9850805.jpeg" width="600" height="591">
+<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/userproduct_hu_1952b02dd33d6398.jpeg" width="600" height="591">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 

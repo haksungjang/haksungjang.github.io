@@ -1,6 +1,6 @@
 # 기업의 효과적인 오픈소스 관리 방안 (2) OpenChain Korea Work Group
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

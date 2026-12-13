@@ -1,6 +1,6 @@
 # 1. 오픈소스 보안, 왜 중요한가?
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

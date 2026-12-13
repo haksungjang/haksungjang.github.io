@@ -1,6 +1,6 @@
 # 2. ISO/IEC 18974의 주요 요구사항
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

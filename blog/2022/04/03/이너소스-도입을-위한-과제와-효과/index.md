@@ -1,6 +1,6 @@
 # 이너소스 도입을 위한 과제와 효과
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

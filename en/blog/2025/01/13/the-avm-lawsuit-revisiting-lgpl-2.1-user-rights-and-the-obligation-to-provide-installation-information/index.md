@@ -1,6 +1,6 @@
 # The AVM Lawsuit: Revisiting LGPL-2.1 User Rights and the Obligation to Provide Installation Information
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

@@ -1,6 +1,6 @@
 # 3.1 Program Foundation
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

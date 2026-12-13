@@ -1,6 +1,6 @@
 # 2. Open Source Compliance Process (Sample)
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

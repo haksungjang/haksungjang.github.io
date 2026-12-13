@@ -1,6 +1,6 @@
 # 6. ISO/IEC 18974 자체 인증 절차
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

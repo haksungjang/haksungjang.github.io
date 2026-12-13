@@ -1,6 +1,6 @@
 # 4. ISO/IEC 5230과의 비교 및 통합
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

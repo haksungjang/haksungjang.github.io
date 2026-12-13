@@ -1,6 +1,6 @@
 # Key Points of the EU's Three Major Digital Regulations That Korean Software Companies Need to Know
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

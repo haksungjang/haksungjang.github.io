@@ -1,6 +1,6 @@
 # AVM 소송: LGPL-2.1 사용자 권리와 설치정보 제공 의무의 재조명
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

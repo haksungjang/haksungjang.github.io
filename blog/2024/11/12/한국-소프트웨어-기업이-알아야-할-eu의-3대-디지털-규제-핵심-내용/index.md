@@ -1,6 +1,6 @@
 # 한국 소프트웨어 기업이 알아야 할 EU의 3대 디지털 규제 핵심 내용
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

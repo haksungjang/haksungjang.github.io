@@ -1,6 +1,6 @@
 # 7. Case Studies and Success Strategies
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

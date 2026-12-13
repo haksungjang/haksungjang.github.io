@@ -1,6 +1,6 @@
 # 1. Why Does Open Source Security Matter?
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

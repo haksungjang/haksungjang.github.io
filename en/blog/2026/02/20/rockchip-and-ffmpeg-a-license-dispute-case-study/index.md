@@ -1,6 +1,6 @@
 # Rockchip and FFmpeg: A License Dispute Case Study
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

@@ -1,6 +1,6 @@
 # 7. 사례 연구 및 성공 전략
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

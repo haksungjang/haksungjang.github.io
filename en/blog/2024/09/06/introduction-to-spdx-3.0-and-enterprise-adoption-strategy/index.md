@@ -1,6 +1,6 @@
 # Introduction to SPDX 3.0 and Enterprise Adoption Strategy
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

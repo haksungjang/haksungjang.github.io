@@ -1,6 +1,6 @@
 # 프랑스 법원, 대형 통신사 Orange에게 GPL 위반으로 손해배상 판결
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

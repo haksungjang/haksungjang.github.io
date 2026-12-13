@@ -1,6 +1,6 @@
 # To Mine or Not To Mine: A German Court's Ruling on the Copyright Dilemma of the AI Era
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

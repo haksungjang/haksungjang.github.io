@@ -1,6 +1,6 @@
 # 2. Key Requirements of ISO/IEC 18974
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

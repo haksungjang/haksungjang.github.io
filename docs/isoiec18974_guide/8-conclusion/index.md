@@ -1,6 +1,6 @@
 # 8. 결론 및 향후 전망
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

@@ -1,6 +1,6 @@
 # French Court Orders Major Telecom Orange to Pay Damages for GPL Violation
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

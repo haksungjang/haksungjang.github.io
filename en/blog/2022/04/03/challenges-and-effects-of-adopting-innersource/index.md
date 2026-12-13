@@ -1,6 +1,6 @@
 # Challenges and Effects of Adopting InnerSource
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

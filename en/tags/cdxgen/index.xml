@@ -2,7 +2,7 @@
 vulnerability matching, and lifecycle management are split across different tools, and the
 common conclusion of recent tool comparison analyses is that no single tool covers all three
 areas completely. It is more accurate to think of it as assembling a pipeline from a combination
-of tools.</p><h2 id="the-division-of-labor-among-generation-management-and-scanning">The Division of Labor Among Generation, Management, and Scanning</h2><p><img src="/docs/sbom_guide/5-tools/tool-roles-en_hu_62b2eb885d618543.png" width="1200" height="462" alt="Three categories of SBOM tools — generation, management, and matching — divide roles, with management and matching exchanging data on every new vulnerability" loading="lazy"/><p><strong>Figure 1.</strong> The three roles of SBOM tools<em>(source: compiled from tool comparison analyses,
+of tools.</p><h2 id="the-division-of-labor-among-generation-management-and-scanning">The Division of Labor Among Generation, Management, and Scanning</h2><p><img src="/docs/sbom_guide/5-tools/tool-roles-en_hu_27881cac314f08f4.png" width="1200" height="462" alt="Three categories of SBOM tools — generation, management, and matching — divide roles, with management and matching exchanging data on every new vulnerability" loading="lazy"/><p><strong>Figure 1.</strong> The three roles of SBOM tools<em>(source: compiled from tool comparison analyses,
 2026-01. Retrieved 2026-06-14)</em></p><p>In the generation space, Anchore&rsquo;s Syft is regarded as &ldquo;the dedicated tool that does SBOM
 generation, and only that, best.&rdquo; Its attestation workflow, combined with the signing tool
 cosign, is mature. OWASP CycloneDX&rsquo;s cdxgen is distinguished by broad support for multiple

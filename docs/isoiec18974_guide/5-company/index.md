@@ -1,6 +1,6 @@
 # 5. 조직 특성별 구현 고려사항
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

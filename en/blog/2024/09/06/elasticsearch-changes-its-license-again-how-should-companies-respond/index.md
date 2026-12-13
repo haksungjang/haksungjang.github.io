@@ -1,6 +1,6 @@
 # Elasticsearch Changes Its License Again: How Should Companies Respond?
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

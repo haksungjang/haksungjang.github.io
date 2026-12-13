@@ -1,6 +1,6 @@
 # 5. Implementation Considerations by Organizational Characteristics
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

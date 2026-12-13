@@ -1,6 +1,6 @@
 # 6. ISO/IEC 18974 Self-Certification Process
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

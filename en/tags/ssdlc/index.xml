@@ -3,7 +3,7 @@ more realistic: establish the foundation (Foundational), settle generation and i
 practice (Developing), and mature operations (Scaling). The stage breakdown below is the common
 framework presented by both the US NTIA and India&rsquo;s CERT-In guidelines; the order of activities is
 only illustrative and can be adjusted to fit an organization&rsquo;s security needs, timeline, and
-resources.</p><p><img src="/docs/sbom_guide/4-adoption/adoption-stages-en_hu_2808d106e3874f09.png" width="1200" height="419" alt="A maturity path that expands SBOM adoption through three stages — Foundational, Developing, and Scaling" loading="lazy"/><p><strong>Figure 1.</strong> The three stages of SBOM adoption<em>(source: reconstructed from NTIA 2021 and CERT-In
+resources.</p><p><img src="/docs/sbom_guide/4-adoption/adoption-stages-en_hu_389aab1610f510f4.png" width="1200" height="419" alt="A maturity path that expands SBOM adoption through three stages — Foundational, Developing, and Scaling" loading="lazy"/><p><strong>Figure 1.</strong> The three stages of SBOM adoption<em>(source: reconstructed from NTIA 2021 and CERT-In
 technical guidelines; collected June 14, 2026)</em></p><h2 id="stage-1-building-the-foundation">Stage 1: Building the Foundation</h2><p>The first SBOM an organization encounters is usually one received from a supplier during
 procurement. The purpose of this stage is to establish how the organization handles SBOM in the
 first place.</p><ul><li><strong>Identify critical assets and establish a plan</strong>: Develop a plan that defines roles and

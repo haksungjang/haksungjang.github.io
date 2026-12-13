@@ -1,6 +1,6 @@
 # 오픈소스 정책
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

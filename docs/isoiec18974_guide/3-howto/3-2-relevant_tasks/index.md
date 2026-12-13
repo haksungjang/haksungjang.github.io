@@ -1,6 +1,6 @@
 # 3.2 Relevant Tasks Defined and Supported
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

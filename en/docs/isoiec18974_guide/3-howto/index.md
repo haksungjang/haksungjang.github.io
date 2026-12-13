@@ -1,6 +1,6 @@
 # 3. How to Implement ISO/IEC 18974
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

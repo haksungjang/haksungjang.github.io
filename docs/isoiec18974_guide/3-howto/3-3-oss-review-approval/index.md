@@ -1,6 +1,6 @@
 # 3.3 Open Source Software Content Review and Approval
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 

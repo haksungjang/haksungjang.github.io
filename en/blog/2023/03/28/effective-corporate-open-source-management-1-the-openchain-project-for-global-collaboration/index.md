@@ -1,6 +1,6 @@
 # Effective Corporate Open Source Management (1): The OpenChain Project for Global Collaboration
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

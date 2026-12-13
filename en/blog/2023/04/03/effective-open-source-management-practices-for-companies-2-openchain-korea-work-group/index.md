@@ -1,6 +1,6 @@
 # Effective Open Source Management Practices for Companies (2): OpenChain Korea Work Group
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/en/llms.txt)
 
 ---
 

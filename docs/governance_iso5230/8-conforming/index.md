@@ -1,6 +1,6 @@
 # 8. 준수 선언
 
-LLMS index: [llms.txt](/llms.txt)
+Site [llms.txt](/llms.txt)
 
 ---
 
