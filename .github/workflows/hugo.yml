@@ -42,19 +42,6 @@ jobs:
           curl -fsSL https://raw.githubusercontent.com/wjdp/htmltest/master/godownloader.sh | bash -s -- -b "$PWD/bin" v0.17.0
           echo "$PWD/bin" >> "$GITHUB_PATH"
 
-      # Hugo 0.170.0 부터 Docsy 의 CSS 를 만들 때 Dart Sass 실행 파일이 PATH 에 있어야 한다
-      # (없으면 "no Dart Sass binary found" 로 빌드가 실패한다). 버전과 sha256 해시를 고정해 받는다.
-      - name: Install Dart Sass
-        env:
-          DART_SASS_VERSION: 1.108.2
-          DART_SASS_SHA256: 32d2eb5b83cbc180fce9657ff3c57401a9006c59eccfe0bfdde0aa755a66d42f
-        run: |
-          curl -fsSL -o dart-sass.tar.gz "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz"
-          echo "${DART_SASS_SHA256}  dart-sass.tar.gz" | sha256sum -c -
-          tar -xzf dart-sass.tar.gz -C "$RUNNER_TEMP"
-          rm dart-sass.tar.gz
-          echo "$RUNNER_TEMP/dart-sass" >> "$GITHUB_PATH"
-
       - name: Build with Hugo
         # peaceiris/actions-hugo로 전역 Hugo를 따로 설치하지 않는다. npm ci가
         # package.json에 고정된 hugo-extended 버전을 node_modules/.bin/hugo에
