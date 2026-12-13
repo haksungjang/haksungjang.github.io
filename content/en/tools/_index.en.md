@@ -38,12 +38,12 @@ Click a card to go to its GitHub repository or page.
     <p class="tool-card__desc">Generate open source notices (OSS Notice) from SBOM documents (SPDX, CycloneDX, Excel) to HTML, Text, Markdown, or PDF. Offline, type-safe Python core with CLI, local API, and an installable desktop app.</p>
     <div class="tool-card__meta">github.com/sktelecom/onot</div>
   </a>
-  <a class="tool-card" href="/tools/sca-benchmark/">
+  <a class="tool-card" href="https://sca-bench.github.io/">
     <div class="tool-card__head">
-      <img class="tool-card__logo" src="/img/tools/sca-benchmark.svg" alt="SCA Benchmark logo" width="44" height="44" loading="lazy">
-      <h2 class="tool-card__title">SCA Benchmark</h2>
+      <img class="tool-card__logo" src="/img/tools/sca-benchmark.svg" alt="SCA Bench logo" width="44" height="44" loading="lazy">
+      <h2 class="tool-card__title">SCA Bench</h2>
     </div>
-    <p class="tool-card__desc">A leaderboard that measures the accuracy of SCA (software composition analysis) tools against human-curated ground truth. It compares 10 open source tools across dependencies, container images, binaries, file licenses, reachability, AI model files, and SBOM quality. The page is in Korean and discloses that its operator maintains BomLens.</p>
-    <div class="tool-card__meta">Leaderboard, 2026-10 round</div>
+    <p class="tool-card__desc">A leaderboard that measures the accuracy of SCA (software composition analysis) tools against human-curated ground truth. It compares 10 open source tools across dependencies, container images, binaries, file licenses, reachability, AI model files, and SBOM quality. Run by the independent sca-bench organization; the leaderboard discloses that its operator maintains BomLens.</p>
+    <div class="tool-card__meta">sca-bench.github.io, 2026-12 round</div>
   </a>
 </div>
