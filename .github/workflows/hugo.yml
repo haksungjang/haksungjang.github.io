@@ -28,7 +28,9 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v6
         with:
-          node-version: '22'
+          # Docsy 0.18 이 지원하는 Node LTS 24. Dart Sass(sass-embedded)는 npm ci 로 설치되고
+          # npm 스크립트 안에서 node_modules/.bin 이 PATH 에 들어가 Hugo 가 찾는다.
+          node-version: '24'
           cache: 'npm'
           cache-dependency-path: '**/package-lock.json'
 

@@ -8,9 +8,9 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-{{- /* 커스텀 SVG favicon — "H" 모노그램. 우선순위가 높아 데스크톱 탭 아이콘이 된다.
-   apple-touch/android PNG는 Docsy 기본(favicons partial)이 폴백으로 유지된다. */ -}}
-<link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
+{{- /* 파비콘은 Docsy 0.16 부터 favicons partial 이 static/ 의 favicon.ico, favicon.svg,
+   favicon-NxN.png, apple-touch-icon.png 를 찾아 자동으로 링크한다. 래스터 파일은
+   static/favicon.svg 를 Docsy 의 gen-favicons 로 변환해 만들었다. */ -}}
 
 {{- /* ---------- SEO: 검색엔진 소유 확인 + canonical + JSON-LD ---------- */ -}}
 {{ with site.Params.naver_site_verification }}<meta name="naver-site-verification" content="{{ . }}">{{ end }}
@@ -25,7 +25,7 @@
 {{- end }}
 {{- /* x-default는 defaultContentLanguage(ko)판으로 고정한다.
    site.Home은 현재 언어의 홈이라 영어 페이지에서 영어를 가리키게 되므로 쓰지 않는다. */ -}}
-{{- with index (where .AllTranslations "Language.Lang" "ko") 0 }}
+{{- with index (where .AllTranslations "Language.Name" "ko") 0 }}
 <link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
 {{- end }}
 {{- end }}

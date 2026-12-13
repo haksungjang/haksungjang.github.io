@@ -5,3 +5,4 @@ node_modules/
 tech-doc-hugo
 tmp/
 .hugo_build.lock
+packages/hugoautogen/hugo_packagemeta.json

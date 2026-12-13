@@ -7,11 +7,16 @@ updates:
       interval: "daily"
       time: "20:00"
     open-pull-requests-limit: 10
-    # Hugo 0.170.0 부터 Docsy v0.15.0 의 CSS 빌드가 실패한다(Dart Sass 필요, 중첩 @import 거부).
-    # Docsy 를 올리기 전까지 0.169.x 에 머문다.
+    # hugo-extended 는 Docsy 가 검증한 판(Docsy 0.18.1 기준 0.166.0)에 고정한다.
+    # Hugo 0.x 의 마이너 판은 기능 출시라 Docsy 빌드를 깨뜨릴 수 있으므로, Docsy 를
+    # 올릴 때 그 릴리스 안내가 지정한 판으로 함께 올린다. 패치 판은 그대로 받는다.
     ignore:
       - dependency-name: "hugo-extended"
-        versions: [">=0.170.0"]
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+      # packages/hugoautogen 의 Bootstrap 과 Font Awesome 은 Docsy 테마가 정한 판을
+      # `hugo mod npm pack` 이 써 넣는 것이라 따로 올리지 않는다.
+      - dependency-name: "bootstrap"
+      - dependency-name: "@fortawesome/fontawesome-free"
 
   # 2. Go 모듈 (Docsy 테마 등)
   - package-ecosystem: "gomod"

@@ -1,8 +1,8 @@
 {{/* Docsy 원본 오버라이드: fa-solid fa-rss를 인라인 SVG로 교체 (Font Awesome 웹폰트 제거 목적, layouts/_partials/icon-svg.html 참고) */ -}}
 <!doctype html>
 <html itemscope itemtype="http://schema.org/WebPage"
-    {{- with .Site.Language.LanguageDirection }} dir="{{ . }}" {{- end -}}
-    {{ with .Site.Language.Lang }} lang="{{ . }}" {{- end }} {{/**/ -}}
+    {{- with .Site.Language.Direction }} dir="{{ . }}" {{- end -}}
+    {{ with .Site.Language.Name }} lang="{{ . }}" {{- end }} {{/**/ -}}
     class="no-js"
     {{- $darkMode := partialCached "dark-mode-config.html" "dark-mode-global" -}}
     {{- if $darkMode.enable }} data-theme-init{{ end }}>
@@ -10,6 +10,7 @@
     {{ partial "head.html" . }}
   </head>
   <body class="td-{{ .Kind }} td-blog {{- with .Page.Params.body_class }} {{ . }}{{ end }}">
+    {{ partial "llms-directive.html" . -}}
     <a class="visually-hidden-focusable" href="#main-content">{{ T "ui_skip_to_main_content" }}</a>
     <header>
       {{ partial "navbar.html" . }}
