@@ -160,7 +160,7 @@ As of 2024, buyers or organizations that mandatorily require third-party certifi
 
 In addition, detailed self-certification methods can be found in the following slides:
 
-* [OpenChain Korea 9th Meeting - How to Self Certify](https://openchain-project.github.io/OpenChain-KWG/meeting/9th/OpenChain_Korea_20210311_howto.pptx)
+* [OpenChain Korea 9th Meeting - How to Self Certify](https://web.archive.org/web/20250221133954/https://openchain-project.github.io/OpenChain-KWG/meeting/9th/OpenChain_Korea_20210311_howto.pptx)
 
 
 

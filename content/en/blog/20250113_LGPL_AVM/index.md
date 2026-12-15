@@ -36,7 +36,7 @@ Sebastian Steck이라는 독일의 소프트웨어 개발자가 2021년 5월 AVM
 
 ### 배경
 
-독일의 소프트웨어 개발자 Sebastian Steck은 2021년 5월, AVM사의 인기 제품인 [Fritz!Box 4020](https://en.avm.de/products/fritzbox/fritzbox-4020/) 라우터를 구입했습니다. Steck은 이 라우터의 펌웨어에 사용된 소스 코드를 요청했는데, 여기서 문제가 발생했습니다. AVM이 제공한 소스 코드로는 라우터에 수정된 소프트웨어를 다시 설치할 수 없었던 것입니다.
+독일의 소프트웨어 개발자 Sebastian Steck은 2021년 5월, AVM사의 인기 제품인 [Fritz!Box 4020](https://web.archive.org/web/20211202161608/https://en.avm.de/products/fritzbox/fritzbox-4020/) 라우터를 구입했습니다. Steck은 이 라우터의 펌웨어에 사용된 소스 코드를 요청했는데, 여기서 문제가 발생했습니다. AVM이 제공한 소스 코드로는 라우터에 수정된 소프트웨어를 다시 설치할 수 없었던 것입니다.
 
 
 ### 소송의 법적 근거

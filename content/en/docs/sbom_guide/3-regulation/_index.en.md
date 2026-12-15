@@ -65,5 +65,5 @@ The White House (2021). *Executive Order 14028 — Improving the Nation's Cybers
 26633.
 <https://www.federalregister.gov/documents/2021/05/17/2021-10460/improving-the-nations-cybersecurity>.
 OMB (2022). *M-22-18*.
-<https://www.whitehouse.gov/wp-content/uploads/2022/09/M-22-18.pdf>. CISA SBOM Resource Hub
+<https://bidenwhitehouse.archives.gov/wp-content/uploads/2022/09/M-22-18.pdf>. CISA SBOM Resource Hub
 <https://www.cisa.gov/sbom>. (all accessed: June 14, 2026)

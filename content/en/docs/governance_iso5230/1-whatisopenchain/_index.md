@@ -171,7 +171,7 @@ OpenChain 프로젝트는 자체 인증 방식을 권장한다. 참고로, OpenC
 
 또한, 자세한 자체 인증 방법은 다음 슬라이드를 참고할 수 있다. 
 
-* [https://openchain-project.github.io/OpenChain-KWG/meeting/9th/OpenChain_Korea_20210311_howto.pptx](https://openchain-project.github.io/OpenChain-KWG/meeting/9th/OpenChain_Korea_20210311_howto.pptx)
+* [https://openchain-project.github.io/OpenChain-KWG/meeting/9th/OpenChain_Korea_20210311_howto.pptx](https://web.archive.org/web/20250221133954/https://openchain-project.github.io/OpenChain-KWG/meeting/9th/OpenChain_Korea_20210311_howto.pptx)
 
 
 ## OpenChain Resources

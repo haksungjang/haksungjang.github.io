@@ -32,7 +32,7 @@ Key features:
 
 FOSSology is free for enterprises to use and receives continuous improvement and support from the open source community.
 
-For how to install and use FOSSology, refer to the [FOSSology guide](https://openchain-project.github.io/OpenChain-KWG/guide/governance_iso5230/appendix/3-tools/fossology/).
+For how to install and use FOSSology, refer to the [FOSSology guide](https://korea-wg.openchainproject.org/guide/archive/governance_iso5230/appendix/3-tools/fossology/).
 
 ### (2) SCANOSS
 
@@ -115,7 +115,7 @@ Key features:
 
 
 
-For how to install and use SW360, see the [SW360 guide](https://openchain-project.github.io/OpenChain-KWG/guide/governance_iso5230/appendix/3-tools/sw360/).
+For how to install and use SW360, see the [SW360 guide](https://korea-wg.openchainproject.org/guide/archive/governance_iso5230/appendix/3-tools/sw360/).
 
 ### (2) FOSSLight
 
@@ -163,11 +163,11 @@ Key features:
 - Viewing security vulnerabilities by project
 - Tracking the impact of newly published vulnerabilities on existing products
 
-For how to manage security vulnerabilities with SW360, refer to the [SW360 guide](https://openchain-project.github.io/OpenChain-KWG/guide/governance_iso5230/appendix/3-tools/sw360/).
+For how to manage security vulnerabilities with SW360, refer to the [SW360 guide](https://korea-wg.openchainproject.org/guide/archive/governance_iso5230/appendix/3-tools/sw360/).
 
 ### (3) FOSSLight
 
-[FOSSLight](https://fosslight.org/ko/) similarly acquires security vulnerability information automatically, automatically checks project information where a security vulnerability has been detected, and provides notifications such as email when necessary.
+[FOSSLight](https://fosslight.org/) similarly acquires security vulnerability information automatically, automatically checks project information where a security vulnerability has been detected, and provides notifications such as email when necessary.
 
 
 Using these tools, an enterprise can effectively manage open source security vulnerabilities while meeting the requirements of ISO/IEC 18974.

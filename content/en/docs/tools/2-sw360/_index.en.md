@@ -44,7 +44,7 @@ SW360 offers the following installation methods. Users can choose one of them fo
 1. Can be deployed via Docker. : https://github.com/eclipse-sw360/sw360/blob/main/README_DOCKER.md
 2. Can install SW360's components individually. : [https://github.com/eclipse/sw360](https://github.com/eclipse/sw360)
 3. Vagrant-based \([https://www.vagrantup.com/](https://www.vagrantup.com/)\) installation: Vagrant is a tool for managing virtualized instances, and sw360vagrant provides an environment for deploying SW360 all at once. : [https://github.com/sw360/sw360vagrant](https://github.com/sw360/sw360vagrant)
-   - The Vagrant-based installation guide can be found [here](https://openchain-project.github.io/OpenChain-KWG/guide/nipa_openchain/appendix/3-tools/sw360/#%EC%84%A4%EC%B9%98). (Note: because the code has changed since the guide was written, it may not work correctly.)
+   - The Vagrant-based installation guide can be found [here](https://korea-wg.openchainproject.org/en/guide/archive/nipa_openchain/appendix/3-tools/sw360/#%EC%84%A4%EC%B9%98). (Note: because the code has changed since the guide was written, it may not work correctly.)
 
 This guide introduces the method of deploying with `Docker`. For details, refer to the README. : https://github.com/eclipse-sw360/sw360/blob/main/README_DOCKER.md
 

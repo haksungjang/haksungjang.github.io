@@ -13,7 +13,7 @@ resources:
     byline: ""
 ---
 
-This post is based on JBB Rechtsanwält:innen's blog post "To Mine or Not To Mine" ([https://jbb.de/to-mine-or-not-to-mine/](https://jbb.de/to-mine-or-not-to-mine/)) and is published to explain a recent German court ruling on text and data mining (TDM) and to share related knowledge.
+This post is based on JBB Rechtsanwält:innen's blog post "To Mine or Not To Mine" ([https://jbb.de/to-mine-or-not-to-mine/](https://web.archive.org/web/20251116053320/https://jbb.de/to-mine-or-not-to-mine/)) and is published to explain a recent German court ruling on text and data mining (TDM) and to share related knowledge.
 
 > Please note that I am not a legal professional, and this content cannot serve as a legal basis. For specific situations related to license and legal issues, please be sure to seek advice from a legal professional.
 

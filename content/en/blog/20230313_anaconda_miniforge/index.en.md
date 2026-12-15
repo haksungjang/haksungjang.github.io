@@ -60,7 +60,7 @@ In the end, even if a developer at a company with 200 or more employees download
 
 ## There is an alternative: 'conda-forge'
 
-Anaconda Inc. publishes and maintains the package manager [conda](https://conda.io/) as open source. [conda](https://github.com/conda/conda) itself is open source released under the [BSD-3-Clause](https://github.com/conda/conda/blob/main/LICENSE.txt) license, so there is no problem with companies using it for free.
+Anaconda Inc. publishes and maintains the package manager [conda](https://conda.io/) as open source. [conda](https://github.com/conda/conda) itself is open source released under the [BSD-3-Clause](https://github.com/conda/conda/blob/main/LICENSE) license, so there is no problem with companies using it for free.
 
 ![[https://github.com/conda/conda](https://github.com/conda/conda)](Untitled%205.png)
 

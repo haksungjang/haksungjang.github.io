@@ -40,7 +40,7 @@ FOSSLight consists of FOSSLight Scanner and FOSSLight Hub. FOSSLight Scanner run
     - Run the following command to clone the FOSSLight GitHub repository.
     
     ```bash
-    git clone <https://github.com/fosslight/fosslight_hub.git>
+    git clone <https://github.com/fosslight/fosslight.git>
     cd fosslight_hub
     
     ```
@@ -196,6 +196,6 @@ FOSSLight Scanner provides functionality, through the CLI, to scan source code, 
 ### 6 Additional Information
 
 - FOSSLight official website: https://fosslight.org/
-- FOSSLight GitHub repository: https://github.com/fosslight/fosslight_hub
+- FOSSLight GitHub repository: https://github.com/fosslight/fosslight
 - SPDX official website: https://spdx.dev/
 - CycloneDX official website: https://cyclonedx.org/
