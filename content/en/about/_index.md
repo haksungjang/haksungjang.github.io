@@ -1,15 +1,13 @@
 ---
 title: "소개"
 linkTitle: "About"
-description: SK텔레콤 오픈소스 프로그램 매니저이자 Linux Foundation Evangelist, OpenChain Ambassador 장학성을 소개합니다.
+description: SK텔레콤 오픈소스 프로그램 매니저 장학성입니다. 기업 오픈소스 관리, 소프트웨어 공급망 보안 업무를 담당하고 있습니다.
 type: docs
 hide_feedback: true
 menu:
   main:
     weight: 80
 ---
-
-SK텔레콤에서 소프트웨어 공급망 보안과 SBOM(Software Bill of Materials)을 다루는 오픈소스 프로그램 매니저 장학성(Haksung Jang)입니다. 기업이 쓰는 오픈소스를 파악하고, 취약점과 라이선스 위험을 관리하고, SBOM을 만들고 공유하는 일이 실제 개발 조직에서 제대로 운영되도록 하는 데 집중합니다.
 
 ## 현재 역할
 
@@ -23,6 +21,7 @@ SK텔레콤에서 소프트웨어 공급망 보안과 SBOM(Software Bill of Mate
 
 - [BomLens](https://sktelecom.github.io/bomlens/): 소스 코드, 컨테이너, 바이너리, 펌웨어에서 SBOM을 만들고 오픈소스 위험을 분석하는 도구입니다.
 - [BomLens Portal](https://bomlens.github.io/bomlens-portal/): 의존성, 취약점, SBOM을 한곳에서 관리하는 직접 호스팅형 SCA(소프트웨어 구성 분석) 포털입니다.
+- [SCA Bench](https://sca-bench.github.io/): SCA 도구의 정확도를 사람이 검토한 정답 데이터로 측정해 비교하는 리더보드입니다.
 
 다른 도구는 [Tools](/tools/)에서 볼 수 있습니다.
 

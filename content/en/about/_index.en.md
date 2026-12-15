@@ -1,15 +1,13 @@
 ---
 title: "About"
 linkTitle: "About"
-description: About Haksung Jang, Open Source Program Manager at SK telecom, Linux Foundation Evangelist and OpenChain Ambassador.
+description: I'm Haksung Jang, an Open Source Program Manager at SK telecom. I work on enterprise open source management and software supply chain security.
 type: docs
 hide_feedback: true
 menu:
   main:
     weight: 80
 ---
-
-I'm Haksung Jang, an Open Source Program Manager at SK telecom working on software supply chain security and SBOM (Software Bill of Materials). I focus on making open source inventory, vulnerability and license risk management, and SBOM production and sharing work in real engineering organizations.
 
 ## Current roles
 
@@ -23,6 +21,7 @@ Since 2019 I have helped run the [OpenChain Korea Work Group](https://openchain-
 
 - [BomLens](https://sktelecom.github.io/bomlens/): generates SBOMs from source code, containers, binaries, and firmware, and assesses open source risk.
 - [BomLens Portal](https://bomlens.github.io/bomlens-portal/): a self-hosted SCA (software composition analysis) portal that manages dependencies, vulnerabilities, and SBOMs in one place.
+- [SCA Bench](https://sca-bench.github.io/): a leaderboard that measures and compares the accuracy of SCA tools against human-reviewed ground truth.
 
 Other tools are listed under [Tools](/en/tools/).
 
