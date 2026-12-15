@@ -28,7 +28,7 @@ Site [llms.txt](/llms.txt)
 - 보안 담당
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 543px">
-<img class="card-img-top" src="/docs/governance_iso5230/3-teams/complianceofficer_hu_3fd036398d8d7b34.png" width="533" height="434">
+<img class="card-img-top" src="/docs/governance_iso5230/3-teams/complianceofficer_hu_3fd036398d8d7b34.png" width="533" height="434" alt="Individuals and teams involved in ensuring open source compliance : https://www.linuxfoundation.org/wp-content/uploads/OpenSourceComplianceHandbook_2018_2ndEdition_DigitalEdition.pdf">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -83,7 +83,7 @@ Site [llms.txt](/llms.txt)
 SK텔레콤은 OSRB를 구성하여 기업 내 오픈소스 정책과 프로세스를 만들고, 이슈 발생 시 대응 방안을 마련하고 있다. 
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 524px">
-<img class="card-img-top" src="/docs/governance_iso5230/3-teams/sktosrb_hu_207f736adad08efd.png" width="514" height="424">
+<img class="card-img-top" src="/docs/governance_iso5230/3-teams/sktosrb_hu_207f736adad08efd.png" width="514" height="424" alt="Sktosrb">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 

@@ -52,7 +52,7 @@ There are three defendant companies in total.
 
 ### 1. VirtualApp (plaintiff's software)
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 210px">
-<img class="card-img-top" src="/blog/2021/11/15/%EC%A4%91%EA%B5%AD-%EC%B2%AB-gpl-%EC%86%8C%EC%86%A1-%EC%82%AC%EB%A1%80-virtualapp/featured_va_logo_hu_9eb4e39ed55beb8e.png" width="200" height="103">
+<img class="card-img-top" src="/blog/2021/11/15/%EC%A4%91%EA%B5%AD-%EC%B2%AB-gpl-%EC%86%8C%EC%86%A1-%EC%82%AC%EB%A1%80-virtualapp/featured_va_logo_hu_9eb4e39ed55beb8e.png" width="200" height="103" alt="Featured va logo">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -68,7 +68,7 @@ The plaintiff developed and distributed VirtualApp, software that provides a vir
 * GitHub: https://github.com/asLody/VirtualApp
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 610px">
-<img class="card-img-top" src="/blog/2021/11/15/%EC%A4%91%EA%B5%AD-%EC%B2%AB-gpl-%EC%86%8C%EC%86%A1-%EC%82%AC%EB%A1%80-virtualapp/virtualapp_hu_2c900020c122639a.png" width="600" height="532">
+<img class="card-img-top" src="/blog/2021/11/15/%EC%A4%91%EA%B5%AD-%EC%B2%AB-gpl-%EC%86%8C%EC%86%A1-%EC%82%AC%EB%A1%80-virtualapp/virtualapp_hu_2c900020c122639a.png" width="600" height="532" alt="Virtualapp">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -114,7 +114,7 @@ For reference, Lody was the primary contributor to VirtualApp, with about 30 add
 Like VirtualApp, Dim Sum Desktop is software that provides a virtual Android environment, and it was developed by defendant Fujian Fengling Chuangjing Technology Co., Ltd.
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 610px">
-<img class="card-img-top" src="/blog/2021/11/15/%EC%A4%91%EA%B5%AD-%EC%B2%AB-gpl-%EC%86%8C%EC%86%A1-%EC%82%AC%EB%A1%80-virtualapp/dimsum_hu_d5517fa57dc19ba4.png" width="600" height="488">
+<img class="card-img-top" src="/blog/2021/11/15/%EC%A4%91%EA%B5%AD-%EC%B2%AB-gpl-%EC%86%8C%EC%86%A1-%EC%82%AC%EB%A1%80-virtualapp/dimsum_hu_d5517fa57dc19ba4.png" width="600" height="488" alt="Dimsum">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 

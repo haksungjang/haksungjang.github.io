@@ -1,5 +1,9 @@
 # A Chinese Copyright Infringement Case: "Since GPL-Based Software Products Already Have an Obligation to Disclose Source Anyway, Isn't It Fine to Copy Them?"
 
+> Reviews a Chinese case where the Supreme People's Court rejected defendants' claim that GPL obligations let them copy OpenWRT-based software, holding that GPL compliance and copyright are separate issues.
+
+---
+
 Site [llms.txt](/en/llms.txt)
 
 ---

@@ -1,6 +1,6 @@
 # OSS Supply Chain Security
 
-> A Publication of The Linux Foundation
+> Linux Foundation이 2020년 2월 발표한 오픈소스 소프트웨어 공급망 보안 보고서를 바탕으로 실제 공격 사례와 개발자, 저장소, 패키지 관리자, 취약점 데이터베이스 단계의 보안 위험을 정리합니다.
 
 ---
 

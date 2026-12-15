@@ -1,6 +1,6 @@
 # Dockerfile 배포 시 컴플라이언스 책임은 누구에게?
 
-> Distribution of Dockerfiles: Who is responsible for FOSS Licence Compliance?
+> Dockerfile만 배포할 때 Docker 이미지에 포함될 오픈소스의 라이선스 준수 책임이 누구에게 있는지를 독일법과 유럽연합 사법재판소(CJEU) 판례로 분석한 Till Jaeger의 글을 번역해 소개합니다.
 
 ---
 

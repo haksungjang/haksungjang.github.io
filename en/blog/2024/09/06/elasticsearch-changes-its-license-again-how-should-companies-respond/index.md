@@ -1,5 +1,9 @@
 # Elasticsearch Changes Its License Again: How Should Companies Respond?
 
+> Traces the license history of Elasticsearch up to the addition of AGPL-3.0 as a license option in August 2024, explains the background, and suggests how companies should respond.
+
+---
+
 Site [llms.txt](/en/llms.txt)
 
 ---

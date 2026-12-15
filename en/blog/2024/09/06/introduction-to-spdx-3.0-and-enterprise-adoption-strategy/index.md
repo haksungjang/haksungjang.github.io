@@ -1,5 +1,9 @@
 # Introduction to SPDX 3.0 and Enterprise Adoption Strategy
 
+> Introduces the major changes, profiles, and data model of SPDX 3.0, released in April 2024, and outlines a strategy for adopting it for SBOM management, security, and license compliance.
+
+---
+
 Site [llms.txt](/en/llms.txt)
 
 ---

@@ -1,6 +1,6 @@
 # 상용 AI 서비스에 공개 Dataset을 사용해도 되나요?
 
-> Can I use this publicly available dataset to build commercial AI software?
+> 공개 이미지 데이터셋을 상용 AI 소프트웨어에 사용할 때의 라이선스 위반 가능성을 분석한 논문을 소개하고, 데이터셋 라이선스 확인이 어려운 이유와 사례 연구 결과를 정리합니다.
 
 ---
 

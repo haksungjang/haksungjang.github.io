@@ -15,7 +15,7 @@ ISO/IEC 5230은 오픈소스 컴플라이언스를 위한 국제 표준으로 �
 
 이 내용은 2021년 한국저작권위원회 오픈소스 전문가 커뮤니티 연구 주제로 선정하여 연구한 결과이다. 
 
-**Author : 장학성 (haksung@sktelecom.com)**
+**Author : 장학성 (haksung@sk.com)**
 
 
 </div>

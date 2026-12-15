@@ -19,13 +19,13 @@ Click a card to go to its GitHub repository or page.
     <p class="tool-card__desc">A local-first SBOM generator and open source risk assessor (CycloneDX). Produces an SBOM, an open source notice, and a security and license risk report from source, containers, binaries, firmware, or an existing SBOM. CLI or web UI, no SaaS.</p>
     <div class="tool-card__meta">github.com/sktelecom/bomlens</div>
   </a>
-  <a class="tool-card" href="https://github.com/trustedoss/trusca" target="_blank" rel="noopener">
+  <a class="tool-card" href="https://github.com/bomlens/bomlens-portal" target="_blank" rel="noopener">
     <div class="tool-card__head">
-      <img class="tool-card__logo" src="/img/tools/trusca.svg" alt="TRUSCA logo" width="44" height="44" loading="lazy">
-      <h2 class="tool-card__title">TRUSCA</h2>
+      <img class="tool-card__logo" src="/img/tools/bomlens-portal.svg" alt="BomLens Portal logo" width="44" height="44" loading="lazy">
+      <h2 class="tool-card__title">BomLens Portal</h2>
     </div>
-    <p class="tool-card__desc">A self-hosted, open source SCA portal. Vulnerability (CVE), license compliance, and SBOM management in one UI. Black Duck and Snyk class capabilities, Apache-2.0.</p>
-    <div class="tool-card__meta">github.com/trustedoss/trusca</div>
+    <p class="tool-card__desc">A self-hosted, open source SCA (software composition analysis) portal. It manages dependencies, vulnerabilities (CVE), pipeline results, and evidence in one place and exports SBOMs in CycloneDX and SPDX. Licensed under Apache-2.0, with no per-seat licensing.</p>
+    <div class="tool-card__meta">github.com/bomlens/bomlens-portal</div>
   </a>
   <a class="tool-card" href="https://github.com/sktelecom/onot" target="_blank" rel="noopener">
     <div class="tool-card__head">

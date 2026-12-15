@@ -1,6 +1,6 @@
 # 장학성 | Haksung Jang - 오픈소스 프로그램 매니저
 
-> SK텔레콤 오픈소스 프로그램 매니저이자 Linux Foundation Evangelist, OpenChain Ambassador 장학성의 공식 웹사이트입니다.
+> 소프트웨어 공급망 보안과 SBOM을 다루는 SK텔레콤 오픈소스 프로그램 매니저이자 Linux Foundation Evangelist, OpenChain Ambassador 장학성의 웹사이트입니다.
 
 ---
 
@@ -29,8 +29,7 @@ Site [llms.txt](/llms.txt)
           </h1>
         <div class="pt-3 lead">
           
-<p class="lead mt-1">Open Source Program Manager at SK telecom </p>
-<p class="lead mt-1">SK텔레콤 오픈소스 매니저 장학성</p>
+<p class="lead mt-1">소프트웨어 공급망 보안과 SBOM을 다루는 SK텔레콤 오픈소스 프로그램 매니저 장학성입니다.</p>
 
 <div class="mt-4">
 <a class="btn btn-lg btn-primary me-3 mb-3" href="/docs/">
@@ -51,6 +50,28 @@ Site [llms.txt](/llms.txt)
 </section>
 
 
+<section class="row td-box td-box--light td-box--height-auto">
+<div class="col">
+<div class="container">
+<h2 class="text-center mb-2">주력 분야</h2>
+<div class="tool-cards focus-cards">
+  <a class="tool-card" href="/docs/sbom_guide/">
+    <h3 class="tool-card__title">SBOM 실무 가이드</h3>
+    <p class="tool-card__desc">SBOM을 만들고 검증하고 공유하는 절차를 정리한 가이드입니다. AI 모델과 데이터셋을 다루는 AI SBOM 가이드도 함께 있습니다.</p>
+  </a>
+  <a class="tool-card" href="/research/">
+    <h3 class="tool-card__title">소프트웨어 공급망 보안 Research</h3>
+    <p class="tool-card__desc">CISA SBOM 최소 요소, EU CRA 취약점 보고 의무 등 공급망 보안 규제와 표준을 1차 출처에 근거해 분석합니다.</p>
+  </a>
+  <a class="tool-card" href="/tools/">
+    <h3 class="tool-card__title">BomLens와 BomLens Portal</h3>
+    <p class="tool-card__desc">SBOM을 생성하고 위험을 분석하는 BomLens, 의존성과 취약점과 SBOM을 한곳에서 관리하는 BomLens Portal을 만들고 있습니다.</p>
+  </a>
+</div>
+</div>
+</div>
+</section>
+
 <div><a id="td-block-recent-posts" class="td-anchor-no-extra-offset"></a></div>
 <section class="row td-box td-box--white td-box--height-auto">
 <div class="col">
@@ -60,103 +81,68 @@ Site [llms.txt](/llms.txt)
 <ul class="td-blog-posts-list">
   <li class="td-blog-posts-list__item">
     <div class="td-blog-posts-list__body">
-      <h5 class="mt-0 mb-1"><a href="/blog/2026/06/08/ai%EA%B0%80-%EB%A7%8C%EB%93%A0-%EC%BD%94%EB%93%9C-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EA%B2%80%EC%82%AC%EB%A5%BC-%EC%96%B4%EB%94%94%EA%B9%8C%EC%A7%80-%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C/">AI가 만든 코드, 오픈소스 검사를 어디까지 해야 할까</a></h5>
-      <p class="mb-2"><small class="text-body-secondary">2026-06-08</small></p>
+      <h5 class="mt-0 mb-1"><a href="/research/2026-ai-agent-reverse-engineering/">AI 에이전트 역분석 도구, 기업은 어디까지 허용할 수 있을까</a></h5>
+      <p class="mb-2"><small class="text-body-secondary">2026-10-14 · Research</small></p>
 
 
 
 
-<p class="pt-0 mt-0">안내 이 글은 Claude Code를 이용해 작성했고, 인용한 핵심 사실은 공개 출처로 교차 검증했습니다. 다만 작성자 개인의 분석과 정리이며 법률 자문이 아니므로, 구체적 사안의 판단은 변호사 등 전문가의 검토를 받으시기 바랍니다.
-한 가지 먼저 짚을 점 이 질문에 곧바로 &ldquo;예&quot;나 &ldquo;아니오&quot;로 답하기는 어렵습니다. …</p>
+<p class="pt-0 mt-0">코딩 에이전트에 디컴파일러를 연결하는 역분석 도구가 퍼지고 있다. REA를 사례로 한국 저작권법 제101조의4와 제104조의2에 비춰 호환성 확보, 보안 점검, 기능 복제의 허용 범위를 판정하고, chardet 사례와 비교한 뒤 기업 내부 관리 기준을 제안한다.</p>
     </div>
   </li>
   <li class="td-blog-posts-list__item">
     <div class="td-blog-posts-list__body">
-      <h5 class="mt-0 mb-1"><a href="/blog/2026/02/20/rockchip%EA%B3%BC-ffmpeg%EC%9D%98-%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-%EB%B6%84%EC%9F%81-%EC%82%AC%EB%A1%80/">Rockchip과 FFmpeg의 라이선스 분쟁 사례</a></h5>
-      <p class="mb-2"><small class="text-body-secondary">2026-02-20</small></p>
+      <h5 class="mt-0 mb-1"><a href="/research/2026-cisa-sbom-minimum-elements/">CISA 2026 SBOM 최소 요소: 데이터 필드 7개에서 17개로, 무엇을 준비할 것인가</a></h5>
+      <p class="mb-2"><small class="text-body-secondary">2026-08-09 · Research</small></p>
 
 
 
 
-
-
-<figure class="float-start me-3 pt-1 d-none d-md-block" style="width: 250px">
-<img src="/blog/2026/02/20/rockchip%EA%B3%BC-ffmpeg%EC%9D%98-%EB%9D%BC%EC%9D%B4%EC%84%A0%EC%8A%A4-%EB%B6%84%EC%9F%81-%EC%82%AC%EB%A1%80/featured-image_hu_4a41dc134cd5eedb.jpg" alt="Featured Image for Rockchip과 FFmpeg의 라이선스 분쟁 사례" width="250" height="125">
-
-</figure>
-<p class="pt-0 mt-0">안내 이 글은 Claude Code를 이용해 작성했고, 인용한 핵심 사실은 1차 출처로 교차 검증했습니다. 다만 작성자 개인의 분석과 정리이며 법률 자문이 아니고, 침해 성립 여부와 같은 법적 판단은 다투어질 수 있는 사안이므로 구체적 사안의 판단은 변호사 등 전문가의 검토를 받으시기 바랍니다.
-안녕하세요.
-임베디드 리눅스 업계에서 화제가 된 …</p>
+<p class="pt-0 mt-0">CISA를 비롯한 18개 기관이 2026년 7월 29일 발행한 SBOM 최소 요소 개정판을 분석한다. 데이터 필드가 7개에서 17개로 늘고 라이선스가 처음 최소 기준에 들어왔다. OSPO가 도구를 고르기 전에 정할 항목, SBOM 형식별 지원 차이, 오픈소스 도구 BomLens의 충족 현황을 다룬다.</p>
     </div>
   </li>
   <li class="td-blog-posts-list__item">
     <div class="td-blog-posts-list__body">
-      <h5 class="mt-0 mb-1"><a href="/blog/2025/01/13/avm-%EC%86%8C%EC%86%A1-lgpl-2.1-%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B6%8C%EB%A6%AC%EC%99%80-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4-%EC%A0%9C%EA%B3%B5-%EC%9D%98%EB%AC%B4%EC%9D%98-%EC%9E%AC%EC%A1%B0%EB%AA%85/">AVM 소송: LGPL-2.1 사용자 권리와 설치정보 제공 의무의 재조명</a></h5>
-      <p class="mb-2"><small class="text-body-secondary">2025-01-13</small></p>
+      <h5 class="mt-0 mb-1"><a href="/research/2026-ai-bom-requirements/toolset-strategy/">AI BOM 도구 세트 설계 전략</a></h5>
+      <p class="mb-2"><small class="text-body-secondary">2026-06-29 · Research</small></p>
 
 
 
 
-
-
-<figure class="float-start me-3 pt-1 d-none d-md-block" style="width: 250px">
-<img src="/blog/2025/01/13/avm-%EC%86%8C%EC%86%A1-lgpl-2.1-%EC%82%AC%EC%9A%A9%EC%9E%90-%EA%B6%8C%EB%A6%AC%EC%99%80-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4-%EC%A0%9C%EA%B3%B5-%EC%9D%98%EB%AC%B4%EC%9D%98-%EC%9E%AC%EC%A1%B0%EB%AA%85/featured_AVM_hu_c01a2b9ed74e1754.png" alt="Featured Image for AVM 소송: LGPL-2.1 사용자 권리와 설치정보 제공 의무의 재조명" width="250" height="125">
-
-</figure>
-<p class="pt-0 mt-0"> 본 글은 Ars Technica의 &ldquo;German router maker is latest company to inadvertently clarify the LGPL license&rdquo; 기사를 바탕으로 작성되었습니다. 해당 기사는 AVM과 Sebastian Steck 간의 소송에 대한 자세한 내용과 LGPL 라이선스 준수의 중요성을 다루고 …</p>
+<p class="pt-0 mt-0">7개 도구 범주를 공식 리포지토리와 문서로 조사해, 무엇을 재사용·확장·신규 구축할지와 구축 순서, 매트릭스를 코드화할 정책 스키마, Dependency-Track 통합 아키텍처를 정리합니다.</p>
     </div>
   </li>
   <li class="td-blog-posts-list__item">
     <div class="td-blog-posts-list__body">
-      <h5 class="mt-0 mb-1"><a href="/blog/2024/11/12/%ED%95%9C%EA%B5%AD-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B8%B0%EC%97%85%EC%9D%B4-%EC%95%8C%EC%95%84%EC%95%BC-%ED%95%A0-eu%EC%9D%98-3%EB%8C%80-%EB%94%94%EC%A7%80%ED%84%B8-%EA%B7%9C%EC%A0%9C-%ED%95%B5%EC%8B%AC-%EB%82%B4%EC%9A%A9/">한국 소프트웨어 기업이 알아야 할 EU의 3대 디지털 규제 핵심 내용</a></h5>
-      <p class="mb-2"><small class="text-body-secondary">2024-11-12</small></p>
+      <h5 class="mt-0 mb-1"><a href="/research/2026-ai-bom-requirements/ingestion-checklist/">외부 모델과 데이터셋 도입 점검 체크리스트</a></h5>
+      <p class="mb-2"><small class="text-body-secondary">2026-06-29 · Research</small></p>
 
 
 
 
-
-
-<figure class="float-start me-3 pt-1 d-none d-md-block" style="width: 250px">
-<img src="/blog/2024/11/12/%ED%95%9C%EA%B5%AD-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B8%B0%EC%97%85%EC%9D%B4-%EC%95%8C%EC%95%84%EC%95%BC-%ED%95%A0-eu%EC%9D%98-3%EB%8C%80-%EB%94%94%EC%A7%80%ED%84%B8-%EA%B7%9C%EC%A0%9C-%ED%95%B5%EC%8B%AC-%EB%82%B4%EC%9A%A9/featured_CRA_hu_9fd93bf42669a347.png" alt="Featured Image for 한국 소프트웨어 기업이 알아야 할 EU의 3대 디지털 규제 핵심 내용" width="250" height="125">
-
-</figure>
-<p class="pt-0 mt-0">서론 유럽연합(EU)이 최근 도입한 3대 주요 법안은 한국 기업에게 매우 중요한 의미를 갖습니다. Product Liability Directive(PLD), Cyber Resilience Act(CRA), 그리고 AI Act는 소프트웨어와 AI 시스템의 개발, 배포, 사용에 관한 포괄적인 규제 프레임워크를 제시하고 있습니다.
-이 법안들이 한국 기업에 중요 …</p>
+<p class="pt-0 mt-0">외부 AI 모델이나 데이터셋을 가져와 활용할 때 AI BOM을 근거로 투명성과 위험을 점검하는 체크리스트입니다. 식별, 라이선스, 데이터 적법성, 보안 위험을 단계별로 확인합니다.</p>
     </div>
   </li>
   <li class="td-blog-posts-list__item">
     <div class="td-blog-posts-list__body">
-      <h5 class="mt-0 mb-1"><a href="/blog/2024/11/06/to-mine-or-not-to-mine-%EB%8F%85%EC%9D%BC-%EB%B2%95%EC%9B%90%EC%9D%B4-ai-%EC%8B%9C%EB%8C%80%EC%9D%98-%EC%A0%80%EC%9E%91%EA%B6%8C-%EB%94%9C%EB%A0%88%EB%A7%88%EC%97%90-%EB%82%B4%EB%A6%B0-%ED%8C%90%EA%B2%B0/">To Mine or Not To Mine: 독일 법원이 AI 시대의 저작권 딜레마에 내린 판결</a></h5>
-      <p class="mb-2"><small class="text-body-secondary">2024-11-06</small></p>
+      <h5 class="mt-0 mb-1"><a href="/research/2026-ai-bom-requirements/producer-guide/">자사 개발팀 AI BOM 작성 지침</a></h5>
+      <p class="mb-2"><small class="text-body-secondary">2026-06-29 · Research</small></p>
 
 
 
 
-
-
-<figure class="float-start me-3 pt-1 d-none d-md-block" style="width: 250px">
-<img src="/blog/2024/11/06/to-mine-or-not-to-mine-%EB%8F%85%EC%9D%BC-%EB%B2%95%EC%9B%90%EC%9D%B4-ai-%EC%8B%9C%EB%8C%80%EC%9D%98-%EC%A0%80%EC%9E%91%EA%B6%8C-%EB%94%9C%EB%A0%88%EB%A7%88%EC%97%90-%EB%82%B4%EB%A6%B0-%ED%8C%90%EA%B2%B0/featured_Laion_hu_f780140100812d28.jpeg" alt="Featured Image for To Mine or Not To Mine: 독일 법원이 AI 시대의 저작권 딜레마에 내린 판결" width="250" height="125">
-
-</figure>
-<p class="pt-0 mt-0">이 글은 JBB Rechtsanwält:innen의 블로그 포스트 &ldquo;To Mine or Not To Mine&rdquo;(https://jbb.de/to-mine-or-not-to-mine/)를 기반으로 작성하였으며, 텍스트 및 데이터 마이닝(TDM)에 관한 최근 독일 법원의 판결을 설명하고 관련 지식을 공유하기 위한 목적으로 공개합니다.
-단, …</p>
+<p class="pt-0 mt-0">자사 개발팀이 AI 모델이나 시스템을 만들 때 작성해야 하는 AI BOM의 지침입니다. 생산 시점의 정보 접근성을 살려 필수·권장 작성 항목과 무결성·출처 기록 방법을 정리합니다.</p>
     </div>
   </li>
   <li class="td-blog-posts-list__item">
     <div class="td-blog-posts-list__body">
-      <h5 class="mt-0 mb-1"><a href="/blog/2024/09/23/%EC%A4%91%EA%B5%AD-%EC%A0%80%EC%9E%91%EA%B6%8C-%EC%B9%A8%ED%95%B4-%EC%86%8C%EC%86%A1-%EC%82%AC%EB%A1%80-gpl-%EA%B8%B0%EB%B0%98-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EC%A0%9C%ED%92%88%EC%9D%80-%EC%96%B4%EC%B0%A8%ED%94%BC-%EC%86%8C%EC%8A%A4-%EA%B3%B5%EA%B0%9C-%EC%9D%98%EB%AC%B4%EA%B0%80-%EC%9E%88%EC%9C%BC%EB%8B%88-%EB%B0%B0%EA%BB%B4%EB%8F%84-%EB%90%98%EB%8A%94-%EA%B2%83-%EC%95%84%EB%8B%8C%EA%B0%80%EC%9A%94/">중국 저작권 침해 소송 사례 “GPL 기반 소프트웨어 제품은 어차피 소스 공개 의무가 있으니 배껴도 되는 것 아닌가요?</a></h5>
-      <p class="mb-2"><small class="text-body-secondary">2024-09-23</small></p>
+      <h5 class="mt-0 mb-1"><a href="/research/2026-ai-bom-requirements/supplier-requirements/">공급사 AI BOM 제출 요구사항</a></h5>
+      <p class="mb-2"><small class="text-body-secondary">2026-06-29 · Research</small></p>
 
 
 
 
-
-
-<figure class="float-start me-3 pt-1 d-none d-md-block" style="width: 250px">
-<img src="/blog/2024/09/23/%EC%A4%91%EA%B5%AD-%EC%A0%80%EC%9E%91%EA%B6%8C-%EC%B9%A8%ED%95%B4-%EC%86%8C%EC%86%A1-%EC%82%AC%EB%A1%80-gpl-%EA%B8%B0%EB%B0%98-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EC%A0%9C%ED%92%88%EC%9D%80-%EC%96%B4%EC%B0%A8%ED%94%BC-%EC%86%8C%EC%8A%A4-%EA%B3%B5%EA%B0%9C-%EC%9D%98%EB%AC%B4%EA%B0%80-%EC%9E%88%EC%9C%BC%EB%8B%88-%EB%B0%B0%EA%BB%B4%EB%8F%84-%EB%90%98%EB%8A%94-%EA%B2%83-%EC%95%84%EB%8B%8C%EA%B0%80%EC%9A%94/featured_openwrt_hu_d293987edd738424.png" alt="Featured Image for 중국 저작권 침해 소송 사례 “GPL 기반 소프트웨어 제품은 어차피 소스 공개 의무가 있으니 배껴도 되는 것 아닌가요?" width="250" height="125">
-
-</figure>
-<p class="pt-0 mt-0">오픈소스 소프트웨어의 사용이 널리 퍼지면서, 이와 관련된 법적 문제들도 점점 더 복잡해지고 있습니다. 특히 GPL(GNU General Public License)과 같은 copyleft 라이선스를 사용하는 오픈소스 프로젝트를 기반으로 한 2차적 저작물의 저작권 문제는 많은 기업들에게 골치 아픈 주제입니다. 최근 중국에서 있었던 한 소프트웨어 저작권 침해 …</p>
+<p class="pt-0 mt-0">자사에 AI 모델이나 시스템을 공급하는 공급사가 제출해야 하는 AI BOM의 요구사항입니다. 표준 데이터 형식, 필수 포함 정보, 식별자 규칙, 라이선스·출처·민감도 요구를 규정합니다.</p>
     </div>
   </li>
   </ul>
@@ -172,8 +158,9 @@ Site [llms.txt](/llms.txt)
 
 Section pages:
 
-- [Guide](/docs/)
-- [Research](/research/): 오픈소스 규제·정책과 컴플라이언스 실무를 1차 출처에 근거해 분석한 자료입니다. EU CRA, 미국 AI 행정명령, EU 오픈소스 전략 등 최신 동향을 다룹니다.
+- [Guide](/docs/): SBOM, 오픈소스 보안 보증(ISO/IEC 18974), 오픈소스 라이선스 컴플라이언스(ISO/IEC 5230)를 기업 실무에 적용하는 방법을 정리한 가이드 모음입니다.
+- [Research](/research/): 소프트웨어 공급망 보안과 SBOM을 중심으로 오픈소스 규제와 정책을 1차 출처에 근거해 분석한 자료입니다. CISA SBOM 최소 요소, EU CRA, 미국 AI 행정명령 등 최신 동향을 다룹니다.
 - [Tools](/tools/): 개발에 참여하고 있는 오픈소스 관리 도구입니다. SBOM 생성, 오픈소스 위험 분석, 취약점과 라이선스 관리, 고지문 생성을 다룹니다.
-- [Blog](/blog/): 오픈소스 라이선스·컴플라이언스·보안과 관련해 실무에서 마주치는 사례와 최신 동향을 정리한 글 모음이다.
+- [소개](/about/): SK텔레콤 오픈소스 프로그램 매니저이자 Linux Foundation Evangelist, OpenChain Ambassador 장학성을 소개합니다.
+- [Blog](/blog/): 소프트웨어 공급망 보안, SBOM, 오픈소스 라이선스와 관련해 실무에서 마주치는 사례와 최신 동향을 정리한 글 모음이다.
 - [Search Results](/search/)

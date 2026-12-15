@@ -1,6 +1,6 @@
 # 2019 FOSS Legal Issue Top 10
 
-> Top 10 FOSS legal developments in 2019
+> DLA Piper의 Mark Radcliffe 변호사가 꼽은 2019년 오픈소스(FOSS) 법률 분야 10대 이슈를 McHardy 소송, Oracle v. Google 소송, 라이선스의 윤리적 제한 등 항목별로 정리합니다.
 
 ---
 

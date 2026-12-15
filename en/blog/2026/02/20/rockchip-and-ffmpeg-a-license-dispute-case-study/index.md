@@ -1,5 +1,9 @@
 # Rockchip and FFmpeg: A License Dispute Case Study
 
+> Analyzes how Rockchip's repository was taken down by a DMCA notice after it stripped copyright notices from FFmpeg's LGPL 2.1 code and relicensed it as Apache-2.0, and lists checks for companies using vendor SDKs.
+
+---
+
 Site [llms.txt](/en/llms.txt)
 
 ---

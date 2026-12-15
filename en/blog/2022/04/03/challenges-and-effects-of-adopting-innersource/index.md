@@ -1,5 +1,9 @@
 # Challenges and Effects of Adopting InnerSource
 
+> Summarizes the key practices of InnerSource, which applies open source development methods inside a company, along with its benefits, adoption challenges, and why developers should take part.
+
+---
+
 Site [llms.txt](/en/llms.txt)
 
 ---

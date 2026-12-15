@@ -8,7 +8,7 @@ Site [llms.txt](/llms.txt)
 
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 702px">
-<img class="card-img-top" src="/docs/governance_iso5230/5-process/input_hu_af8bda35b4a37255.png" width="692" height="176">
+<img class="card-img-top" src="/docs/governance_iso5230/5-process/input_hu_af8bda35b4a37255.png" width="692" height="176" alt="Simplified view of the compliance end-to-end process : https://www.linuxfoundation.org/wp-content/uploads/OpenSourceComplianceHandbook_2018_2ndEdition_DigitalEdition.pdf">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -26,7 +26,7 @@ Site [llms.txt](/llms.txt)
 
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 742px">
-<img class="card-img-top" src="/docs/governance_iso5230/5-process/roughprocess_hu_563c383e9d694112.png" width="732" height="252">
+<img class="card-img-top" src="/docs/governance_iso5230/5-process/roughprocess_hu_563c383e9d694112.png" width="732" height="252" alt="End-to-end compliance process : https://www.linuxfoundation.org/wp-content/uploads/OpenSourceComplianceHandbook_2018_2ndEdition_DigitalEdition.pdf">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 

@@ -1,6 +1,6 @@
 # Research
 
-> Analysis of open source regulation, policy, and compliance practice grounded in primary sources. Covers recent developments such as the EU Cyber Resilience Act, the US AI executive order, and the EU open source strategy.
+> Analysis of open source regulation and policy, centered on software supply chain security and SBOM and grounded in primary sources. Covers recent developments such as the CISA SBOM minimum elements, the EU Cyber Resilience Act, and the US AI executive order.
 
 ---
 
@@ -10,8 +10,9 @@ Site [llms.txt](/en/llms.txt)
 
 Topics covered include:
 
+- Software supply chain security and SBOM
+- Open source security management
 - Open source license compliance
-- Open source security management and the software supply chain
 - Open Source Program Office (OSPO) operations
 - Open source governance frameworks
 - International standards and certification (ISO/IEC 5230, ISO/IEC 18974, and others)

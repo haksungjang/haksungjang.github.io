@@ -1,5 +1,9 @@
 # 한국 소프트웨어 기업이 알아야 할 EU의 3대 디지털 규제 핵심 내용
 
+> EU의 Product Liability Directive(PLD), Cyber Resilience Act(CRA), AI Act의 주요 내용과 시행 일정, 기업에 미치는 영향을 정리하고 한국 소프트웨어 기업의 대응 방안을 제시합니다.
+
+---
+
 Site [llms.txt](/llms.txt)
 
 ---

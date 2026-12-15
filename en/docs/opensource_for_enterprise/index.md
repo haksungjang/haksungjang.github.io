@@ -15,7 +15,7 @@ Open source is an essential element of modern software development. However, usi
 
 This guide presents the core requirements and specific implementation methods that enterprises must follow to effectively manage open source, based on ISO international standards.
 
-**Author: Haksung Jang (haksung@sktelecom.com) / [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**
+**Author: Haksung Jang (haksung@sk.com) / [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**
 
 **Recent Updates (January 6, 2025):**
 - Added content related to ISO/IEC 18974 (OpenChain Security Assurance Specification)

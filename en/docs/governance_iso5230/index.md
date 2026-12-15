@@ -15,7 +15,7 @@ ISO/IEC 5230 is an international standard for open source compliance that define
 
 This content is the result of research conducted in 2021 as a research topic selected by the Korea Copyright Commission's Open Source Expert Community.
 
-**Author : Haksung Jang (haksung@sktelecom.com)**
+**Author : Haksung Jang (haksung@sk.com)**
 
 
 </div>

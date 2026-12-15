@@ -19,13 +19,13 @@ Site [llms.txt](/llms.txt)
     <p class="tool-card__desc">로컬에서 동작하는 SBOM(소프트웨어 자재 명세서, CycloneDX 형식) 생성 및 오픈소스 위험 분석 도구입니다. 소스 코드, 컨테이너, 바이너리, 펌웨어 또는 기존 SBOM으로부터 SBOM, 오픈소스 고지문, 보안·라이선스 위험 보고서를 만듭니다. CLI 또는 웹 UI로 쓰며 SaaS가 아닙니다.</p>
     <div class="tool-card__meta">github.com/sktelecom/bomlens</div>
   </a>
-  <a class="tool-card" href="https://github.com/trustedoss/trusca" target="_blank" rel="noopener">
+  <a class="tool-card" href="https://github.com/bomlens/bomlens-portal" target="_blank" rel="noopener">
     <div class="tool-card__head">
-      <img class="tool-card__logo" src="/img/tools/trusca.svg" alt="TRUSCA logo" width="44" height="44" loading="lazy">
-      <h2 class="tool-card__title">TRUSCA</h2>
+      <img class="tool-card__logo" src="/img/tools/bomlens-portal.svg" alt="BomLens Portal logo" width="44" height="44" loading="lazy">
+      <h2 class="tool-card__title">BomLens Portal</h2>
     </div>
-    <p class="tool-card__desc">직접 호스팅하는 오픈소스 SCA(소프트웨어 구성 분석) 포털입니다. 취약점(CVE), 라이선스 컴플라이언스, SBOM 관리를 하나의 UI에서 다룹니다. Black Duck·Snyk급 기능을 Apache-2.0 라이선스로 제공합니다.</p>
-    <div class="tool-card__meta">github.com/trustedoss/trusca</div>
+    <p class="tool-card__desc">직접 호스팅하는 오픈소스 SCA(소프트웨어 구성 분석) 포털입니다. 의존성, 취약점(CVE), 파이프라인 결과와 증빙 자료를 한곳에서 관리하고 SBOM을 CycloneDX와 SPDX로 내보냅니다. Apache-2.0 라이선스로 제공되어 사용자 수에 따른 비용이 없습니다.</p>
+    <div class="tool-card__meta">github.com/bomlens/bomlens-portal</div>
   </a>
   <a class="tool-card" href="https://github.com/sktelecom/onot" target="_blank" rel="noopener">
     <div class="tool-card__head">

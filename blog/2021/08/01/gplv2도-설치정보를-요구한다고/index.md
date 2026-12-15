@@ -53,7 +53,7 @@ GPLv3<sub>GNU General Public License version 3</sub> 에서 추가된 주요 특
 <!-- ![gplv3](./featured_gplv3.png) -->
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 310px">
-<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/featured_gplv3_hu_2abe94db2ef9b78b.png" width="300" height="149">
+<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/featured_gplv3_hu_2abe94db2ef9b78b.png" width="300" height="149" alt="Featured gplv3">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -96,7 +96,7 @@ solely because modification has been made.”
 <!-- ![installationinformation](./installationinformation.jpg) -->
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 610px">
-<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/installationinformation_hu_b56428b63604e7d5.jpg" width="600" height="493">
+<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/installationinformation_hu_b56428b63604e7d5.jpg" width="600" height="493" alt="Installationinformation">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -123,7 +123,7 @@ GPLv3의 '설치 정보' 의무에 대한 자세한 요구 사항이나 GPLv3에
 
 <!-- ![tivo](./tivo.jpeg) -->
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 460px">
-<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/tivo_hu_f9854c0ce3fd9902.jpeg" width="450" height="392">
+<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/tivo_hu_f9854c0ce3fd9902.jpeg" width="450" height="392" alt="Tivo">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -148,7 +148,7 @@ https://blog.codinghorror.com/tivoization-and-the-gpl/
 > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i>“A <b>tyrant</b> is a malicious device that refuses to allow users to install a different operating system or a modified operating system. These devices have measures to block execution of anything other than the ‘approved’ system versions.”</i>[^17]
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 310px">
-<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/rms_hu_cdf01b06d99a8cc5.jpeg" width="300" height="333">
+<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/rms_hu_cdf01b06d99a8cc5.jpeg" width="300" height="333" alt="Rms">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -181,7 +181,7 @@ FSF는 'Tivoization'의 (수정한 바이너리를 재설치할 수 없게 하�
 이러한 차이('Tivoization'을 금지하는 GPLv3와 허용하는 GPLv2간의 차이)는 Linux Kernel의 저작자인 Linus Torvalds가 GPLv3으로 라이선스를 변경하지 않고 'GPLv2 only'로 유지하게 된 결정적인 이유였다. 
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 460px">
-<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/torvalds_hu_e3756ad3153bf70f.jpeg" width="450" height="338">
+<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/torvalds_hu_e3756ad3153bf70f.jpeg" width="450" height="338" alt="Torvalds">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -312,7 +312,7 @@ compilation and installation of the executable.”
 ~~~
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 610px">
-<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/sourcecode_hu_d8d27087e6932941.jpeg" width="600" height="422">
+<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/sourcecode_hu_d8d27087e6932941.jpeg" width="600" height="422" alt="Sourcecode">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -368,7 +368,7 @@ Installation Information.”
 ~~~
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 610px">
-<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/userproduct_hu_1952b02dd33d6398.jpeg" width="600" height="591">
+<img class="card-img-top" src="/blog/2021/08/01/gplv2%EB%8F%84-%EC%84%A4%EC%B9%98%EC%A0%95%EB%B3%B4%EB%A5%BC-%EC%9A%94%EA%B5%AC%ED%95%9C%EB%8B%A4%EA%B3%A0/userproduct_hu_1952b02dd33d6398.jpeg" width="600" height="591" alt="Userproduct">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 

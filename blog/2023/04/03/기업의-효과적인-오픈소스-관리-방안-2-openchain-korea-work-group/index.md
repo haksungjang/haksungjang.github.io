@@ -1,5 +1,9 @@
 # 기업의 효과적인 오픈소스 관리 방안 (2) OpenChain Korea Work Group
 
+> 한국 기업이 오픈소스 관리 방법을 함께 공유하는 OpenChain Korea Work Group을 소개하고, 2023년 3월 3년 만에 오프라인으로 열린 17차 정기 미팅의 발표 내용을 정리합니다.
+
+---
+
 Site [llms.txt](/llms.txt)
 
 ---

@@ -11,7 +11,7 @@ Source code scanning tools can be used in the open source identification and aud
 Many companies use these automated source code scanning tools alongside manual review. The Linux Foundation's [FOSSology](https://haksungjang.github.io/docs/openchain/#fn:24) project is a source code scanning tool released as open source, which companies can easily use for free.
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 484px">
-<img class="card-img-top" src="/docs/governance_iso5230/6-tool/fossology_hu_a26b89bc512f4bb8.png" width="474" height="231">
+<img class="card-img-top" src="/docs/governance_iso5230/6-tool/fossology_hu_a26b89bc512f4bb8.png" width="474" height="231" alt="Fossology">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -26,7 +26,7 @@ Many companies use these automated source code scanning tools alongside manual r
 For how to install and use FOSSology, refer to [Appendix 3. Open Source Tools](https://haksungjang.github.io/docs/openchain/#1-fossology).
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 760px">
-<img class="card-img-top" src="/docs/governance_iso5230/6-tool/fossologyguide_hu_a1a6c983918abb50.png" width="750" height="600">
+<img class="card-img-top" src="/docs/governance_iso5230/6-tool/fossologyguide_hu_a1a6c983918abb50.png" width="750" height="600" alt="Fossologyguide">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -47,7 +47,7 @@ The open source OSS Review Toolkit provides a dependency analysis tool called An
 
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 650px">
-<img class="card-img-top" src="/docs/governance_iso5230/6-tool/ort_hu_e58bef28023a3685.png" width="640" height="144">
+<img class="card-img-top" src="/docs/governance_iso5230/6-tool/ort_hu_e58bef28023a3685.png" width="640" height="144" alt="Ort">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -63,7 +63,7 @@ The open source OSS Review Toolkit provides a dependency analysis tool called An
 In addition, LG Electronics released FOSSLight Dependency Scanner as open source. FOSSLight Dependency Scanner supports various package managers such as Gradle, Maven, NPM, PIP, Pub, and Cocoapods.
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 609px">
-<img class="card-img-top" src="/docs/governance_iso5230/6-tool/fosslightdependency_hu_1f9af3f5c5e22b03.png" width="599" height="409">
+<img class="card-img-top" src="/docs/governance_iso5230/6-tool/fosslightdependency_hu_1f9af3f5c5e22b03.png" width="599" height="409" alt="Fosslightdependency">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -87,7 +87,7 @@ Clause 3.3.1.2 of the ISO/IEC 5230 specification requires that the open source B
 For how to install and use SW360, refer to [Appendix 3. Open Source Tools](https://haksungjang.github.io/docs/openchain/#%EB%B6%80%EB%A1%9D-3-%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%EB%8F%84%EA%B5%AC).
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 910px">
-<img class="card-img-top" src="/docs/governance_iso5230/6-tool/sw360guide_hu_a9a88da9d712513.png" width="900" height="567">
+<img class="card-img-top" src="/docs/governance_iso5230/6-tool/sw360guide_hu_a9a88da9d712513.png" width="900" height="567" alt="Sw360guide">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -103,7 +103,7 @@ In addition, FOSSLight, the open source released by LG Electronics mentioned abo
 
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 910px">
-<img class="card-img-top" src="/docs/governance_iso5230/6-tool/fosslightproject_hu_cd6637455023997a.png" width="900" height="289">
+<img class="card-img-top" src="/docs/governance_iso5230/6-tool/fosslightproject_hu_cd6637455023997a.png" width="900" height="289" alt="Fosslightproject">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -122,7 +122,7 @@ Detailed installation and usage instructions are provided in a Korean-language g
 
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 849px">
-<img class="card-img-top" src="/docs/governance_iso5230/6-tool/fosslight_hu_f16700d5b68b0b61.png" width="839" height="600">
+<img class="card-img-top" src="/docs/governance_iso5230/6-tool/fosslight_hu_f16700d5b68b0b61.png" width="839" height="600" alt="Fosslight">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -158,7 +158,7 @@ Registering the open source BOM in FOSSLight automatically generates the open so
 
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 910px">
-<img class="card-img-top" src="/docs/governance_iso5230/6-tool/fosslightnotice_hu_3cc99308ec82ef30.png" width="900" height="394">
+<img class="card-img-top" src="/docs/governance_iso5230/6-tool/fosslightnotice_hu_3cc99308ec82ef30.png" width="900" height="394" alt="Fosslightnotice">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -182,7 +182,7 @@ SK telecom's open source website can be referred to as an example.
 
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 910px">
-<img class="card-img-top" src="/docs/governance_iso5230/6-tool/sktcompliance_hu_7b13ffed7ceaa170.png" width="900" height="313">
+<img class="card-img-top" src="/docs/governance_iso5230/6-tool/sktcompliance_hu_7b13ffed7ceaa170.png" width="900" height="313" alt="Sktcompliance">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -198,7 +198,7 @@ In particular, this website was developed as open source and its source code is 
 
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 910px">
-<img class="card-img-top" src="/docs/governance_iso5230/6-tool/sktgithub_hu_cb45a301a2864a81.png" width="900" height="352">
+<img class="card-img-top" src="/docs/governance_iso5230/6-tool/sktgithub_hu_cb45a301a2864a81.png" width="900" height="352" alt="Sktgithub">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 

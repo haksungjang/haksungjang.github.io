@@ -114,7 +114,7 @@ Providing training on the contribution policy in this way allows a company to pr
 Creating new training materials from scratch can also be a difficult task for someone just starting this role. To help with this difficulty, NCSOFT published its internal open source training materials, including the lecture slides (PPT) and lecture script, on GitHub so anyone can use them.
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 910px">
-<img class="card-img-top" src="/docs/governance_iso5230/7-training/ncsofttraining_hu_21e2117934546a07.png" width="900" height="483">
+<img class="card-img-top" src="/docs/governance_iso5230/7-training/ncsofttraining_hu_21e2117934546a07.png" width="900" height="483" alt="Ncsofttraining">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 
@@ -130,7 +130,7 @@ In addition, Kakao, a leading domestic platform company, has also released its o
 
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 910px">
-<img class="card-img-top" src="/docs/governance_iso5230/7-training/kakaotraining_hu_9f5bd2a14896c044.png" width="900" height="507">
+<img class="card-img-top" src="/docs/governance_iso5230/7-training/kakaotraining_hu_9f5bd2a14896c044.png" width="900" height="507" alt="Kakaotraining">
 <figcaption class="card-body px-0 pt-2 pb-0">
 <p class="card-text">
 

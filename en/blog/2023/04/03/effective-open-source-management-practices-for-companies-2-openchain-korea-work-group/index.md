@@ -1,5 +1,9 @@
 # Effective Open Source Management Practices for Companies (2): OpenChain Korea Work Group
 
+> Introduces the OpenChain Korea Work Group, where Korean companies share open source management practices, and summarizes the talks from its 17th meeting, held in person in March 2023 for the first time in three years.
+
+---
+
 Site [llms.txt](/en/llms.txt)
 
 ---
