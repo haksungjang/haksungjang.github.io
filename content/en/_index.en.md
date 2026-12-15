@@ -25,6 +25,10 @@ images: [og-card.jpg]
 <div class="container">
 <h2 class="text-center mb-2">Focus areas</h2>
 <div class="tool-cards focus-cards">
+  <a class="tool-card" href="/en/docs/opensource_for_enterprise/">
+    <h3 class="tool-card__title">Enterprise open source management guide</h3>
+    <p class="tool-card__desc">The 2026 guide to setting up the organization, policies, processes, tools, and training for open source management, based on ISO/IEC 5230 and ISO/IEC 18974. It matches the OpenChain Korea Work Group guide.</p>
+  </a>
   <a class="tool-card" href="/en/docs/sbom_guide/">
     <h3 class="tool-card__title">SBOM practical guide</h3>
     <p class="tool-card__desc">A guide to producing, validating, and sharing SBOMs, together with an AI SBOM guide for models and datasets.</p>

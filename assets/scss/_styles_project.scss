@@ -389,10 +389,7 @@ a:focus-visible {
 }
 
 // ── 홈 "주력 분야" 카드 ──
-// tool 카드 스타일을 그대로 쓰고, 넓은 화면에서는 세 칸으로 나눈다.
+// tool 카드 스타일을 그대로 쓴다. 카드가 네 개라 넓은 화면에서도 2x2로 둔다.
 .focus-cards {
-  @include media-breakpoint-up(lg) {
-    grid-template-columns: repeat(3, 1fr);
-  }
   .tool-card__title { margin-bottom: $space-2; }
 }
