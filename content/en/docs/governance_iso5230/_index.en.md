@@ -1,7 +1,7 @@
 ---
 title: "A Guide to Building Enterprise Open Source Governance Based on the International Standard ISO/IEC 5230"
 linkTitle: "ISO/IEC 5230-Based Governance"
-weight: 10
+weight: 25
 type: docs
 description: >
   Explains how a company can build an open source governance system based on ISO/IEC 5230, the international standard for open source.
@@ -13,7 +13,7 @@ ISO/IEC 5230 is an international standard for open source compliance that define
 
 This content is the result of research conducted in 2021 as a research topic selected by the Korea Copyright Commission's Open Source Expert Community.
 
-**Author : Haksung Jang (haksung@sktelecom.com)**
+**Author : Haksung Jang (haksung@sk.com)**
 
 {{% /pageinfo %}}
 

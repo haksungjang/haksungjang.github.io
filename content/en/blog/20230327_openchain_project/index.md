@@ -2,7 +2,7 @@
 date: 2023-03-28
 title: "기업의 효과적인 오픈소스 관리 방안 (1) 글로벌 협력을 위한 OpenChain Project"
 linkTitle: "기업의 효과적인 오픈소스 관리 방안 (1) 글로벌 협력을 위한 OpenChain Project"
-description: 
+description: "OpenChain Project General Manager Shane Coughlan의 SK텔레콤 방문 발표를 바탕으로 OpenChain Project의 글로벌 커뮤니티와 ISO/IEC 5230 국제 표준, 중국·일본·한국 동향을 소개합니다."
 author: 장학성
 resources:
 - src: "**.{png,jpg}"

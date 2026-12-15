@@ -1,7 +1,7 @@
 ---
 title: "A Practical Guide to SBOM (Software Bill of Materials)"
 linkTitle: "SBOM Practical Guide"
-weight: 40
+weight: 5
 type: docs
 categories: ["guide"]
 tags: ["SBOM", "Supply Chain Security", "SPDX", "CycloneDX", "VEX", "CRA"]

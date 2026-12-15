@@ -2,7 +2,7 @@
 date: 2025-01-13
 title: "The AVM Lawsuit: Revisiting LGPL-2.1 User Rights and the Obligation to Provide Installation Information"
 linkTitle: "The AVM Lawsuit: Revisiting LGPL-2.1 User Rights and the Obligation to Provide Installation Information"
-description: 
+description: "Reviews the lawsuit in which router buyer Sebastian Steck sought installation information for LGPL-2.1 libraries from AVM, its outcome, and what it means for LGPL-2.1 user rights and installation obligations."
 author: Haksung Jang
 categories: ["blog"]
 tags: ["Dispute Cases", "LGPL", "AVM"]

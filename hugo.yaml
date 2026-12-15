@@ -54,18 +54,66 @@ languages:
     weight: 1
     title: 장학성 Haksung Jang
     params:
-      description: Haksung's Homepage 장학성 오픈소스 프로그램 매니저 / SK텔레콤
+      description: 소프트웨어 공급망 보안과 SBOM을 다루는 SK텔레콤 오픈소스 프로그램 매니저이자 Linux Foundation Evangelist 장학성의 웹사이트입니다.
       time_format_default: 2006-01-02
       time_format_blog: 2006-01-02
+      # 푸터 링크. 툴팁(name)이 언어마다 다르므로 언어별로 둔다.
+      links:
+        # 개인 연락 채널. 푸터 왼쪽에 노출된다.
+        user:
+          - name: 이메일 문의
+            url: "mailto:hakssung@gmail.com"
+            icon: fa fa-envelope
+          - name: X(트위터)에서 소식 받아보기
+            url: https://twitter.com/haksungjang
+            icon: fab fa-twitter
+          - name: 페이스북 팔로우하기
+            url: https://www.facebook.com/haksung.jang
+            icon: fab fa-facebook
+        # 업무 관련 채널. 푸터 오른쪽에 노출된다.
+        developer:
+          - name: GitHub 프로필
+            url: https://github.com/haksungjang
+            icon: fab fa-github
+          - name: LinkedIn 프로필
+            url: https://linkedin.com/in/haksung
+            icon: fab fa-linkedin
+          - name: 오픈소스 문의
+            url: mailto:haksung@evangelist.linuxfoundation.org
+            icon: fa fa-briefcase
   en:
     label: English
     locale: en-US
     weight: 2
     title: Haksung Jang
     params:
-      description: Haksung Jang — Open Source Program Manager at SK telecom
+      description: Haksung Jang, Open Source Program Manager at SK telecom and Linux Foundation Evangelist, working on software supply chain security and SBOM.
       time_format_default: January 2, 2006
       time_format_blog: January 2, 2006
+      # 푸터 링크. 툴팁(name)이 언어마다 다르므로 언어별로 둔다.
+      links:
+        # 개인 연락 채널. 푸터 왼쪽에 노출된다.
+        user:
+          - name: Email
+            url: "mailto:hakssung@gmail.com"
+            icon: fa fa-envelope
+          - name: Follow on X (Twitter)
+            url: https://twitter.com/haksungjang
+            icon: fab fa-twitter
+          - name: Follow on Facebook
+            url: https://www.facebook.com/haksung.jang
+            icon: fab fa-facebook
+        # 업무 관련 채널. 푸터 오른쪽에 노출된다.
+        developer:
+          - name: GitHub profile
+            url: https://github.com/haksungjang
+            icon: fab fa-github
+          - name: LinkedIn profile
+            url: https://linkedin.com/in/haksung
+            icon: fab fa-linkedin
+          - name: Open source inquiries
+            url: mailto:haksung@evangelist.linuxfoundation.org
+            icon: fa fa-briefcase
   # cSpell:disable
   # 'no':
   #   languageName: Norsk
@@ -150,7 +198,7 @@ params:
   # privacy_policy: https://policies.google.com/privacy
 
   # First one is picked as the Twitter card image if not set on page.
-  images: [featured-background.jpg]
+  images: [og-card.jpg]
 
   # Menu title if your navbar has a versions selector to access old versions of your site.
   # This menu appears only if you have at least one [params.versions] set.
@@ -173,8 +221,6 @@ params:
   # Repository configuration (URLs for in-page links to opening issues and suggesting changes)
   github_repo: https://github.com/haksungjang/haksungjang.github.io
 
-  # An optional link to a related project repo. For example, the sibling repository where your product code lives.
-  github_project_repo: https://github.com/haksungjang/haksungjang.github.io
 
   # Specify a value here if your content directory is not in your repo's root directory
   # github_subdir: ""
@@ -229,36 +275,6 @@ params:
     # add "hide_readingtime: true" to the page's front matter
     readingtime:
       enable: false
-
-  links:
-    # 개인 연락 채널. 푸터 왼쪽에 노출된다.
-    user:
-      - name: 이메일 문의
-        url: "mailto:hakssung@gmail.com"
-        icon: fa fa-envelope
-        desc: 개인 이메일로 문의하기
-      - name: Twitter
-        url: https://twitter.com/haksungjang
-        icon: fab fa-twitter
-        desc: X(트위터)에서 소식 받아보기
-      - name: Facebook
-        url: https://www.facebook.com/haksung.jang
-        icon: fab fa-facebook
-        desc: 페이스북 팔로우하기
-    # 업무 관련 채널. 푸터 오른쪽에 노출된다.
-    developer:
-      - name: GitHub
-        url: https://github.com/haksungjang
-        icon: fab fa-github
-        desc: GitHub 프로필
-      - name: LinkedIn
-        url: https://linkedin.com/in/haksung
-        icon: fab fa-linkedin
-        desc: LinkedIn 팔로우하기
-      - name: 오픈소스 문의
-        url: mailto:haksung@evangelist.linuxfoundation.org
-        icon: fa fa-envelope
-        desc: Linux Foundation Evangelist 이메일로 오픈소스 관련 문의하기
 
 module:
   # Uncomment the next line to build and serve using local docsy clone declared in the named Hugo workspace:

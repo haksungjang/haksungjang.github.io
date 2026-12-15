@@ -2,7 +2,7 @@
 date: 2024-11-12
 title: "Key Points of the EU's Three Major Digital Regulations That Korean Software Companies Need to Know"
 linkTitle: "Key Points of the EU's Three Major Digital Regulations"
-description: 
+description: "Summarizes the key requirements, timelines, and business impact of the EU Product Liability Directive (PLD), Cyber Resilience Act (CRA), and AI Act, with recommendations for Korean software companies."
 author: Haksung Jang
 categories: ["blog"]
 tags: ["AI Act", "CRA"]

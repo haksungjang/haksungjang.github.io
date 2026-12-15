@@ -1,7 +1,7 @@
 ---
 title: "SBOM(Software Bill of Materials) 실무 가이드"
 linkTitle: "SBOM 실무 가이드"
-weight: 40
+weight: 5
 type: docs
 categories: ["guide"]
 tags: ["SBOM", "공급망 보안", "SPDX", "CycloneDX", "VEX", "CRA"]

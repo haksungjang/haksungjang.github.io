@@ -2,7 +2,7 @@
 date: 2022-04-03
 title: "이너소스 도입을 위한 과제와 효과"
 linkTitle: "이너소스 도입을 위한 과제와 효과"
-description: 
+description: "오픈소스 개발 방식을 사내에 적용하는 이너소스(InnerSource)의 주요 실천 방법과 도입 효과, 도입할 때 해결할 과제, 개발자가 참여해야 하는 이유를 정리합니다."
 author: 장학성
 resources:
 - src: "**.{png,jpg}"

@@ -12,7 +12,7 @@ IgnoreDirectoryMissingTrailingSlash: true
 IgnoreInternalEmptyHash: true
 # alt 텍스트 보완은 별도로 진행 중인 작업이라 이 게이트에서는 다루지 않는다.
 # (깨진 이미지 경로 자체는 CheckImages로 계속 잡는다.)
-IgnoreAltMissing: true
+IgnoreAltMissing: false
 IgnoreAltEmpty: true
 # Google 사이트 소유 확인용 정적 파일(google<hash>.html)은 완전한 HTML5 문서가
 # 아니어도 되는 검증용 파일이라 doctype 검사에서 걸린다. 이 게이트의 목적은

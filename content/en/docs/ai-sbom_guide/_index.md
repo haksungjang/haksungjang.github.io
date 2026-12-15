@@ -1,7 +1,7 @@
 ---
 title: "AI SBOM 컴플라이언스 가이드"
 linkTitle: "AI SBOM 컴플라이언스 가이드"
-weight: 45
+weight: 10
 type: docs
 categories: ["guide"]
 tags: ["AI SBOM", "OpenChain", "ISO/IEC 5230", "ISO/IEC 42001", "컴플라이언스"]

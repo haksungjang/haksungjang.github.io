@@ -1,7 +1,7 @@
 ---
 title: "AI SBOM Compliance Guide"
 linkTitle: "AI SBOM Compliance Guide"
-weight: 45
+weight: 10
 type: docs
 categories: ["guide"]
 tags: ["AI SBOM", "OpenChain", "ISO/IEC 5230", "ISO/IEC 42001", "Compliance"]

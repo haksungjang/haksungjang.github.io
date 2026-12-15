@@ -13,7 +13,6 @@ verification_verdict: "CONDITIONAL PASS"
 sources: "공개 출처 — 법원 소송 자료(Doe v. GitHub), OpenChain ISO/IEC 5230, GitHub와 Microsoft 공식 문서, 법률 해설"
 images: ["snippet-decision-matrix.png"]
 aliases:
-  - /en/research/2026-snippet-sca-ai-coding/
   - /research/2026-snippet-sca-ai-coding/
 ---
 

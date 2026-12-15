@@ -2,7 +2,7 @@
 date: 2020-01-30
 title: "2019 FOSS Legal Issue Top 10"
 linkTitle: "2019 Top 10"
-description: "Top 10 FOSS legal developments in 2019"
+description: "DLA Piper의 Mark Radcliffe 변호사가 꼽은 2019년 오픈소스(FOSS) 법률 분야 10대 이슈를 McHardy 소송, Oracle v. Google 소송, 라이선스의 윤리적 제한 등 항목별로 정리합니다."
 author: Haksung Jang ([@haksungjang](https://haksungjang.github.io/))
 resources:
 - src: "**.{png,jpg}"

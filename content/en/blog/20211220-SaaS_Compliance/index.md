@@ -2,7 +2,7 @@
 date: 2021-12-20
 title: "SaaS로 서비스를 제공할 때에도 오픈소스 컴플라이언스가 필요한가요?"
 linkTitle: "SaaS와 컴플라이언스"
-description: "Open Source Compliance for SaaS Vendors"
+description: "Heather Meeker의 글을 바탕으로 SaaS 기업이 주의할 오픈소스 컴플라이언스 사항으로 클라이언트 측에 전달되는 소프트웨어, 네트워크 copyleft 라이선스, 향후 배포 가능성을 설명합니다."
 author: 장학성
 resources:
 - src: "**.{png,jpg}"
