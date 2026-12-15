@@ -53,6 +53,10 @@ Site [llms.txt](/llms.txt)
 <div class="container">
 <h2 class="text-center mb-2">주력 분야</h2>
 <div class="tool-cards focus-cards">
+  <a class="tool-card" href="/docs/opensource_for_enterprise/">
+    <h3 class="tool-card__title">기업 오픈소스 관리 가이드</h3>
+    <p class="tool-card__desc">ISO/IEC 5230과 ISO/IEC 18974를 근거로 조직, 정책, 프로세스, 도구, 교육을 갖추는 방법을 정리한 2026 가이드입니다. OpenChain Korea Work Group 가이드와 같은 내용입니다.</p>
+  </a>
   <a class="tool-card" href="/docs/sbom_guide/">
     <h3 class="tool-card__title">SBOM 실무 가이드</h3>
     <p class="tool-card__desc">SBOM을 만들고 검증하고 공유하는 절차를 정리한 가이드입니다. AI 모델과 데이터셋을 다루는 AI SBOM 가이드도 함께 있습니다.</p>
