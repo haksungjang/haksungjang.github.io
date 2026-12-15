@@ -25,6 +25,12 @@ updates:
       interval: "weekly"
       time: "20:00"
     open-pull-requests-limit: 10
+    # Docsy 는 0.x 판이라 마이너 판(0.18 → 0.19)에도 호환되지 않는 변경이 들어온다.
+    # 자동 병합(semver-major 만 제외)에 걸리지 않도록 마이너 이상은 받지 않고, 올릴 때는
+    # `npm run update:docsy` 로 직접 올려 레이아웃 오버라이드와 함께 검토한다.
+    ignore:
+      - dependency-name: "github.com/docsy/docsy/theme"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
     groups:
        dependencies:
           patterns:

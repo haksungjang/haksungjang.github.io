@@ -1,13 +1,25 @@
 {{/*
-  홈페이지용 "최근 글" 섹션. blog 섹션의 최신 글을 카드 목록으로 보여준다.
-  파라미터: count(기본 6), heading, more_label(모두 문자열, 언어별로 홈페이지에서 직접 전달).
-  카드 마크업은 Docsy 자체 블로그 목록(_vendor/.../layouts/blog/list.html)의
-  td-blog-posts / td-blog-posts-list 클래스를 그대로 재사용해 별도 CSS 없이 기존 스타일과 맞춘다.
+  홈페이지용 "최근 글" 섹션. 지정한 섹션의 최신 글을 카드 목록으로 보여준다.
+  파라미터(모두 문자열, 언어별로 홈페이지에서 직접 전달):
+    count       보여 줄 글 수(기본 6)
+    sections    쉼표로 구분한 섹션 이름(기본 "blog"). 예: "blog,research"
+    heading     섹션 제목
+    more_label  아래 버튼 문구
+    more_url    아래 버튼이 가리킬 경로(기본 "blog/"). 현재 언어 경로가 자동으로 붙는다.
+  카드 마크업은 Docsy 자체 블로그 목록의 td-blog-posts / td-blog-posts-list 클래스를
+  그대로 재사용해 별도 CSS 없이 기존 스타일과 맞춘다.
+  요약은 description을 먼저 쓰고, 없으면 본문 앞부분을 쓴다(blog/list.html과 같은 규칙).
 */ -}}
 {{ $count := .Get "count" | default 6 | int -}}
+{{ $sections := split (.Get "sections" | default "blog") "," -}}
 {{ $heading := .Get "heading" | default "Recent posts" -}}
 {{ $moreLabel := .Get "more_label" | default "View all posts" -}}
-{{ $posts := where site.RegularPages "Section" "blog" -}}
+{{ $moreURL := .Get "more_url" | default "blog/" -}}
+{{ $posts := where site.RegularPages "Section" "in" $sections -}}
+{{/* research 글은 폴더마다 _index.md를 쓰는 하위 섹션이라 RegularPages에 잡히지 않아 따로 더한다. */ -}}
+{{ if in $sections "research" -}}
+  {{ with site.GetPage "research" }}{{ $posts = $posts | union .Sections }}{{ end -}}
+{{ end -}}
 {{ $posts = $posts.ByDate.Reverse -}}
 {{ $posts = first $count $posts -}}
 
@@ -25,16 +37,23 @@
       <h5 class="mt-0 mb-1"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h5>
       <p class="mb-2"><small class="text-body-secondary">
         {{- .Date.Format (site.Params.time_format_blog | default "January 2, 2006") -}}
+        {{- if eq .Section "research" }} · Research{{ end -}}
       </small></p>
       {{- partial "featured-image.html" (dict "p" . "w" 250 "h" 125 "class" "float-start me-3 pt-1 d-none d-md-block") -}}
-      <p class="pt-0 mt-0">{{ .Plain | safeHTML | truncate 200 }}</p>
+      <p class="pt-0 mt-0">
+        {{- with .Description -}}
+          {{ . | markdownify | plainify | truncate 200 }}
+        {{- else -}}
+          {{ .Plain | safeHTML | truncate 200 }}
+        {{- end -}}
+      </p>
     </div>
   </li>
   {{ end -}}
 </ul>
 </div>
 <div class="text-center mt-3">
-  <a class="btn btn-outline-primary" href="/blog/">{{ $moreLabel }}</a>
+  <a class="btn btn-outline-primary" href="{{ $moreURL | relLangURL }}">{{ $moreLabel }}</a>
 </div>
 {{ end -}}
 </div>

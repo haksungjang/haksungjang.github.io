@@ -2,7 +2,7 @@
 date: 2024-11-06
 title: "To Mine or Not To Mine: 독일 법원이 AI 시대의 저작권 딜레마에 내린 판결"
 linkTitle: "독일 법원 AI 저작권 판결"
-description: 
+description: "2024년 9월 함부르크 지방법원이 LAION의 AI 학습용 데이터셋 구축을 비상업적 과학 연구 목적의 텍스트 및 데이터 마이닝(TDM)으로 보아 저작권 침해가 아니라고 판결한 사례와 의미를 정리합니다."
 author: 장학성
 categories: ["blog"]
 tags: ["AI", "분쟁사례"]

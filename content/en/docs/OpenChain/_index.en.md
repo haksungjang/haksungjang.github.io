@@ -1,7 +1,7 @@
 ---
 title: "Enterprise Open Source Compliance Guide Using OpenChain"
 linkTitle: "OpenChain Guide"
-weight: 20
+weight: 30
 description: >
   The OpenChain specification is the only international standard (ISO) for open source compliance. This guide explains how enterprises can use it to raise their level of open source compliance.
 ---

@@ -2,7 +2,7 @@
 date: 2024-02-19
 title: "French Court Orders Major Telecom Orange to Pay Damages for GPL Violation"
 linkTitle: "French Court Orders Major Telecom Orange to Pay Damages for GPL Violation"
-description: 
+description: "Reviews the February 2024 Paris Court of Appeal ruling ordering telecom operator Orange to pay 650,000 euros for using the GPL-2.0 library Lasso in a government portal without complying with the license."
 author: Haksung Jang
 resources:
 - src: "**.{png,jpg}"

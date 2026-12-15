@@ -2,7 +2,7 @@
 date: 2024-09-06
 title: "또 다시 Elasticsearch 라이선스 변경, 기업의 대응 방안은?"
 linkTitle: "Elasticsearch 라이선스 변경"
-description: 
+description: "Elasticsearch가 2024년 8월 AGPL-3.0을 라이선스 선택지로 추가하기까지의 라이선스 변경 이력과 배경을 정리하고, 기업이 취할 대응 방안을 제시합니다."
 author: 장학성
 categories: ["blog"]
 tags: ["Elastic", "AGPL"]

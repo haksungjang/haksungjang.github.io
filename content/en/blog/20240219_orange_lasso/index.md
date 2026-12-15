@@ -2,7 +2,7 @@
 date: 2024-02-19
 title: "프랑스 법원, 대형 통신사 Orange에게 GPL 위반으로 손해배상 판결"
 linkTitle: "프랑스 법원, 대형 통신사 Orange에게 GPL 위반으로 손해배상 판결"
-description: 
+description: "2024년 2월 파리 항소법원이 GPL-2.0 라이브러리 Lasso를 라이선스 조건을 지키지 않고 정부 포털 구축에 사용한 통신사 Orange에 65만 유로 배상을 명령한 판결과 시사점을 살펴봅니다."
 author: 장학성
 resources:
 - src: "**.{png,jpg}"

@@ -2,7 +2,7 @@
 date: 2024-09-06
 title: "Introduction to SPDX 3.0 and Enterprise Adoption Strategy"
 linkTitle: "SPDX 3.0 Enterprise Adoption Strategy"
-description: 
+description: "Introduces the major changes, profiles, and data model of SPDX 3.0, released in April 2024, and outlines a strategy for adopting it for SBOM management, security, and license compliance."
 author: Haksung Jang
 categories: ["blog"]
 tags: ["SPDX"]

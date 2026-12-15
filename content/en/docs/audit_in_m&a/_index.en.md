@@ -1,7 +1,7 @@
 ---
 title: "Open Source Audits in Merger and Acquisition (M&A) Transactions"
 linkTitle: "Open Source Audits in M&A"
-weight: 30
+weight: 35
 type: docs
 description: >
   Provides an overview and practical guide to open source audits in merger and acquisition (M&A)

@@ -1,0 +1,44 @@
+{{/*
+  Docsy 0.18.1 imgproc 오버라이드: <img>에 alt를 출력한다.
+  사용법: {{< imgproc 파일이름 Fit "900x600" "대체 텍스트" >}}캡션{{< /imgproc >}}
+  alt 결정 순서: 네 번째 인자 > 캡션 텍스트(꺾쇠와 출처 부분을 떼고, 비거나 주소로 시작하면 제외) > 파일 이름.
+  그 밖의 동작은 원본과 같다.
+*/ -}}
+{{ $original := .Page.Resources.GetMatch (printf "**%s*" (.Get 0)) -}}
+{{ $command := .Get 1 -}}
+{{ $options := .Get 2 -}}
+{{ if eq $command "Fit" -}}
+    {{ .Scratch.Set "image" ($original.Fit $options) -}}
+{{ else if eq $command "Resize" -}}
+    {{ .Scratch.Set "image" ($original.Resize $options) -}}
+{{ else if eq $command "Fill" -}}
+    {{ .Scratch.Set "image" ($original.Fill $options) -}}
+{{ else if eq $command "Crop" -}}
+    {{ .Scratch.Set "image" ($original.Crop $options) -}}
+{{ else -}}
+    {{ errorf "Invalid image processing command: Must be one of Fit, Fill, Crop or Resize." -}}
+{{ end -}}
+{{ $image := .Scratch.Get "image" -}}
+{{ $alt := .Get 3 | default "" -}}
+{{ if not $alt -}}
+  {{ $caption := .Inner | markdownify | plainify | htmlUnescape -}}
+  {{/* "< 설명, 출처 - 주소 >" 형태의 캡션에서 꺾쇠와 출처 부분을 떼고 설명만 남긴다. */ -}}
+  {{ $caption = $caption | replaceRE `[<>]` "" | replaceRE `(?i),?\s*(출처|source)\s*[-:：].*$` "" | strings.TrimSpace -}}
+  {{ if and $caption (not (hasPrefix $caption "http")) -}}
+    {{ $alt = $caption -}}
+  {{ else -}}
+    {{ $alt = $original.Name | path.BaseName | replaceRE "[-_]+" " " | humanize -}}
+  {{ end -}}
+{{ end -}}
+
+<figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: {{ add $image.Width 10 -}}px">
+<img class="card-img-top" src="{{- $image.RelPermalink -}}" width="{{- $image.Width -}}" height="{{- $image.Height -}}" alt="{{ $alt }}">
+{{ with .Inner -}}
+<figcaption class="card-body px-0 pt-2 pb-0">
+<p class="card-text">
+{{/* Do **not** remove this comment! It ends above html block! See https://spec.commonmark.org/0.30/#html-blocks, 7. */}}
+{{ . }}{{ with $image.Params.byline }}<small class="text-body-secondary"><br/>{{ . }}</small>{{ end }}
+</p>
+</figcaption>
+{{ end -}}
+</figure>

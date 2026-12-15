@@ -1,7 +1,7 @@
 ---
 title: "국제표준(ISO/IEC 5230)에 기반한 기업 오픈소스 거버넌스 구축 가이드"
 linkTitle: "ISO/IEC 5230 기반 거버넌스"
-weight: 10
+weight: 25
 type: docs
 description: >
   오픈소스 국제 표준인 ISO/IEC 5230에 기반한 기업의 오픈소스 거버넌스 체계 구축 방법을 설명한다. 
@@ -13,7 +13,7 @@ ISO/IEC 5230은 오픈소스 컴플라이언스를 위한 국제 표준으로 �
 
 이 내용은 2021년 한국저작권위원회 오픈소스 전문가 커뮤니티 연구 주제로 선정하여 연구한 결과이다. 
 
-**Author : 장학성 (haksung@sktelecom.com)**
+**Author : 장학성 (haksung@sk.com)**
 
 {{% /pageinfo %}}
 

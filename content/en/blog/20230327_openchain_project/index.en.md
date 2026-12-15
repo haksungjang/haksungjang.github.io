@@ -2,7 +2,7 @@
 date: 2023-03-28
 title: "Effective Corporate Open Source Management (1): The OpenChain Project for Global Collaboration"
 linkTitle: "Effective Corporate Open Source Management (1): The OpenChain Project for Global Collaboration"
-description: 
+description: "Based on OpenChain Project General Manager Shane Coughlan's talk at SK Telecom, introduces the OpenChain global community, the ISO/IEC 5230 international standard, and trends in China, Japan, and Korea."
 author: Haksung Jang
 resources:
 - src: "**.{png,jpg}"

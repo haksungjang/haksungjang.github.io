@@ -2,7 +2,7 @@
 date: 2024-09-06
 title: "SPDX 3.0 소개와 기업 도입 전략"
 linkTitle: "SPDX 3.0 기업 도입 전략"
-description: 
+description: "2024년 4월 공개된 SPDX 3.0의 주요 변경 사항과 프로필, 데이터 모델을 소개하고, SBOM 관리와 보안, 라이선스 컴플라이언스에 SPDX 3.0을 도입하는 전략을 정리합니다."
 author: 장학성
 categories: ["blog"]
 tags: ["SPDX"]

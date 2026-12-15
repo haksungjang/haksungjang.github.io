@@ -3,7 +3,7 @@ date: 2026-02-20
 lastmod: 2026-07-23
 title: "Rockchip and FFmpeg: A License Dispute Case Study"
 linkTitle: "Rockchip and FFmpeg: A License Dispute Case Study"
-description: 
+description: "Analyzes how Rockchip's repository was taken down by a DMCA notice after it stripped copyright notices from FFmpeg's LGPL 2.1 code and relicensed it as Apache-2.0, and lists checks for companies using vendor SDKs."
 author: Haksung Jang
 categories: ["blog"]
 tags: ["Dispute Case", "LGPL", "FFmpeg"]

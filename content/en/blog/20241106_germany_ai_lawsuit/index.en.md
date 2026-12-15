@@ -2,7 +2,7 @@
 date: 2024-11-06
 title: "To Mine or Not To Mine: A German Court's Ruling on the Copyright Dilemma of the AI Era"
 linkTitle: "German Court's AI Copyright Ruling"
-description: 
+description: "Explains the September 2024 Hamburg Regional Court ruling that LAION's building of an AI training dataset was text and data mining (TDM) for non-commercial scientific research and did not infringe copyright."
 author: Haksung Jang
 categories: ["blog"]
 tags: ["AI", "Dispute Cases"]

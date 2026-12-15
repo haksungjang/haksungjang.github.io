@@ -3,7 +3,7 @@ date: 2026-02-20
 lastmod: 2026-07-23
 title: "Rockchip과 FFmpeg의 라이선스 분쟁 사례"
 linkTitle: "Rockchip과 FFmpeg의 라이선스 분쟁 사례"
-description: 
+description: "Rockchip이 FFmpeg의 LGPL 2.1 코드에서 저작권 고지를 지우고 Apache-2.0으로 재배포해 DMCA 통지로 저장소가 내려간 사례를 분석하고, 벤더 SDK를 쓸 때 기업이 점검할 사항을 정리합니다."
 author: 장학성
 categories: ["blog"]
 tags: ["분쟁사례", "LGPL", "FFmpeg"]

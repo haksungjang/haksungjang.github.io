@@ -2,7 +2,7 @@
 date: 2022-04-03
 title: "Challenges and Effects of Adopting InnerSource"
 linkTitle: "Challenges and Effects of Adopting InnerSource"
-description: 
+description: "Summarizes the key practices of InnerSource, which applies open source development methods inside a company, along with its benefits, adoption challenges, and why developers should take part."
 author: Haksung Jang
 resources:
 - src: "**.{png,jpg}"

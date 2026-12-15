@@ -37,7 +37,7 @@
 					<div class="research-card__meta">
 						<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
 						{{ if and .Lastmod (ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02")) -}}
-							<span class="research-card__updated">(갱신 {{ .Lastmod.Format "2006-01-02" }})</span>
+							<span class="research-card__updated">({{ T "ui_updated" }} {{ .Lastmod.Format "2006-01-02" }})</span>
 						{{- end }}
 					</div>
 					{{ with .Params.tags }}

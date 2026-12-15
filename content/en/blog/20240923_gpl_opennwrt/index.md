@@ -2,7 +2,7 @@
 date: 2024-09-23
 title: "중국 저작권 침해 소송 사례 “GPL 기반 소프트웨어 제품은 어차피 소스 공개 의무가 있으니 배껴도 되는 것 아닌가요?"
 linkTitle: "중국 저작권 침해 소송 사례"
-description: 
+description: "OpenWRT 기반 소프트웨어를 베낀 피고가 GPL 소스 공개 의무를 내세워 저작권을 부정했으나, 중국 최고인민법원이 GPL 준수 여부와 저작권 보호는 별개라고 판단한 사례를 살펴봅니다."
 author: 장학성
 categories: ["blog"]
 tags: ["GPL", "분쟁사례"]

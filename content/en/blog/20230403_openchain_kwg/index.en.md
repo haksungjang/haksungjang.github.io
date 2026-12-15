@@ -2,7 +2,7 @@
 date: 2023-04-03
 title: "Effective Open Source Management Practices for Companies (2): OpenChain Korea Work Group"
 linkTitle: "Effective Open Source Management Practices for Companies (2): OpenChain Korea Work Group"
-description: 
+description: "Introduces the OpenChain Korea Work Group, where Korean companies share open source management practices, and summarizes the talks from its 17th meeting, held in person in March 2023 for the first time in three years."
 author: Haksung Jang
 resources:
 - src: "**.{png,jpg}"
