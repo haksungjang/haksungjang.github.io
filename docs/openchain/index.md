@@ -10,7 +10,7 @@ Site [llms.txt](/llms.txt)
 
 <div class="pageinfo pageinfo-primary">
 
-정보통신산업진흥원(NIPA)이 주관하고 오픈업에서 연구를 수행하여 기업이 오픈소스 컴플라이언스의 국제 표준인 OpenChain 규격을 준수하기 위해 필요한 사항들을 설명하는 해설서를 가이드 형태로 제작하였습니다. : [기업 공개SW 거버넌스 OpenChain 2.0 해설](https://www.oss.kr/oss_guide/show/7050bff0-d06b-43f0-99a6-9975afcd486f)
+정보통신산업진흥원(NIPA)이 주관하고 오픈업에서 연구를 수행하여 기업이 오픈소스 컴플라이언스의 국제 표준인 OpenChain 규격을 준수하기 위해 필요한 사항들을 설명하는 해설서를 가이드 형태로 제작하였습니다. : [기업 공개SW 거버넌스 OpenChain 2.0 해설](https://web.archive.org/web/20240810232023/https://www.oss.kr/oss_guide/show/7050bff0-d06b-43f0-99a6-9975afcd486f)
 
 여기서는 이 해설서의 개정본 원고를 작성하고 있습니다.
 
@@ -227,10 +227,10 @@ OpenChain 적합 프로그램을 보유한 기업에는 OpenChain 로고를 사�
 [^AlektoMetis]: AlektoMetis - https://alektometis.com/, 
 [^SourceCodeControl]: Source Code Control - https://sourcecodecontrol.co/
 
-국내에서는 이와 유사한 프로그램을 NIPA의 [오픈업](https://www.oss.kr/open_up_intro)[^openup]에서 국내 기업 대상으로 [공개소프트웨어 활용지원 프로그램](https://www.oss.kr/news/show/49e410fb-604d-4d35-ba25-8286b5f2c50d)[^program]을 통해 무료로 제공한다. 
+국내에서는 이와 유사한 프로그램을 NIPA의 [오픈업](https://web.archive.org/web/20251209141944/https://www.oss.kr/open_up_intro)[^openup]에서 국내 기업 대상으로 [공개소프트웨어 활용지원 프로그램](https://web.archive.org/web/20250709164701/https://www.oss.kr/news/show/49e410fb-604d-4d35-ba25-8286b5f2c50d)[^program]을 통해 무료로 제공한다. 
 
-[^openup]: 오픈업 - https://www.oss.kr/open_up_intro
-[^program]: 공개소프트웨어 활용 지원 프로그램 - https://www.oss.kr/news/show/49e410fb-604d-4d35-ba25-8286b5f2c50d
+[^openup]: 오픈업 - https://web.archive.org/web/20251209141944/https://www.oss.kr/open_up_intro
+[^program]: 공개소프트웨어 활용 지원 프로그램 - https://web.archive.org/web/20250709164701/https://www.oss.kr/news/show/49e410fb-604d-4d35-ba25-8286b5f2c50d
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 910px">
 <img class="card-img-top" src="/docs/openchain/openup2_hu_e43a66d680a87051.png" width="900" height="600" alt="OpenUp 주요 업무">
@@ -1090,9 +1090,9 @@ Verification Material(s):
 |---|:---|
 |  | Have you implemented a procedure that handles at least the following common open source license use cases for the open source components of each supplied Supplied Software release?<br><br>i - distributed in binary form;<br>ii - distributed in source form;<br>iii - integrated with other open source such that it may trigger copyleft obligations;<br>iv - contains modified open source;<br>v - contains open source or other software under an incompatible license interacting with other components within the Supplied Software;<br>vi - contains open source with attribution requirements.|
 
-오픈소스 라이선스를 제대로 준수하기 위해서는 오픈소스 라이선스별로 요구하는 사항에 대해 정확히 알고 있어야 한다. 하지만 개별 소프트웨어 개발자가 이를 일일이 파악하는 것은 어려우므로 오픈소스 책임자는 자주 사용되는 오픈소스 라이선스에 대해 일반적인 사용 사례별 요구사항/주의사항을 정리하여 회사 내부에 공유하는 것이 좋다. 오픈소스 라이선스에 대한 일반적인 가이드와 라이선스 의무 요약 자료는 NIPA에서 제공하는 [공개소프트웨어 라이선스 가이드](https://www.oss.kr/oss_license)[^nipa-license]를 참고할 수 있다. 또한, 소프트웨어의 사용 사례별 라이선스 의무를 분석한 SK텔레콤의 오픈소스 라이선스 가이드[^gpl]도 좋은 사례가 된다. 
+오픈소스 라이선스를 제대로 준수하기 위해서는 오픈소스 라이선스별로 요구하는 사항에 대해 정확히 알고 있어야 한다. 하지만 개별 소프트웨어 개발자가 이를 일일이 파악하는 것은 어려우므로 오픈소스 책임자는 자주 사용되는 오픈소스 라이선스에 대해 일반적인 사용 사례별 요구사항/주의사항을 정리하여 회사 내부에 공유하는 것이 좋다. 오픈소스 라이선스에 대한 일반적인 가이드와 라이선스 의무 요약 자료는 NIPA에서 제공하는 [공개소프트웨어 라이선스 가이드](https://web.archive.org/web/20251213203719/https://www.oss.kr/oss_license)[^nipa-license]를 참고할 수 있다. 또한, 소프트웨어의 사용 사례별 라이선스 의무를 분석한 SK텔레콤의 오픈소스 라이선스 가이드[^gpl]도 좋은 사례가 된다. 
 
-[^nipa-license]: NIPA 공개소프트웨어 라이선스 가이드 - https://www.oss.kr/oss_license
+[^nipa-license]: NIPA 공개소프트웨어 라이선스 가이드 - https://web.archive.org/web/20251213203719/https://www.oss.kr/oss_license
 
 [^gpl]: SK텔레콤 오픈소스 라이선스 가이드 - https://sktelecom.github.io/guide/use/obligation/gpl-2.0/
 

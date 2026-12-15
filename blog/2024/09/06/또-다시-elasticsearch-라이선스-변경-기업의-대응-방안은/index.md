@@ -55,7 +55,7 @@ Elastic이 **AGPL-3.0**을 선택한 이유는 다음과 같습니다:
 
 Elastic의 이 결정은 커뮤니티와의 관계 회복을 시도하는 동시에, 여전히 상업적 사용을 통제하려는 전략적 선택으로 볼 수 있습니다. 
 
-그러나 일부 전문가들은 이러한 변화가 커뮤니티의 신뢰를 빠르게 회복할 수 있을지에 대해 의문을 제기하고 [있습니다](https://www.infoq.com/news/2024/09/elastic-open-source-agpl/). 또한, OpenSearch의 성공이 Elastic의 이번 결정에 영향을 미쳤을 수 있다는 분석도 [있습니다](https://www.computing.co.uk/news/4352646/elastic-returns-open-source-fold).
+그러나 일부 전문가들은 이러한 변화가 커뮤니티의 신뢰를 빠르게 회복할 수 있을지에 대해 의문을 제기하고 [있습니다](https://www.infoq.com/news/2024/09/elastic-open-source-agpl/). 또한, OpenSearch의 성공이 Elastic의 이번 결정에 영향을 미쳤을 수 있다는 분석도 [있습니다](https://web.archive.org/web/20240915105848/https://www.computing.co.uk/news/4352646/elastic-returns-open-source-fold).
 
 
 ---

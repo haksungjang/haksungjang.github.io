@@ -82,25 +82,25 @@ OSPO는 오픈소스 환경에서 코드 관리에 대한 가이드와 정책을
 
 > TODO Group은 기업이 OSPO를 설립하고 운영하기 위한 가이드를 제공합니다. 
 
-* [How to Create an Open Source Program](https://todogroup.org/guides/create-program)
-* [Measuring Your Open Source Program](https://todogroup.org/guides/measuring)
-* [Tools for Managing Your Open Source Program](https://todogroup.org/guides/management-tools)
+* [How to Create an Open Source Program](https://todogroup.org/resources/guides/how-to-create-an-open-source-program-office/)
+* [Measuring Your Open Source Program](https://todogroup.org/resources/guides/measuring-your-open-source-programs-success/)
+* [Tools for Managing Your Open Source Program](https://todogroup.org/resources/guides/tools-for-managing-open-source-programs/)
 
 
 ## OSPO Examples
 
 > TODO Group은 Microsoft, Faceboo, Uber 등 오픈소스를 효과적으로 활용하는 기업들이 어떻게 OSPO를 운영하고 있는지, 각 기업의 사례를 취합하여 공개하였습니다. 
 
-* [Autodesk](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/autodesk.md)
-* [Capital One](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/capitalone.md)
-* [Comcast](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/comcast.md)
-* [Facebook](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/facebook.md)
-* [Microsoft](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/microsoft.md)
-* [Red Hat](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/redhat.md)
-* [Salesforce](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/salesforce.md)
-* [SAP](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/sap.md)
-* [Uber](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/uber.md)
-* [Yahoo/Verizon Media](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/oath.md)
+* [Autodesk](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/autodesk.md)
+* [Capital One](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/capitalone.md)
+* [Comcast](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/comcast.md)
+* [Facebook](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/facebook.md)
+* [Microsoft](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/microsoft.md)
+* [Red Hat](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/redhat.md)
+* [Salesforce](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/salesforce.md)
+* [SAP](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/sap.md)
+* [Uber](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/uber.md)
+* [Yahoo/Verizon Media](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/oath.md)
 
 ---
 

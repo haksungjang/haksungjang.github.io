@@ -34,7 +34,7 @@ Site [llms.txt](/en/llms.txt)
 
 ## 1. Introduction and the Problem
 
-FOSS license compliance issues related to Docker technology have been a major subject of research in recent years. In particular, Armijn Hemel's white paper, "[Docker Containers for Legal Professionals](https://www.linuxfoundation.org/wp-content/uploads/Docker-Containers-for-Legal-Professionals-Whitepaper_042420.pdf)"<sup><a name="footnote_1_return"></a>[1](#footnote_1)</sup>, which explains the technical foundations of Docker and raises related license compliance issues, provides an extensive analysis. Hemel openly raised the question of who is responsible for the license compliance of the software components that a recipient of a Dockerfile downloads from a third party in order to use the Dockerfile. 
+FOSS license compliance issues related to Docker technology have been a major subject of research in recent years. In particular, Armijn Hemel's white paper, "[Docker Containers for Legal Professionals](https://www.linuxfoundation.org/hubfs/Reports/Docker-Containers-for-Legal-Professionals-Whitepaper_042420.pdf)"<sup><a name="footnote_1_return"></a>[1](#footnote_1)</sup>, which explains the technical foundations of Docker and raises related license compliance issues, provides an extensive analysis. Hemel openly raised the question of who is responsible for the license compliance of the software components that a recipient of a Dockerfile downloads from a third party in order to use the Dockerfile. 
 
 Almost all FOSS licenses tie compliance with license obligations to "distribution" (or, in the case of GPL-3.0, "conveying"). Because most licenses do not further define what "distribution" or "conveying" means within the license itself, the definition of "distribution" must be determined by reference to the applicable copyright law<sup><a name="footnote_2_return"></a>[2](#footnote_2)</sup>. 
 
@@ -61,7 +61,7 @@ A preconfigured container can be distributed as a "Docker image," which, in addi
 
 ![Diagram showing layers stacking on an ubuntu base image (nginx, then a web app layer) to form a Docker image, and a read/write (R/W) layer being added on top to form a Docker container](./image-layer.png)
 
-*Layer storage method: https://cultivo-hy.github.io/docker/image/usage/2019/03/14/Docker정리/*
+*Layer storage method: [https://cultivo-hy.github.io/docker/image/usage/2019/03/14/Docker정리/](https://cultivo-hy.github.io/docker/image/usage/2019/03/14/Docker%EC%A0%95%EB%A6%AC/)*
 
 ### Dockerfile
 
@@ -250,7 +250,7 @@ However, if the relevant repository does not fully satisfy the license obligatio
 > ![cc](./cc.png)
 
 ---
-<a name="footnote_1">1</a>: Hemel, Armijn, (2020), ‘Docker Containers for Legal Professionals,’ [pdf] Available at: <https://www.linuxfoundation.org/wp-content/uploads/Docker-Containers-for-Legal-Professionals-Whitepaper_042420.pdf> [Accessed 16 February 2021]. See also Peterson, Scott, (2020), ‘Making compliance scalable in a container world.’ Available at: <https://opensource.com/article/20/7/compliance-containers> [Accessed 16 February 2021]. [⏎](#footnote_1_return)
+<a name="footnote_1">1</a>: Hemel, Armijn, (2020), ‘Docker Containers for Legal Professionals,’ [pdf] Available at: <https://www.linuxfoundation.org/hubfs/Reports/Docker-Containers-for-Legal-Professionals-Whitepaper_042420.pdf> [Accessed 16 February 2021]. See also Peterson, Scott, (2020), ‘Making compliance scalable in a container world.’ Available at: <https://opensource.com/article/20/7/compliance-containers> [Accessed 16 February 2021]. [⏎](#footnote_1_return)
 
 <a name="footnote_2">2</a>: Sec. 0 GPL-3.0 provides as follows: “To ‘convey'‘ a work means any kind of propagation that enables other parties to make or receive copies.” and “To ’propagate’ a work means to do anything with it that, without permission, would make you directly or secondarily liable for infringement under applicable copyright law, except executing it on a computer or modifying a private copy.”[⏎](#footnote_2_return)
 

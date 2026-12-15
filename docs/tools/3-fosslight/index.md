@@ -38,7 +38,7 @@ FOSSLight는 FOSSLight Scanner와 FOSSLight Hub로 구성됩니다. FOSSLight Sc
     - 다음 명령어를 실행하여 FOSSLight GitHub 저장소를 복제합니다.
     
     ```bash
-    git clone <https://github.com/fosslight/fosslight_hub.git>
+    git clone <https://github.com/fosslight/fosslight.git>
     cd fosslight_hub
     
     ```
@@ -194,6 +194,6 @@ FOSSLight Scanner는 CLI를 통해 소스 코드, 바이너리, 컨테이너 이
 ### 6 추가 정보
 
 - FOSSLight 공식 웹사이트: https://fosslight.org/
-- FOSSLight GitHub 저장소: https://github.com/fosslight/fosslight_hub
+- FOSSLight GitHub 저장소: https://github.com/fosslight/fosslight
 - SPDX 공식 웹사이트: https://spdx.dev/
 - CycloneDX 공식 웹사이트: https://cyclonedx.org/

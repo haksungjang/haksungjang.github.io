@@ -30,7 +30,7 @@ As a result of the lawsuit, the German court ordered AVM to pay Steck's attorney
 
 ### Background
 
-In May 2021, German software developer Sebastian Steck purchased AVM's popular [Fritz!Box 4020](https://en.avm.de/products/fritzbox/fritzbox-4020/) router. Steck requested the source code used in the firmware of this router, and this is where the problem arose. The source code AVM provided did not allow him to reinstall modified software on the router.
+In May 2021, German software developer Sebastian Steck purchased AVM's popular [Fritz!Box 4020](https://web.archive.org/web/20211202161608/https://en.avm.de/products/fritzbox/fritzbox-4020/) router. Steck requested the source code used in the firmware of this router, and this is where the problem arose. The source code AVM provided did not allow him to reinstall modified software on the router.
 
 
 ### Legal Basis of the Lawsuit

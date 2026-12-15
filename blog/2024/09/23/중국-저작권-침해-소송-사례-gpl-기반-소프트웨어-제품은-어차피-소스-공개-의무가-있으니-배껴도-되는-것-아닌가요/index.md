@@ -24,7 +24,7 @@ Site [llms.txt](/llms.txt)
 
 ![왕징이 개발한 OfficeTen SDG 1800 융합 통신 스마트 게이트웨이 제품 사진](./1800.png)
 
-> OfficeTen SDG 1800 by Wangjing - [http://www.cncr-it.com/product_detail.php?sid=26&cid=133&id=388](http://www.cncr-it.com/product_detail.php?sid=26&cid=133&id=388)
+> OfficeTen SDG 1800 by Wangjing - [http://www.cncr-it.com/product_detail.php?sid=26&cid=133&id=388](https://web.archive.org/web/20250429201940/http://www.cncr-it.com/product_detail.php?sid=26&cid=133&id=388)
 
 이 제품에 내장된 'OfficeTen1800' 소프트웨어는 오픈소스 프레임워크인 'OpenWRT'를 기반으로 개발되었으며, 2013년 국가판권국에서 저작권 등록 증서를 취득했습니다.
 

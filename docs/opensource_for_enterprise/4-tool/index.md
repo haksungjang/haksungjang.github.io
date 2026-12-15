@@ -37,7 +37,7 @@ Site [llms.txt](/llms.txt)
 
 FOSSology는 기업들이 무료로 사용할 수 있으며, 오픈소스 커뮤니티의 지속적인 개선과 지원을 받고 있습니다.
 
-FOSSology의 설치 및 사용 방법은 [FOSSology 가이드](https://openchain-project.github.io/OpenChain-KWG/guide/governance_iso5230/appendix/3-tools/fossology/)를 참조하시기 바랍니다.
+FOSSology의 설치 및 사용 방법은 [FOSSology 가이드](https://korea-wg.openchainproject.org/guide/archive/governance_iso5230/appendix/3-tools/fossology/)를 참조하시기 바랍니다.
 
 ### (2) SCANOSS
 
@@ -144,7 +144,7 @@ SBOM은 스프레드시트 프로그램으로도 관리할 수 있지만, 공급
 
 
 
-SW360의 설치 및 사용 방법은 [SW360 가이드](https://openchain-project.github.io/OpenChain-KWG/guide/governance_iso5230/appendix/3-tools/sw360/)에서 확인할 수 있습니다.
+SW360의 설치 및 사용 방법은 [SW360 가이드](https://korea-wg.openchainproject.org/guide/archive/governance_iso5230/appendix/3-tools/sw360/)에서 확인할 수 있습니다.
 
 ### (2) FOSSLight
 
@@ -210,11 +210,11 @@ LG전자는 FOSSLight를 수년간 사용하여 전사적으로 SBOM을 관리�
 - 프로젝트별 보안 취약점 조회
 - 새로 공개된 취약점의 기존 제품 영향 추적
 
-SW360으로 보안취약점을 관리하는 방법은 [SW360 가이드](https://openchain-project.github.io/OpenChain-KWG/guide/governance_iso5230/appendix/3-tools/sw360/)를 참고할 수 있습니다.
+SW360으로 보안취약점을 관리하는 방법은 [SW360 가이드](https://korea-wg.openchainproject.org/guide/archive/governance_iso5230/appendix/3-tools/sw360/)를 참고할 수 있습니다.
 
 ### (3) FOSSLight
 
-[FOSSLight](https://fosslight.org/ko/)도 이와 유사하게 보안취약점 정보를 자동으로 취득하고, 보안취약점이 검출된 프로젝트 정보를 자동으로 확인하여 필요 시 메일 등 알림을 제공합니다.
+[FOSSLight](https://fosslight.org/)도 이와 유사하게 보안취약점 정보를 자동으로 취득하고, 보안취약점이 검출된 프로젝트 정보를 자동으로 확인하여 필요 시 메일 등 알림을 제공합니다.
 
 
 이러한 도구들을 활용하여 기업은 ISO/IEC 18974의 요구사항을 충족하면서 효과적으로 오픈소스 보안 취약점을 관리할 수 있습니다.

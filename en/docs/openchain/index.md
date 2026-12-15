@@ -10,7 +10,7 @@ Site [llms.txt](/en/llms.txt)
 
 <div class="pageinfo pageinfo-primary">
 
-The National IT Industry Promotion Agency (NIPA) sponsored this work, and Open UP conducted the research to produce a guide explaining what enterprises need to comply with the OpenChain specification, the international standard for open source compliance. : [Enterprise Open Source Governance OpenChain 2.0 Guide](https://www.oss.kr/oss_guide/show/7050bff0-d06b-43f0-99a6-9975afcd486f)
+The National IT Industry Promotion Agency (NIPA) sponsored this work, and Open UP conducted the research to produce a guide explaining what enterprises need to comply with the OpenChain specification, the international standard for open source compliance. : [Enterprise Open Source Governance OpenChain 2.0 Guide](https://web.archive.org/web/20240810232023/https://www.oss.kr/oss_guide/show/7050bff0-d06b-43f0-99a6-9975afcd486f)
 
 Here, we are writing the manuscript for a revised edition of this guide.
 
@@ -227,10 +227,10 @@ Companies that provide independent assessment include [AlektoMetis](https://alek
 [^AlektoMetis]: AlektoMetis - https://alektometis.com/, 
 [^SourceCodeControl]: Source Code Control - https://sourcecodecontrol.co/
 
-In Korea, NIPA's [Open UP](https://www.oss.kr/open_up_intro)[^openup] offers a similar program free of charge to domestic companies through the [Open Source Software Utilization Support Program](https://www.oss.kr/news/show/49e410fb-604d-4d35-ba25-8286b5f2c50d)[^program].
+In Korea, NIPA's [Open UP](https://web.archive.org/web/20251209141944/https://www.oss.kr/open_up_intro)[^openup] offers a similar program free of charge to domestic companies through the [Open Source Software Utilization Support Program](https://web.archive.org/web/20250709164701/https://www.oss.kr/news/show/49e410fb-604d-4d35-ba25-8286b5f2c50d)[^program].
 
-[^openup]: Open UP - https://www.oss.kr/open_up_intro
-[^program]: Open Source Software Utilization Support Program - https://www.oss.kr/news/show/49e410fb-604d-4d35-ba25-8286b5f2c50d
+[^openup]: Open UP - https://web.archive.org/web/20251209141944/https://www.oss.kr/open_up_intro
+[^program]: Open Source Software Utilization Support Program - https://web.archive.org/web/20250709164701/https://www.oss.kr/news/show/49e410fb-604d-4d35-ba25-8286b5f2c50d
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 910px">
 <img class="card-img-top" src="/docs/openchain/openup2_hu_e43a66d680a87051.png" width="900" height="600" alt="Open UP key tasks">
@@ -1054,9 +1054,9 @@ The questions required by [OpenChain self-certification](https://certification.o
 |---|:---|
 |  |  |
 
-To properly comply with open source licenses, one must accurately understand the requirements of each license. However, since it is difficult for individual software developers to grasp all of this on their own, it is advisable for the open source lead to compile the requirements and precautions for common use cases of frequently used open source licenses and share them internally. For a general guide to open source licenses and a summary of license obligations, see the [Open Source Software License Guide](https://www.oss.kr/oss_license)[^nipa-license] provided by NIPA. SK telecom's open source license guide[^gpl], which analyzes license obligations by software use case, is also a good example.
+To properly comply with open source licenses, one must accurately understand the requirements of each license. However, since it is difficult for individual software developers to grasp all of this on their own, it is advisable for the open source lead to compile the requirements and precautions for common use cases of frequently used open source licenses and share them internally. For a general guide to open source licenses and a summary of license obligations, see the [Open Source Software License Guide](https://web.archive.org/web/20251213203719/https://www.oss.kr/oss_license)[^nipa-license] provided by NIPA. SK telecom's open source license guide[^gpl], which analyzes license obligations by software use case, is also a good example.
 
-[^nipa-license]: NIPA Open Source Software License Guide - https://www.oss.kr/oss_license
+[^nipa-license]: NIPA Open Source Software License Guide - https://web.archive.org/web/20251213203719/https://www.oss.kr/oss_license
 
 [^gpl]: SK telecom Open Source License Guide - https://sktelecom.github.io/guide/use/obligation/gpl-2.0/
 

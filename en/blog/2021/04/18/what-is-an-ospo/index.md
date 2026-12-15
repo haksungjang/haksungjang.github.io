@@ -82,25 +82,25 @@ The OSPO's responsibilities in this area are as follows.
 
 > TODO Group provides guides for companies to establish and operate an OSPO.
 
-* [How to Create an Open Source Program](https://todogroup.org/guides/create-program)
-* [Measuring Your Open Source Program](https://todogroup.org/guides/measuring)
-* [Tools for Managing Your Open Source Program](https://todogroup.org/guides/management-tools)
+* [How to Create an Open Source Program](https://todogroup.org/resources/guides/how-to-create-an-open-source-program-office/)
+* [Measuring Your Open Source Program](https://todogroup.org/resources/guides/measuring-your-open-source-programs-success/)
+* [Tools for Managing Your Open Source Program](https://todogroup.org/resources/guides/tools-for-managing-open-source-programs/)
 
 
 ## OSPO Examples
 
 > TODO Group has compiled and published case studies of how companies that make effective use of open source, such as Microsoft, Facebook, and Uber, run their OSPOs.
 
-* [Autodesk](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/autodesk.md)
-* [Capital One](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/capitalone.md)
-* [Comcast](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/comcast.md)
-* [Facebook](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/facebook.md)
-* [Microsoft](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/microsoft.md)
-* [Red Hat](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/redhat.md)
-* [Salesforce](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/salesforce.md)
-* [SAP](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/sap.md)
-* [Uber](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/uber.md)
-* [Yahoo/Verizon Media](https://github.com/todogroup/todogroup.github.io/blob/master/content/en/guides/casestudies/oath.md)
+* [Autodesk](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/autodesk.md)
+* [Capital One](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/capitalone.md)
+* [Comcast](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/comcast.md)
+* [Facebook](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/facebook.md)
+* [Microsoft](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/microsoft.md)
+* [Red Hat](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/redhat.md)
+* [Salesforce](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/salesforce.md)
+* [SAP](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/sap.md)
+* [Uber](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/uber.md)
+* [Yahoo/Verizon Media](https://github.com/todogroup/todogroup.github.io/blob/main/content/en/case-studies/oath.md)
 
 ---
 

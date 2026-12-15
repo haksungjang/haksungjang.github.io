@@ -53,7 +53,7 @@ Transparency* 3판과 2025년 최소 요소 개정 초안입니다. 두 문서�
 
 The White House (2021). *Executive Order 14028 — Improving the Nation's Cybersecurity*, 86 FR 26633.
 <https://www.federalregister.gov/documents/2021/05/17/2021-10460/improving-the-nations-cybersecurity>.
-OMB (2022). *M-22-18*. <https://www.whitehouse.gov/wp-content/uploads/2022/09/M-22-18.pdf>. CISA
+OMB (2022). *M-22-18*. <https://bidenwhitehouse.archives.gov/wp-content/uploads/2022/09/M-22-18.pdf>. CISA
 SBOM 자료 허브 <https://www.cisa.gov/sbom>. (모두 접속: 2026-06-14)
 
 ---

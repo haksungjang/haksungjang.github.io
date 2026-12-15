@@ -199,7 +199,7 @@ By designating and documenting the OSPO organization in this way, an enterprise 
 
 In fact, more important than the documentation itself is appointing an owner who will faithfully carry out the actual work, and supporting that owner in acquiring the necessary competencies.
 
-Taking part in systematic training, such as the [Open Source License Professional Training](https://www.olis.or.kr/consulting/openswStudy.do) offered by the Korea Copyright Commission or the [NIPA Open Software Management Academy](https://www.oss.kr/oss_data/show/448d2e96-6819-45f4-b114-73cd41b3e9d3), is also very helpful.
+Taking part in systematic training, such as the [Open Source License Professional Training](https://www.olis.or.kr/consulting/openswStudy.do) offered by the Korea Copyright Commission or the [NIPA Open Software Management Academy](https://web.archive.org/web/20251117160309/https://www.oss.kr/oss_data/show/448d2e96-6819-45f4-b114-73cd41b3e9d3), is also very helpful.
 
 The roles of the Open Source Program Manager and the Security role are becoming increasingly important. The Open Source Program Manager must also have a basic understanding of open source security assurance, and the Security role needs an understanding of new security requirements such as [SBOM](https://www.cisa.gov/sbom) (Software Bill of Materials) management.
 

@@ -37,7 +37,7 @@ In the end, Lightbend also gave up sustaining the Apache-2.0 open source model, 
 
 BUSL-1.1 had already been applied to several projects that used to be open source, even before Akka.
 - [MariaDB](https://mariadb.com/bsl-faq-mariadb/)
-- [CockroachDB](https://www.cockroachlabs.com/blog/oss-relicensing-cockroachdb/)
+- [CockroachDB](https://web.archive.org/web/20240703021228/https://www.cockroachlabs.com/blog/oss-relicensing-cockroachdb/)
 - [Sentry](https://blog.sentry.io/2019/11/06/relicensing-sentry/)
 - [materialize](https://github.com/MaterializeInc/materialize/blob/main/LICENSE)
 

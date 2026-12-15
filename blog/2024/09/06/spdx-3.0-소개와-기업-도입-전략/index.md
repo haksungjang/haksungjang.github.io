@@ -106,7 +106,7 @@ SPDX 3.0은 ISO/IEC 5962:2021 표준을 준수하며, 이는 글로벌 소프트
 SPDX 3.0의 이러한 핵심 기능들은 소프트웨어 공급망의 투명성, 보안, 그리고 컴플라이언스를 크게 개선하며, 현대적인 소프트웨어 개발 및 관리 요구사항을 충족시키는 데 중요한 역할을 합니다.
 
 Citations:<br>
-[1] [https://scribesecurity.com/ko/blog/spdx-vs-cyclonedx-sbom-formats-compared/](https://scribesecurity.com/ko/blog/spdx-vs-cyclonedx-sbom-formats-compared/)<br>
+[1] [https://scribesecurity.com/ko/blog/spdx-vs-cyclonedx-sbom-formats-compared/](https://web.archive.org/web/20251213162101/https://scribesecurity.com/ko/blog/spdx-vs-cyclonedx-sbom-formats-compared/)<br>
 [2] [https://github.com/spdx/spdx-3-model/releases](https://github.com/spdx/spdx-3-model/releases)<br>
 [3] [https://olis.or.kr/license/licenseSPDX.do?mapcode=010107](https://olis.or.kr/license/licenseSPDX.do?mapcode=010107)<br>
 [4] [https://ettrends.etri.re.kr/ettrends/203/0905203008/0905203008.html](https://ettrends.etri.re.kr/ettrends/203/0905203008/0905203008.html)<br>
@@ -462,7 +462,7 @@ Citations:<br>
 [5] [https://cybellum.com/blog/ntia-minimum-elements-for-a-software-bill-of-materials-sbom-a-guide/](https://cybellum.com/blog/ntia-minimum-elements-for-a-software-bill-of-materials-sbom-a-guide/)<br>
 [6] [https://jfrog.com/devops-tools/article/best-practices-for-software-bill-of-materials-management/](https://jfrog.com/devops-tools/article/best-practices-for-software-bill-of-materials-management/)<br>
 [7] [https://about.gitlab.com/blog/2022/10/25/the-ultimate-guide-to-sboms/](https://about.gitlab.com/blog/2022/10/25/the-ultimate-guide-to-sboms/)<br>
-[8] [https://scribesecurity.com/sbom/how-to-generate-an-sbom/](https://scribesecurity.com/sbom/how-to-generate-an-sbom/)<br>
+[8] [https://scribesecurity.com/sbom/how-to-generate-an-sbom/](https://web.archive.org/web/20260114230433/https://scribesecurity.com/sbom/how-to-generate-an-sbom/)<br>
 
 ## 7. 보안 및 취약점 관리
 

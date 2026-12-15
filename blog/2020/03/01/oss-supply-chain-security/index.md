@@ -86,7 +86,7 @@ Webmin 개발자에 따르면, Webmin 소스 코드가 포함된 서버는 2018�
 
 Webmin의 maintainer가 감염을 제거하고 추가 단계를 수행했지만, 이 사건은 이러한 Software의 취약성과 악의적인 공격자에게 지속적인 매력이 있다는 걸 보여주는 또 다른 사례가 되었다. 
 
-> The year-long rash of supply chain attacks against open source is getting worse, Dan Goodin, Ars Technica \(August 21, 2019\) [https://arstechnica.com/information-technology/2019/08/the-year-long-rash-of-supply-chain-attacks-against-open-source-is-gettingworse/](https://arstechnica.com/information-technology/2019/08/the-year-long-rash-of-supply-chain-attacks-against-open-source-is-gettingworse/); Webmin page explaining exploit, Webmin, [http://www.webmin.com/exploit.html](http://www.webmin.com/exploit.html).
+> The year-long rash of supply chain attacks against open source is getting worse, Dan Goodin, Ars Technica \(August 21, 2019\) [https://arstechnica.com/information-technology/2019/08/the-year-long-rash-of-supply-chain-attacks-against-open-source-is-gettingworse/](https://arstechnica.com/information-technology/2019/08/the-year-long-rash-of-supply-chain-attacks-against-open-source-is-getting-worse/); Webmin page explaining exploit, Webmin, [http://www.webmin.com/exploit.html](http://www.webmin.com/exploit.html).
 
 ### 2019년 8월, 11개의 백도어 RubyGems Library 발견
 

@@ -164,7 +164,7 @@ MongoDB submitted the SSPL to the [OSI](https://opensource.org/approval) (Open S
 
 ### Source-Available Licenses with Restrictions
 
-Others followed a different path. Some companies adopted the [Commons Clause](https://commonsclause.com/), led by Salil Deshpande, while others created their own licenses, such as [Redis](https://redislabs.com/legal/licenses/), [Confluent](https://www.confluent.io/confluent-community-license), and [CockroachDB](https://www.cockroachlabs.com/cockroachdb-community-license/), just as Elastic created Elastic License 1.0. Unlike the SSPL, these licenses were not intended to satisfy the Open Source Definition. Instead, they carry restrictions specifically targeting strip-mining.
+Others followed a different path. Some companies adopted the [Commons Clause](https://commonsclause.com/), led by Salil Deshpande, while others created their own licenses, such as [Redis](https://redis.io/legal/licenses/), [Confluent](https://www.confluent.io/confluent-community-license), and [CockroachDB](https://www.cockroachlabs.com/cockroachdb-community-license/), just as Elastic created Elastic License 1.0. Unlike the SSPL, these licenses were not intended to satisfy the Open Source Definition. Instead, they carry restrictions specifically targeting strip-mining.
 
 Why did these two paths diverge? It has to do with [Freedom Zero](https://www.gnu.org/philosophy/free-sw.en.html), "the freedom to run the program as you wish, for any purpose."<sup><a name="footnote_2_return"></a>[2](#footnote_2)</sup>
 
@@ -250,7 +250,7 @@ It describes a software model where software:
 * is commercially restricted by its authors
 ~~~
 
-This initiative is still in its early stages, but it clearly shows that the industry is beginning to recognize the need for a paradigm that is fair to both users and developers, and that it is enabling commercial open source companies to strike that balance in a more flexible way than the open source model alone. One expert has even called this recent evolution in licensing the "[post-open-source era](https://monetize.substack.com/p/open-source-eras)." In practice, however, these source-available licenses are typically used alongside open source licenses as business and licensing models continue to evolve. The two models are therefore not strict substitutes but complements.
+This initiative is still in its early stages, but it clearly shows that the industry is beginning to recognize the need for a paradigm that is fair to both users and developers, and that it is enabling commercial open source companies to strike that balance in a more flexible way than the open source model alone. One expert has even called this recent evolution in licensing the "[post-open-source era](https://web.archive.org/web/20210921223908/https://monetize.substack.com/p/open-source-eras)." In practice, however, these source-available licenses are typically used alongside open source licenses as business and licensing models continue to evolve. The two models are therefore not strict substitutes but complements.
 
 There is also another standardized licensing option. In 2020, a group of attorneys launched the [PolyForm Project](http://www.polyformproject.org/) to draft a collection of source-available license templates. These licenses were peer reviewed by attorneys experienced in both open source and proprietary licensing. Much like [Creative Commons](https://creativecommons.org/) for open content licensing, it offers a menu of options, including non-commercial, evaluation-only, and anti-competition licenses. Like Elastic License 2.0, all of them provide free access to source code and grant the necessary patent license. PolyForm Perimeter and PolyForm Shield resemble their forebear, the Confluent Community License, and Elastic License 2.0 has advanced the options available along this same trend.
 
@@ -258,7 +258,7 @@ If you have questions or would like to learn more, refer to the following resour
 
 **"The rise of open source IPOs"** https://coss.media/rise-of-the-open-source-ipo/. This article tracks some of the spectacular business successes of open source companies.
 
-**"The After Open Source Era Has Started"** https://monetize.substack.com/p/open-source-eras . This article discusses the sea change represented by companies moving to source available licenses.
+**"The After Open Source Era Has Started"** https://web.archive.org/web/20210921223908/https://monetize.substack.com/p/open-source-eras . This article discusses the sea change represented by companies moving to source available licenses.
 
 **US House of Representatives Committee on the Judiciary's report on investigation into competition in digital markets, spearheaded by the Subcommittee on Antitrust, Commercial and Administrative Law.** https://www.documentcloud.org/documents/7222836-Investigation-of-Competition-in-Digital-Markets.html. Note the mention of Elasticsearch on page 326.
 

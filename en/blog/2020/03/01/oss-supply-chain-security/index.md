@@ -86,7 +86,7 @@ According to the Webmin developers, the server containing the Webmin source code
 
 The Webmin maintainer removed the infection and took additional steps, but the incident became yet another example showing the vulnerability of such software and its continuing appeal to malicious actors.
 
-> The year-long rash of supply chain attacks against open source is getting worse, Dan Goodin, Ars Technica (August 21, 2019) [https://arstechnica.com/information-technology/2019/08/the-year-long-rash-of-supply-chain-attacks-against-open-source-is-gettingworse/](https://arstechnica.com/information-technology/2019/08/the-year-long-rash-of-supply-chain-attacks-against-open-source-is-gettingworse/); Webmin page explaining exploit, Webmin, [http://www.webmin.com/exploit.html](http://www.webmin.com/exploit.html).
+> The year-long rash of supply chain attacks against open source is getting worse, Dan Goodin, Ars Technica (August 21, 2019) [https://arstechnica.com/information-technology/2019/08/the-year-long-rash-of-supply-chain-attacks-against-open-source-is-gettingworse/](https://arstechnica.com/information-technology/2019/08/the-year-long-rash-of-supply-chain-attacks-against-open-source-is-getting-worse/); Webmin page explaining exploit, Webmin, [http://www.webmin.com/exploit.html](http://www.webmin.com/exploit.html).
 
 ### Discovery of 11 Backdoored RubyGems Libraries in August 2019
 

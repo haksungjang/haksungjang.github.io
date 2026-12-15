@@ -37,7 +37,7 @@ Lightbend는 지난 십여 년간 Apache-2.0으로 Akka 오픈소스 프로젝�
 
 BUSL-1.1은 Akka 이전에도 여러 오픈소스이었던 프로젝트에 적용된 바 있습니다. 
 - [MariaDB](https://mariadb.com/bsl-faq-mariadb/)
-- [CockroachDB](https://www.cockroachlabs.com/blog/oss-relicensing-cockroachdb/)
+- [CockroachDB](https://web.archive.org/web/20240703021228/https://www.cockroachlabs.com/blog/oss-relicensing-cockroachdb/)
 - [Sentry](https://blog.sentry.io/2019/11/06/relicensing-sentry/)
 - [materialize](https://github.com/MaterializeInc/materialize/blob/main/LICENSE)
 

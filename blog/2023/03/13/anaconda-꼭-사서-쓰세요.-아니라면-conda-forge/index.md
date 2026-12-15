@@ -57,7 +57,7 @@ Anaconda사는 [Anaconda Repository](https://repo.anaconda.com)를 호스팅하�
 
 ## 대안은 있습니다. 'conda-forge'
 
-Anaconda사는 [conda](https://conda.io/)라는 package manager를 오픈소스로 공개하여 관리하고 있습니다. [conda](https://github.com/conda/conda) 자체는 [BSD-3-Clause](https://github.com/conda/conda/blob/main/LICENSE.txt) 라이선스로 공개된 오픈소스여서 기업이 무료로 사용하는 데 문제되지 않습니다. 
+Anaconda사는 [conda](https://conda.io/)라는 package manager를 오픈소스로 공개하여 관리하고 있습니다. [conda](https://github.com/conda/conda) 자체는 [BSD-3-Clause](https://github.com/conda/conda/blob/main/LICENSE) 라이선스로 공개된 오픈소스여서 기업이 무료로 사용하는 데 문제되지 않습니다. 
 
 ![[https://github.com/conda/conda](https://github.com/conda/conda)](Untitled%205.png)
 
