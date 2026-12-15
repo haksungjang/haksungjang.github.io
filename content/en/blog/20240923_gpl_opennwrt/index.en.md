@@ -29,7 +29,7 @@ In 2009, Wangjing developed a converged communication smart gateway product call
 
 ![Photo of the OfficeTen SDG 1800 converged communication smart gateway developed by Wangjing](./1800.png)
 
-> OfficeTen SDG 1800 by Wangjing - [http://www.cncr-it.com/product_detail.php?sid=26&cid=133&id=388](http://www.cncr-it.com/product_detail.php?sid=26&cid=133&id=388)
+> OfficeTen SDG 1800 by Wangjing - [http://www.cncr-it.com/product_detail.php?sid=26&cid=133&id=388](https://web.archive.org/web/20250429201940/http://www.cncr-it.com/product_detail.php?sid=26&cid=133&id=388)
 
 The "OfficeTen1800" software embedded in this product was developed based on the open source framework "OpenWRT," and obtained a copyright registration certificate from the National Copyright Administration in 2013.
 

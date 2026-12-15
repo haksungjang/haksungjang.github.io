@@ -37,7 +37,7 @@ resources:
 
 ## 1. 소개 및 문제점
 
-Docker 기술과 관련된 FOSS 라이선스 컴플라이언스 문제는 최근 몇 년 동안 주요 연구 대상이 되었다. 특히 Docker의 기술적 토대를 설명하고 관련된 라이선스 컴플라이언스 문제를 제기한 Armijn Hemel의 백서인 “[Docker Containers for Legal Professionals](https://www.linuxfoundation.org/wp-content/uploads/Docker-Containers-for-Legal-Professionals-Whitepaper_042420.pdf)”<sup><a name="footnote_1_return"></a>[1](#footnote_1)</sup>는 광범위한 분석 내용을 제공한다. Hemel은 Dockerfile의 수신자가 이를 사용하기 위하여 제삼자로부터 소스 파일을 다운로드받게 되는데, 이때 다운받는 소프트웨어 컴포넌트에 대한 라이선스 컴플라이언스 책임은 누구에게 있는가에 대해 공개적으로 질문을 제기하였다. 
+Docker 기술과 관련된 FOSS 라이선스 컴플라이언스 문제는 최근 몇 년 동안 주요 연구 대상이 되었다. 특히 Docker의 기술적 토대를 설명하고 관련된 라이선스 컴플라이언스 문제를 제기한 Armijn Hemel의 백서인 “[Docker Containers for Legal Professionals](https://www.linuxfoundation.org/hubfs/Reports/Docker-Containers-for-Legal-Professionals-Whitepaper_042420.pdf)”<sup><a name="footnote_1_return"></a>[1](#footnote_1)</sup>는 광범위한 분석 내용을 제공한다. Hemel은 Dockerfile의 수신자가 이를 사용하기 위하여 제삼자로부터 소스 파일을 다운로드받게 되는데, 이때 다운받는 소프트웨어 컴포넌트에 대한 라이선스 컴플라이언스 책임은 누구에게 있는가에 대해 공개적으로 질문을 제기하였다. 
 
 거의 모든 FOSS 라이선스는 라이선스 의무 준수를 "배포<sub>distribution</sub>" (또는 GPL-3.0의 "전달<sub>conveying</sub>"와 연결시킨다. 대부분의 라이선스는 라이선스 내에서 "배포" 또는 "전달"이 무엇인지에 대해 추가로 정의하지는 않기 때문에, "배포"의 정의는 적용되는 저작권법에 따라 판단해야 한다<sup><a name="footnote_2_return"></a>[2](#footnote_2)</sup>. 
 
@@ -64,7 +64,7 @@ Docker는 컨테이너에 프로그램을 설치하고 배포하는 기술이다
 
 ![ubuntu 베이스 이미지 위에 nginx, web app 레이어가 차례로 쌓여 Docker 이미지를 이루고, 여기에 읽기·쓰기(R/W) 레이어가 더해져 Docker 컨테이너가 되는 과정을 보여주는 다이어그램](./image-layer.png)
 
-*레이어 저장방식: https://cultivo-hy.github.io/docker/image/usage/2019/03/14/Docker정리/*
+*레이어 저장방식: [https://cultivo-hy.github.io/docker/image/usage/2019/03/14/Docker정리/](https://cultivo-hy.github.io/docker/image/usage/2019/03/14/Docker%EC%A0%95%EB%A6%AC/)*
 
 ### Dockerfile
 
@@ -263,7 +263,7 @@ Dockerfile 제공자는 프로그램 라이브러리를 Dependency로 선택하�
 > ![cc](./cc.png)
 
 ---
-<a name="footnote_1">1</a>: Hemel, Armijn, (2020), ‘Docker Containers for Legal Professionals,’ [pdf] Available at: <https://www.linuxfoundation.org/wp-content/uploads/Docker-Containers-for-Legal-Professionals-Whitepaper_042420.pdf> [Accessed 16 February 2021]. See also Peterson, Scott, (2020), ‘Making compliance scalable in a container world.’ Available at: <https://opensource.com/article/20/7/compliance-containers> [Accessed 16 February 2021]. [⏎](#footnote_1_return)
+<a name="footnote_1">1</a>: Hemel, Armijn, (2020), ‘Docker Containers for Legal Professionals,’ [pdf] Available at: <https://www.linuxfoundation.org/hubfs/Reports/Docker-Containers-for-Legal-Professionals-Whitepaper_042420.pdf> [Accessed 16 February 2021]. See also Peterson, Scott, (2020), ‘Making compliance scalable in a container world.’ Available at: <https://opensource.com/article/20/7/compliance-containers> [Accessed 16 February 2021]. [⏎](#footnote_1_return)
 
 <a name="footnote_2">2</a>: Sec. 0 GPL-3.0 provides as follows: “To ‘convey'‘ a work means any kind of propagation that enables other parties to make or receive copies.” and “To ’propagate’ a work means to do anything with it that, without permission, would make you directly or secondarily liable for infringement under applicable copyright law, except executing it on a computer or modifying a private copy.”[⏎](#footnote_2_return)
 

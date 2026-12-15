@@ -166,7 +166,7 @@ As of October 2021, there still appear to be no buyers or institutions that mand
 
 For more detail on the self-certification method, you can also refer to the following slides.
 
-* [https://openchain-project.github.io/OpenChain-KWG/meeting/9th/OpenChain_Korea_20210311_howto.pptx](https://openchain-project.github.io/OpenChain-KWG/meeting/9th/OpenChain_Korea_20210311_howto.pptx)
+* [https://openchain-project.github.io/OpenChain-KWG/meeting/9th/OpenChain_Korea_20210311_howto.pptx](https://web.archive.org/web/20250221133954/https://openchain-project.github.io/OpenChain-KWG/meeting/9th/OpenChain_Korea_20210311_howto.pptx)
 
 ## OpenChain Resources
 

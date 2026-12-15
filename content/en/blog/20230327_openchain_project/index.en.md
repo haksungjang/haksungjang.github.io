@@ -11,7 +11,7 @@ resources:
     byline: ""
 ---
 
-Using open source has become almost essential to modern software development, to the point that it is said over 93% of the software products companies develop use open source. Yet [there are reports](https://www.synopsys.com/blogs/software-security/open-source-trends-ossra-report/) that 53% of the open source used has license compliance issues, and 81% has security vulnerabilities. Given the complexity of modern software development environments and the vast software supply chain, companies developing products with open source need open source management efforts to minimize license compliance and security vulnerability risks. The [Linux Foundation](https://www.linuxfoundation.org/)'s [OpenChain Project](https://www.openchainproject.org) is a project for carrying out these efforts at the community level, with multiple companies sharing and collaborating together.
+Using open source has become almost essential to modern software development, to the point that it is said over 93% of the software products companies develop use open source. Yet [there are reports](https://web.archive.org/web/20230808093405/https://www.synopsys.com/blogs/software-security/open-source-trends-ossra-report/) that 53% of the open source used has license compliance issues, and 81% has security vulnerabilities. Given the complexity of modern software development environments and the vast software supply chain, companies developing products with open source need open source management efforts to minimize license compliance and security vulnerability risks. The [Linux Foundation](https://www.linuxfoundation.org/)'s [OpenChain Project](https://www.openchainproject.org) is a project for carrying out these efforts at the community level, with multiple companies sharing and collaborating together.
 
 On March 27, 2023, [Shane Coughlan](https://github.com/shanecoughlan), General Manager of the OpenChain Project, visited SK telecom for a session explaining the OpenChain Project's major activities, international standards related to open source, and global trends.
 
@@ -50,7 +50,7 @@ These standards define the core requirements companies need to manage open sourc
 
 ### Self-Certification
 
-The OpenChain Project also provides a checklist for [Self-Certification](https://github.com/OpenChain-Project/Reference-Material/tree/master/Self-Certification). Companies can raise their level of open source management by working through the checklist items one by one.
+The OpenChain Project also provides a checklist for [Self-Certification](https://github.com/OpenChain-Project/Reference-Material/tree/master/OpenChain-Standards-Self-Certification). Companies can raise their level of open source management by working through the checklist items one by one.
 
 ![Slide explaining the OpenChain Self-Certification checklist](Untitled_5.png)
 
