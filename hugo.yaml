@@ -255,10 +255,10 @@ params:
         url: https://linkedin.com/in/haksung
         icon: fab fa-linkedin
         desc: LinkedIn 팔로우하기
-      - name: 업무 문의
-        url: mailto:haksung@sk.com
+      - name: 오픈소스 문의
+        url: mailto:haksung@evangelist.linuxfoundation.org
         icon: fa fa-envelope
-        desc: SK텔레콤 오픈소스 관련 업무 이메일로 문의하기
+        desc: Linux Foundation Evangelist 이메일로 오픈소스 관련 문의하기
 
 module:
   # Uncomment the next line to build and serve using local docsy clone declared in the named Hugo workspace:
