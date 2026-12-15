@@ -4,17 +4,17 @@ Site [llms.txt](/en/llms.txt)
 
 ---
 
-## 1. Documenting an Open Source Policy
+## 1. Open Source Policy Documentation
 
-An enterprise must establish and document an open source policy consisting of principles that let the organizations involved in developing, servicing, and delivering supplied software use open source correctly, and must propagate this policy throughout the organization.
+Enterprises should establish and document an open source policy, which consists of principles for organizations involved in software development, service, and distribution to properly utilize open source. This policy should be disseminated within the organization.
 
-To this end, the ISO standards commonly require a documented open source policy and security assurance policy as follows.
+For this, the ISO standard commonly requires the following documented open source (security assurance) policies:
 
 <div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 5230 - License Compliance</div>
 
 
 
-* 3.1.1.1 - A documented open source policy.<br>`A documented open source policy`
+* 3.1.1.1 - A documented open source policy.
 
 </div>
 
@@ -24,148 +24,118 @@ To this end, the ISO standards commonly require a documented open source policy 
 
 
 
-* 3.1.1.1: A documented Open Source Software Security Assurance policy <br>`A documented Open Source Software Security Assurance policy`
+* 3.1.1.1: A documented Open Source Software Security Assurance policy
 
 </div>
 
 
-A typical open source policy includes the following. An enterprise must create and document an open source policy that includes these principles:
+A typical open source policy includes the following. Enterprises should create and document an open source policy that includes these principles:
 
-1. Principles for minimizing open source license compliance and security vulnerability risk when delivering supplied software products and services
-2. Principles for contributing to external open source projects
-3. Principles for releasing the enterprise's own software as open source
-4. Principles for generating and managing the Software Bill of Materials (SBOM) of open source software components
-5. Principles for responding to known vulnerabilities and newly discovered vulnerabilities
-
-The open source policy must also be propagated to program participants and reviewed and updated regularly. This ensures the policy always stays current and reflects the organization's requirements.
+- Principles to minimize license and security vulnerability risks when distributing software products and services
+- Principles for contributing to external open source communities
+- Principles for releasing the company's software as open source
 
 
-## 2. What the Open Source Policy Must Cover
+## 2. Contents to be Covered in Open Source Policy
 
-An open source policy must include the following core content:
+Let's take a closer look at what an open source policy should include.
 
-### (1) Open Source License Compliance Principles
+### Open Source Risk Response
 
-To achieve open source license compliance, the following principles must be established:
+When developing products/services using open source, the policy should include the following principles to minimize license and security vulnerability risks:
 
-- Identify and document all open source included in supplied software
-- Determine and comply with the license obligations of each open source
-- Produce compliance artifacts that satisfy license obligations
-- Fulfill license obligations such as open source notices and source code disclosure
+1. Identification of open source and review of license obligations
+2. Design considering open source licenses
+3. Creation of open source compliance deliverables
+4. Creation of SBOM (Software Bill of Materials)
+5. Response to open source license compliance issues
+6. Response to open source security vulnerabilities
 
-### (2) Open Source Security Assurance Principles
-
-To achieve open source security assurance, the following principles must be established:
-
-- Monitor known vulnerabilities and newly discovered vulnerabilities in the open source components of supplied software
-- Perform a risk/impact assessment when a vulnerability is found
-- Respond promptly and apply patches for severe vulnerabilities
-- Notify customers of vulnerability information and provide updates
-
-### (3) Responding to Open Source Risk
-
-To minimize the license and security risks that come with using open source, the following procedures must be established:
-
-1. Identify open source and review its license obligations
-2. Design the architecture with open source licenses in mind
-3. Produce open source compliance artifacts
-4. Generate and manage the Software Bill of Materials (SBOM)
-5. Respond to open source license compliance issues
-6. Respond to open source security vulnerabilities
-
-You can see how these principles are documented in [6. Use of Open Source](../../templates/1-policy/) of [Appendix 1] the open source policy template.
-
+You can refer to the principles documented in [6. Open Source Use](https://korea-wg.openchainproject.org/en/guide/templates/1-policy/#6-open-source-use) of [Appendix 1] Open Source Policy template.
 
 ```
-1. Use of Open Source
 
-When developing and delivering supplied software, the obligations required by each open source license must be observed. The activities carried out for this purpose are called open source license compliance.
+1. Open Source Use
 
-For proper open source license compliance activities and security assurance, the software development/delivery organization must comply with the following and record and retain the entire process in an issue tracking system.
+When developing and distributing products and services using open source, you must comply with the obligations required by each open source license. This activity is called open source compliance.
 
-(1) Identify open source and review license obligations
+For proper open source compliance activities, software development/distribution organizations comply with the following matters and record all processes in the Jira Tracker for preservation.
 
-When introducing open source into supplied software development, first identify what the open source license is, and review and confirm the obligations the license requires.
+(1) Identification of open source and review of license obligations
 
-The company's [Open Source License Guide] includes a list of major open source licenses, and for each license, it explains the obligations required by each of the following distribution forms.
+When introducing open source to product/service development, first identify what the open source license is, and review and confirm the obligations required by the license.
+
+The company's [Open Source License Guide] includes a list of major open source licenses, and distinguishes the obligations required by each license according to the following types of distribution:
 
 - Binary form
 - Source form
 - Strong/weak Copyleft
-- SaaS-based delivery
-- Whether modified
-- Inclusion of open source requiring attribution, etc.
+- SaaS-based provision
+- Whether modification is made
+- Requirement to indicate the author's open source, etc.
 
-Software development/delivery organizations can refer to this guide when reviewing open source license obligations. If a review of an open source license not covered by this guide is needed, contact the open source program manager.
+Software development/distribution organizations can refer to this guide when reviewing open source license obligations. If a review of an open source license not mentioned in this guide is required, contact the open source program manager.
 
-(2) Design with open source licenses in mind
+(2) Design considering open source licenses
 
-Identify the coupling relationships of open source and design the software architecture so that the company's own code is not affected by open source licenses.
+Understand the combination relationship of open source and design the software architecture so that the company's code is not affected by the open source license.
 
-The company's [Open Source License Guide] explains the source code disclosure scope for each open source license and design methods for preventing disclosure of the company's own code.
+The company's [Open Source License Guide] explains the range of source code disclosure for each open source license and the design method to prevent the disclosure of the company's code.
 
-(3) Produce open source compliance artifacts
+(3) Creation of open source compliance deliverables
 
-The most basic element of open source license compliance activity is understanding the state of open source included in supplied software. This is precisely to properly satisfy the open source license requirements that are the core of open source license compliance. In other words, a set of compliance artifacts must be produced for the open source included in supplied software.
+The most basic of open source compliance activities is to understand the status of open source included in the distribution software. This is to properly meet the core of open source compliance, which is the requirements of the open source license. In other words, you need to create a set of compliance deliverables for the open source included in the distribution software.
 
-Open source compliance artifacts fall into two broad categories.
+Open source compliance deliverables are largely divided into two.
 
-1. Open source notice: a document providing the full text of open source licenses and copyright information
-2. Source code package to be disclosed: a package that gathers the source code to be disclosed to fulfill the obligations of open source licenses such as GPL and LGPL that require source code disclosure
+1. Open source notice: A document for providing open source license text and copyright information
+2. Package of source code to be disclosed: A package that collects source code to be disclosed to fulfill the obligations of open source licenses that require source code disclosure
 
-To compile, distribute, and archive these compliance artifacts, the following must be observed.
+To collect, distribute, and store these compliance deliverables, comply with the following matters.
 
-- Compile the open source notice or the source code package to be disclosed according to the conditions required by each license. For example, if a license requires that the full text of the license be enclosed, providing only a link is not sufficient.
-- Store the compiled artifacts in a separate repository.
-- If the source code to be disclosed is provided via a written offer, publish a download link so that the repository of compiled artifacts can be accessed externally.
+- The open source notice or package of source code to be disclosed is collected according to the conditions required by each license. For example, if the license requires the entire text of the license to be enclosed, you should not just provide a link.
+- The collected deliverables are stored in a separate repository.
+- If the source code to be disclosed is provided by a written agreement, the download link is disclosed so that the repository of the collected deliverables can be accessed from the outside.
 
-The company's open source process can be used to issue the open source notice and compile the source code package to be disclosed.
+You can issue an open source notice and collect a package of source code to be disclosed through the company's open source process.
 
-(4) Generate the Software Bill of Materials (SBOM)
+(4) Creation of SBOM (Bill of Materials)
 
-There must be a process to generate and maintain an SBOM (Software Bill of Materials) that includes the details of each open source software component making up the supplied software.
+You need to create and manage the status of open source included in the distribution software (BOM: Bill of Materials).
 
-The company's open source process can use open source tools to generate and retain the SBOM.
+You can create and preserve SBOM using open source tools through the company's open source process.
 
 (5) Compliance issue response procedure
 
-When a compliance issue is raised, the open source program manager performs the following procedure to respond promptly.
+If a compliance issue is raised, the open source program manager performs the following procedures to respond quickly.
 
-1. Acknowledge receipt of the inquiry and specify a reasonable resolution time.
-2. Confirm whether the issue content actually points to a real problem. (If not, inform the person who raised the issue that it is not a problem.)
-3. If it is a real problem, set a priority and decide on an appropriate response plan.
-4. Carry out the response and, if necessary, appropriately supplement the open source process.
-5. Preserve the above using the issue tracking system.
+1. Confirm the receipt of the inquiry and specify the appropriate resolution time.
+2. Confirm whether the content of the issue points out a real problem. (If not, notify the issue raiser that it is not a problem.)
+3. If it is a real problem, prioritize and decide on an appropriate response.
+4. Perform the response, and if necessary, appropriately supplement the open source process.
+5. The above contents are preserved using the Jira Tracker.
 
-(6) Open source security assurance management
+(6) Response to open source security vulnerabilities
 
-A documented procedure for detecting and resolving known vulnerabilities in the open source software components of supplied software must be established and maintained. This procedure must include the following.
+- Identify open source vulnerabilities and evaluate their severity. To minimize gaps, query multiple vulnerability databases in parallel: NVD (NIST, the standard CVE database), OSV.dev (Google, covering package ecosystems such as npm, PyPI, Go, and Maven), GitHub Security Advisories (GHSA), and KISA KNVD (Korea Internet & Security Agency).
+- Evaluate severity using the CVSS (Common Vulnerability Scoring System) v3.1 or v4.0 score. Use the EPSS (Exploit Prediction Scoring System) score and inclusion in the CISA KEV (Known Exploited Vulnerabilities) catalog as supplementary indicators to reflect real-world exploitability.
+- Modify vulnerabilities or apply security patches according to the results of open source vulnerability analysis. The decision to take action on vulnerabilities considers the severity of the vulnerability, the importance of the system, the availability of vulnerability modifications or security patches, etc.
+- When notifying supply chain partners and customers of whether they are affected, use the VEX (Vulnerability Exploitability eXchange) standard format (CSAF 2.0 or CycloneDX VEX). VEX expresses the impact status with the following four status values: `not_affected` (justification required), `affected`, `fixed`, and `under_investigation`.
+- Monitor the announcement of new open source security vulnerabilities and respond quickly when vulnerabilities occur. Open source vulnerability monitoring can be performed through the vulnerability databases mentioned above, websites of security professional organizations, etc.
 
-- Apply methods for discovering the existence of known vulnerabilities
-- Perform a risk/impact assessment for each discovered vulnerability
-- Take appropriate action such as contacting customers or upgrading software components when necessary
-
-The following processes must also be built.
-
-- Identify structural and technical threats to supplied software
-- Apply continuous and repeated security testing
-- Confirm that identified risks have been resolved before the release of supplied software
-- Secure monitoring and response capability after supplied software is released to the market
-
-A record must be kept of the known vulnerabilities and newly discovered vulnerabilities identified for each open source software component, and of the actions taken.
 ```
 
-### (4) Internal Responsibility Assignment Procedure
+### Internal Responsibility Assignment Procedure
 
-The open source policy must address a procedure for internally assigning responsibility to resolve open source management issues.
+The open source policy should cover the procedure for assigning responsibility internally to resolve open source management issues.
 
-The ISO standards commonly require a documented procedure for assigning internal responsibility as follows.
+The ISO standard commonly requires the following documented procedures that assign internal responsibilities:
 
 <div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 5230 - License Compliance</div>
 
 
 
-* 3.2.2.4 - A documented procedure that assigns internal responsibilities for open source compliance.<br>`A documented procedure that assigns internal responsibilities for open source compliance`
+* 3.2.2.4 - A documented procedure that assigns internal responsibilities for open source compliance.
 
 </div>
 
@@ -175,45 +145,73 @@ The ISO standards commonly require a documented procedure for assigning internal
 
 
 
-* 3.2.2.4: A documented procedure that assigns internal responsibilities for Security Assurance.<br>`A documented procedure that assigns internal responsibilities for Security Assurance`
+* 3.2.2.4: A documented procedure that assigns internal responsibilities for Security Assurance.
 
 </div>
 
 
-The open source program manager must identify license compliance issues and appropriately assign responsibility to the person in charge of each role to resolve them. Likewise, for open source security vulnerability issues, the person in charge of security identifies the issue and assigns responsibility to the appropriate personnel to resolve it.
+Firstly, the open source program manager must identify compliance issues and appropriately assign responsibilities to the role holders to resolve them. Similarly, for open source security vulnerability issues, the security manager identifies the issues and assigns responsibilities to the appropriate personnel to resolve them.
 
-To this end, a documented procedure for assigning internal responsibility can be reflected in the open source policy as in the example below.
+To do this, you can reflect a documented procedure for assigning internal responsibilities in the open source policy, as shown in the example below:
 
 ```
-4. Roles, Responsibilities, and Competencies
+1. Roles, Responsibilities, and Competencies
 
-To ensure the policy is effective, the following defines the roles and responsibilities and the competencies the person in charge of each role must have.
+To ensure the effectiveness of the policy, we define the roles, responsibilities, and competencies that each role holder should possess.
 
 (2) Open Source Program Manager
 
-- Defines the roles necessary for open source license compliance and designates the responsible organization and person in charge of each role. Consults with the OSRB when necessary.
+- Defines the roles necessary for open source compliance, and designates the responsible organization and person for each role. Consults with the OSRB as necessary. The security manager assigns internal responsibilities for open source security assurance.
 
-(6) Security Lead
+(6) Security Manager
 
-- Assigns responsibility for each task so that open source security assurance can be carried out successfully.
+- Assigns responsibilities for each task to ensure the success of open source security assurance.
+
 ```
 
-Through this procedure, internal responsibility for open source license compliance and security assurance is clearly assigned, so that each person in charge can understand and perform their role. Consultation with the [OSRB (Open Source Review Board)](https://www.linuxfoundation.org/tools/open-source-glossary/#osrb) also helps maintain consistency with the organization's overall open source strategy.
+### Response to Non-compliance Cases
 
-The internal responsibility assignment procedure must be reviewed and updated regularly, and must be able to be flexibly adjusted as the organization's structure or projects change. This allows the efficiency and effectiveness of open source management to continuously improve.
+Companies should document procedures to quickly review and respond when non-compliance cases occur.
 
-
-### (5) Responding to Non-Compliant Cases
-
-An enterprise must document a procedure for promptly reviewing and responding to non-compliant cases in open source license compliance and security assurance.
-
-ISO/IEC 5230 and ISO/IEC 18974 commonly require a documented procedure for reviewing and remediating non-compliant cases as follows.
+ISO/IEC 5230 requires a documented procedure for reviewing and remedying non-compliant cases, as follows:
 
 <div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 5230 - License Compliance</div>
 
 
 
-* 3.2.2.5 - A documented procedure for handling the review and remediation of non-compliant cases.<br>`A documented procedure for handling the review and remediation of non-compliant cases`
+* 3.2.2.5 - A documented procedure for handling the review and remediation of non-compliant cases.
+
+</div>
+
+
+For this, companies can reflect a documented procedure for reviewing and remedying non-compliance cases in the open source policy, as shown in the example below:
+
+```
+6. Open Source Use
+
+(5) Compliance Issue Response Procedure
+
+When a compliance issue is raised, the open source program manager quickly responds by following the procedure below:
+
+1. Confirm the inquiry and specify an appropriate resolution time.
+2. Verify whether the issue content points to an actual problem. (If not, inform the issue raiser that it is not a problem.)
+3. If it is an actual problem, prioritize and decide on an appropriate response.
+4. Perform the response and, if necessary, appropriately supplement the open source process.
+5. Preserve the above content using the Jira Tracker.
+
+```
+
+### Support for Personnel and Budget
+
+Companies should provide sufficient resources to ensure the smooth operation of the open source program. They should properly allocate personnel to handle each role within the program, and guarantee sufficient budget and working hours. If not, procedures should be in place to supplement this.
+
+The ISO standard commonly requires that personnel handling each role within the program be properly allocated and that the budget be adequately supported, as follows:
+
+<div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 5230 - License Compliance</div>
+
+
+
+* 3.2.2.2 - The identified program roles have been properly staffed and adequate funding provided.
 
 </div>
 
@@ -222,147 +220,89 @@ ISO/IEC 5230 and ISO/IEC 18974 commonly require a documented procedure for revie
 
 
 
-* 3.2.2.5: A documented procedure for handling the review and remediation of non-compliant cases.<br>`A documented procedure for handling the review and remediation of non-compliant cases`
+* 3.2.2.2: The identified Program roles have been properly staffed and adequate funding provided;
 
 </div>
 
 
-To this end, an enterprise can reflect a documented procedure for reviewing and remediating non-compliant cases in the open source policy as in the example below.
-
-```
-6. Use of Open Source
-
-(5) Compliance and Security Assurance Issue Response Procedure
-
-When a license compliance or security assurance issue is raised, the open source program manager performs the following procedure to respond promptly:
-
-1. Acknowledge receipt of the inquiry and specify a reasonable resolution time.
-2. Confirm whether the issue content actually points to a real problem. (If not, inform the person who raised the issue that it is not a problem.)
-3. If it is a real problem, set a priority and decide on an appropriate response plan.
-   - For license compliance issues, consult with the legal lead to establish a plan for meeting license obligations.
-   - For security assurance issues, consult with the security lead to establish a plan for resolving the vulnerability.
-4. Carry out the response and, if necessary, appropriately supplement the open source process.
-5. Record and preserve the above using the issue tracking system.
-6. Analyze the root cause of the non-compliant case and establish an improvement plan to prevent recurrence.
-7. Report the non-compliant case and the response outcome to the OSRB (Open Source Review Board) and, if necessary, discuss ways to improve the policy and process.
-```
-
-Through this procedure, an enterprise can systematically manage non-compliant cases related to open source license compliance and security assurance, and pursue continuous improvement. In addition, using a standardized format such as [SPDX](https://spdx.dev/) to manage license and security information makes it possible to identify and respond to non-compliant cases even more effectively.
-
-### (6) Staffing and Budget Support
-
-An enterprise must provide sufficient resources for the open source program to function smoothly. Personnel for each role in the program must be appropriately staffed, and adequate budget and working time must be guaranteed. If not, a procedure to compensate for this must be put in place.
-
-The ISO standards commonly require that the personnel for each role in the program be properly staffed and that adequate funding be provided, as follows.
-
-<div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 5230 - License Compliance</div>
-
-
-
-* 3.2.2.2 - The identified program roles have been properly staffed and adequate funding provided.<br>`The personnel for each role in the program must be properly staffed and adequate funding provided.`
-
-</div>
-
-
-
-<div class="alert alert-warning" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 18974 - Security Assurance</div>
-
-
-
-* 3.2.2.2: The identified Program roles have been properly staffed and adequate funding provided;<br>`The personnel for each role in the program must be properly staffed and adequate funding provided.`
-
-</div>
-
-
-To this end, an enterprise can reflect content on staffing and budget support in the open source policy as in the example below:
+For this, companies can reflect content on personnel and budget support in the open source policy, as shown in the example below:
 
 ```
 4. Roles, Responsibilities, and Competencies
 
-The head of the organization responsible for each role designates a person in charge within the organization and allocates adequate time and budget for that person to fully perform the role.
+The head of the organization responsible for each role designates a person in charge within the organization and allocates appropriate time and budget for the person in charge to faithfully perform the role.
 
-- If the person in charge of each role is not adequately supported while performing the role, they must raise the issue with the open source program manager.
-- The open source program manager discusses the resolution with the relevant organization head. If not resolved adequately, the open source program manager may request the OSRB to resolve the issue.
-- The OSRB shares the issue with the head of the higher organization and requests resolution.
+- If the person in charge of each role finds that they are not receiving appropriate support while performing their role, they should raise the issue with the open source program manager.
+- The open source program manager discusses problem-solving with the head of the organization. If it is not resolved appropriately, the open source program manager can request problem-solving from the OSRB.
+- The OSRB shares the problem with the head of the upper organization and requests a solution.
+
 ```
 
-In addition, an enterprise can strengthen staffing and budget support by considering the following:
+### Provision of Expert Advice
 
-1. Assign dedicated personnel to the open source program manager
-2. Secure a budget for purchasing specialized tools for open source license compliance and security assurance
-3. Set a budget for training and building the competency of program participants
-4. Allocate a budget for consulting with outside experts
-5. Establish a regular process for reviewing personnel and budget
+Companies should provide a way for role holders to request advice when professional review is needed to resolve open source issues.
 
-Through this support, an enterprise can raise the effectiveness of its open source license compliance and security assurance program and meet the requirements of [ISO/IEC 5230](https://www.iso.org/standard/81039.html) and [ISO/IEC 18974](https://www.iso.org/standard/34044.html).
-
-
-### (7) Providing Expert Advice
-
-When the person in charge of each role needs a professional review to resolve an open source issue, the enterprise must provide a way to request advice for this.
-
-The ISO standards commonly require a way to use internal or external professional advice to resolve issues, as follows.
+The ISO standard commonly requires a method to use internal or external expert advice to solve problems, as follows:
 
 <div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 5230 - License Compliance</div>
 
 
 
-* 3.2.2.3 - Identification of legal expertise available to address open source license compliance matters which could be internal or external. <br>`A way to use internal or external professional legal advice to resolve open source license compliance issues`
+* 3.2.2.3 - Identification of legal expertise available to address open source license compliance matters which could be internal or external.
 
 </div>
-
 
 
 <div class="alert alert-warning" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 18974 - Security Assurance</div>
 
 
 
-* 3.2.2.3: Identification of expertise available to address identified Known Vulnerabilities<br>`A way to use professional technical advice to resolve identified known vulnerabilities`
+* 3.2.2.3: Identification of expertise available to address identified Known Vulnerabilities
 
 </div>
 
 
-For open source license compliance issues, the company's internal legal team is the primary owner, and if an issue is contentious, an outside law firm with attorneys specializing in open source can be used.
+For open source license compliance issues, the company's legal team is primarily responsible, and if the issue is acute, an external law firm with an open source specialist lawyer can be used.
 
-For open source security vulnerability issues, the company's internal security team is the primary owner, and if an issue is complex and contentious, advice can be requested from an outside security specialist firm.
+For open source security vulnerability issues, the company's security team is primarily responsible, and if the issue is complex and acute, advice can be requested from an external security technology company.
 
-To this end, an enterprise can reflect content on providing advice in the open source policy as in the example below.
+For this, companies can reflect content on providing advice in the open source policy, as shown in the example below:
 
 ```
 4. Roles, Responsibilities, and Competencies
 
-(4) Legal Lead
+(4) Legal Manager
 
-The legal lead provides advice on legal risks and mitigation measures that may arise in the course of using open source, such as interpreting open source licenses and obligations.
+The legal manager provides advice on legal risks and mitigation measures that may arise during the process of using open source, such as interpreting open source licenses and obligations.
 
-- Provides a reasonable way for program participants to inquire about open source license compliance issues.
-- Provides advice on license and intellectual property issues, including conflicts caused by incompatible open source licenses.
-- Reviews necessary legal matters, such as open source licenses and the CLA (Contributor License Agreement), when contributing to external open source projects.
-- If an issue is contentious, requests advice from an outside law firm with attorneys specializing in open source.
+- Provides a reasonable way for members to inquire about open source compliance issues.
+- Provides advice on license and intellectual property issues, including conflicts due to incompatible open source licenses.
+- Reviews necessary legal matters such as open source licenses, CLA (Contributor License Agreement), etc. when contributing to external open source projects.
+- If the issue is acute, requests advice from an external law firm with an open source specialist lawyer.
 
-(6) Security Lead
+(6) Security Manager
 
-The security lead operates open source security vulnerability analysis tools and builds a system so that security vulnerability analysis is smoothly performed for all supplied software.
+The security manager operates an open source vulnerability analysis tool to build a system that allows security vulnerability analysis to be performed smoothly for all distribution software.
 
-- Provides a reasonable way for program participants to inquire about known vulnerabilities or newly discovered vulnerabilities, and uses outside professional technical advice when necessary to resolve vulnerabilities.
+- Provides a reasonable way for members to inquire about security vulnerabilities, and uses external technical advice as needed to resolve vulnerabilities.
+
 ```
 
-For reference, the [OpenChain Project](https://www.openchainproject.org/) provides, through its partner program, a list of global law firms that offer open source-related advice: [https://www.openchainproject.org/partners](https://www.openchainproject.org/partners)
+For reference, the OpenChain Project provides a list of global law firms that provide open source related advice through its partner program: [https://www.openchainproject.org/partners](https://www.openchainproject.org/partners)
 
-Law firms registered as OpenChain partners meet the requirements set by the OpenChain Project, and in South Korea, [Bae, Kim & Lee LLC](https://www.bkl.co.kr/) is the sole registrant.
+Law firms registered as OpenChain partners have met the requirements of the OpenChain Project.
 
+### Specifying the Scope of Application
 
-### (8) Specifying Scope of Application
+A single open source policy (program) does not necessarily have to be applied to the entire organization. Depending on the characteristics of each organization and product within the company, the scope of application can be specified differently. For example, an organization that does not distribute software at all can be excluded from the scope of the open source program.
 
-A single open source policy (program) does not necessarily have to apply to the entire organization. The scope of application can be set differently depending on the characteristics of each organization and product within the enterprise. For example, an organization that does not deliver any supplied software at all can be excluded from the scope of the open source program.
-
-The ISO standards commonly require a written statement that clearly defines the scope and limits of the program, as follows.
+The ISO standard commonly requires a documented statement that clearly defines the scope and limits of the program, as follows:
 
 <div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 5230 - License Compliance</div>
 
 
 
-* 3.1.4.1 - A written statement that clearly defines the scope and limits of the program. <br>`A written statement that clearly defines the scope and limits of the program`
+* 3.1.4.1 - A written statement that clearly defines the scope and limits of the program.
 
 </div>
 
@@ -371,218 +311,176 @@ The ISO standards commonly require a written statement that clearly defines the 
 
 
 
-* 3.1.4.1: A written statement that clearly defines the scope and limits of the Program <br>`A written statement that clearly defines the scope and limits of the Program`
-* 3.1.4.2: A set of metrics the program shall achieve to improve<br>`A set of metrics the program must achieve to improve`
-* 3.1.4.3: Documented Evidence from each review, update, or audit to demonstrate continuous improvement.<br>`Documented evidence demonstrating that a review, update, or audit was performed for continuous improvement`
+* 4.1.4.1: A written statement that clearly defines the scope and limits of the Program
+* 4.1.4.2: A set of metrics the program shall achieve to improve
+* 4.1.4.3: Documented Evidence from each review, update, or audit to demonstrate continuous improvement.
 
 </div>
 
 
-An enterprise must clearly define the scope and limits of the open source program in view of the characteristics of the organization and products, and state this in the open source policy.
+Companies should clearly define the scope and limits of the open source program considering the characteristics of the organization and products, and specify this in the open source policy.
 
-Also, as the organizational structure, products, and services change to match the business environment, situations may arise where the scope of the program needs to be determined or revised. An enterprise must establish metrics for assessing scope, and perform reviews and inspections for continuous improvement to fix shortcomings.
+Also, as changes occur in accordance with changes in the business environment, situations may arise where the organizational structure, products, and services determine or modify the scope of the program. Companies should establish metrics for evaluating the scope of application and improve deficiencies by performing reviews and inspections for continuous improvement.
 
-To this end, an enterprise must have a system for clearly defining the scope of application in the open source policy and documenting the history of activities, as follows.
+For this, companies should have a system that clearly defines the scope of application in the open source policy and documents the activity history, as shown below:
 
 ```
-2. Scope of Application
+1. Scope of Application
 
-This policy applies to the following three parts.
+This policy applies to the following three parts:
 
-1. It applies to all supplied software the company provides or distributes externally. However, using open source solely for internal use is not within the scope of this policy.
-2. It applies when program participants contribute to external open source projects.
-3. It applies when releasing internal code as open source.
+1. It applies to all products provided or distributed externally by the company. However, the use of open source for internal use only is not included in the scope of this policy.
+2. It applies when members contribute to external open source projects.
+3. It applies when internal code is disclosed as open source.
 
-The scope of application can change to match the company's business environment. In particular, to ensure continuous effectiveness, the open source program manager investigates at least once a month whether there is any supplied software distributed or serviced externally that is not covered by this policy. If even one such case is found, this is used as the basis for determining that the scope of application must be changed.
+The scope of application can be changed to suit the company's business environment. In particular, the open source program manager investigates at least once a month whether there are products that are not subject to this policy and are distributed or serviced externally to ensure continuous effectiveness. This is measured and used as a criterion for changing the scope of application when even one case is found.
 
-The procedure for changing the scope of application is as follows.
+The procedure for changing the scope of application is as follows:
 
-1. When the open source program manager determines that a change to the policy's scope of application is needed due to changes in the company's business environment, such as a new business or reorganization, a proposal for this is submitted to the OSRB.
-2. The OSRB approves an appropriate level of change to the scope of application.
-3. The OSRB revises the open source policy to change the scope of the policy.
+1. If the open source program manager determines that it is necessary to change the scope of application of the policy due to changes in the company's business environment such as new business and organizational restructuring, it submits a proposal for this to the OSRB.
+2. The OSRB approves an appropriate level of change in the scope of application.
+3. The OSRB modifies the open source policy to change the scope of application.
 
-The open source program manager continuously documents the history of reviews, updates, and inspections performed at least once a month to improve the scope of application, using the [Jira](https://www.atlassian.com/software/jira) Issue Tracker.
+The open source program manager continuously documents the review, update, and inspection history for improving the scope of application at least once a month using the Jira Issue Tracker.
+
 ```
 
-Therefore, an enterprise must have a system for clearly defining the scope of application in the open source policy and documenting the history of activities, as shown above.
+Therefore, companies should have a system that clearly defines the scope of application in the open source policy and documents the activity history.
 
+### Responding to External Inquiries
 
-### (9) Responding to External Inquiries
+There are cases where customers and open source copyright holders contact the company to make inquiries, requests, and claims about products or services developed using open source.
 
-Customers and open source copyright holders sometimes contact an enterprise regarding open source-related inquiries, requests, and claims about supplied software developed using open source. The main content of external inquiries and requests is as follows:
+The main contents of external inquiries and requests are as follows:
 
-- Inquiries about whether open source was used in a specific piece of supplied software
-- Requests to provide source code under the GPL or LGPL licenses referenced in a written offer
-- Requests to explain and disclose source code for open source found in supplied software but not listed in the open source notice
-- Requests to provide missing files and build instructions for source code disclosed under obligations such as GPL and LGPL
-- Requests for attribution
+- Inquiry about whether open source has been used in a specific product or service
+- Request for source code provision under the GPL, LGPL license mentioned in the written agreement (Written Offer)
+- Explanation and source code disclosure request for open source that was not specified in the open source notice but was found in the product
+- Request for missing files and build methods in the source code disclosed due to obligations such as GPL, LGPL
+- Request for copyright notice
 - Inquiries and requests related to open source security vulnerabilities
 
-An enterprise must designate a person in charge of handling these external inquiries. This is typically the open source program manager.
+Companies should designate a person in charge of handling these external inquiries. Typically, the open source program manager is in charge.
 
-There have been cases where an outside open source developer, wanting to discuss an open source-related issue with a specific enterprise, could not find a way to contact the enterprise's representative and ended up filing a legal claim directly. To prevent this, an enterprise must always publicly disclose a way for third parties to make open source-related inquiries and requests to the enterprise.
+There are cases where an external open source developer wants to contact a company's person in charge to discuss an open source related issue of a specific company, but cannot find a way to contact and eventually files a legal claim directly. To prevent this, companies should always publicly disclose a way for third parties to contact the company about open source.
 
-The ISO standards commonly require a publicly available way for third parties to make open source inquiries, as follows:
+The ISO standard commonly requires a publicly visible method that allows any third party to make an open source license compliance inquiry, as follows:
 
 <div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 5230 - License Compliance</div>
 
 
 
-* 3.2.1.1 - Publicly visible method that allows any third party to make an open source license compliance inquiry (e.g., via a published contact email address, or the Linux Foundation's Open Compliance Directory).<br>`A publicly available way for a third party to make an open source license compliance inquiry (e.g., a contact email address, or use of the Linux Foundation's Open Compliance Directory)`
+* 3.2.1.1 - Publicly visible method that allows any third party to make an open source license compliance inquiry (e.g., via a published contact email address, or the Linux Foundation's Open Compliance Directory).
 
 </div>
-
 
 
 <div class="alert alert-warning" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 18974 - Security Assurance</div>
 
 
 
-* 3.2.1.1: Publicly visible method to allow third parties to make Known Vulnerability or Newly Discovered Vulnerability enquires (e.g., via an email address or web portal that is monitored by Program Participants)<br>`A publicly available way for a third party to make an inquiry about a known vulnerability or a newly discovered vulnerability (e.g., an email address or a web portal monitored by program participants)`
+* 3.2.1.1: Publicly visible method to allow third parties to make Known Vulnerability or Newly Discovered Vulnerability enquires (e.g., via an email address or web portal that is monitored by Program Participants)
 
 </div>
 
 
-The following ways can be provided so that outside parties can make open source-related inquiries to the enterprise:
+Companies can provide a way to contact the company about open source, as shown below:
 
-1. Publish a representative email address for the organization in charge of open source.
-2. Use the [Linux Foundation's Open Compliance Directory](https://compliance.linuxfoundation.org/references/open-compliance-directory/).
-3. If the enterprise has an open source website, publish the email address through it.
+Sure, here's the translation of the guide in professional style:
 
-Including and publishing the representative email address of the organization in charge of open source in the open source notice enclosed with supplied software is also a good approach.
+1. The representative email address of the open source responsible organization is made public.
+2. The [Open Compliance Directory](https://compliance.linuxfoundation.org/references/open-compliance-directory/) of the Linux Foundation is used.
+3. If the company has an open source website, the email address is made public through it.
 
-An enterprise can reflect content on responding to external inquiries in the open source policy as in the example below:
+Including the representative email address of the open source responsible organization in the open source notice that comes with the product and service and making it public is also a good method.
+
+Companies can reflect the following content on external inquiries in their open source policies:
 
 ```
-9. Responding to External Inquiries
+9. Response to External Inquiries
 
 (1) Responsibility for Responding to External Inquiries
 
-Responding to inquiries and requests about open source from external parties is the responsibility of the open source program manager.
+The open source program manager is responsible for responding to inquiries and requests about open source from outside.
 
-- The open source program manager may assign all or part of the handling of an inquiry to an appropriate program participant within the company. Legal is consulted for handling when necessary.
-- Any program participant who receives an external inquiry about open source must notify the open source program manager so a prompt response can be made.
+- The open source program manager can assign the handling of all or part of the inquiry to appropriate personnel within the company. If necessary, the legal representative is consulted for handling.
+- Anyone who receives an inquiry about open source from outside informs the open source program manager so that a quick response can be made.
 
-(2) Publishing Contact Information
+(2) Disclosure of Contact Information
 
-The open source program manager publicly provides the contact information of the person in charge so that external parties can make open source-related inquiries and requests.
+The open source program manager provides the contact information of the person in charge publicly so that inquiries and requests related to open source can be made from outside.
 
-- Provides contact email information in the open source notice.
-- Provides email information on the open source website.
-- Registers contact information in the Linux Foundation's Open Compliance Directory.
+- Provides email address information that can be contacted in the open source notice.
+- Provides email address information on the open source website.
+- Registers the contact information in the Open Compliance Directory of the Linux Foundation.
 
-(3) External Inquiry Response Procedure
+(3) Procedure for Responding to External Inquiries
 
-Responding to external open source inquiries promptly and accurately can greatly reduce the risk of claims or legal action. To this end, the company follows the external inquiry response procedure defined in the company's open source process for responding to external open source inquiries.
+If you respond quickly and accurately to open source inquiries from outside, you can greatly reduce the risk of claims or legal litigation. To this end, the company complies with the procedure for responding to external inquiries defined in the company's open source process.
+
 ```
 
-[SK telecom](https://www.sktelecom.com/) includes an open source notice in all of its supplied software. The open source notice provides the address of the SK telecom open source website together with an email address for contacting the open source program office.
-
+SK Telecom includes an open source notice in all products. The open source notice provides the address of the SK Telecom open source website and the email address that can contact the open source program office.
 
 ![Sample open source notice showing the source-code offer clause and the opensource@sk.com contact](./ossnotice.png)
-<center><i>SK telecom open source notice</i></center><br>
+<center><i>SK Telecom Open Source Notice</i></center><br>
 
-The [SK telecom open source website](https://sktelecom.github.io/) also provides an email address for contacting the open source program office.
-
+Also, the [SK Telecom Open Source Website](https://sktelecom.github.io/) provides an email address that can contact the open source program office.
 
 ![SK Telecom's open source site with the OSPO contact-mail button highlighted](./website_email.jpg)
-<center><i>SK telecom open source website</i></center><br>
+<center><i>SK Telecom Open Source Website</i></center><br>
 
 
-### (10) Open Source Contribution
+### Open Source Contribution
 
-Global software companies value not only using open source to build products and provide services, but also the strategic value that can be created by contributing to open source projects. However, approaching this without a sufficient understanding of and strategy for the open source project ecosystem and how communities operate can unexpectedly damage the company's reputation and create legal risk. It is therefore important for an enterprise to establish a strategy and policy for participating in and contributing to open source projects.
+Global software companies not only use open source to create products and provide services, but also value the strategic value that can contribute to and create open source projects. However, if you approach without sufficient understanding of the open source project ecosystem and community operation methods and strategies, the company's reputation may be unexpectedly damaged and legal risks may occur. Therefore, it is important for companies to establish strategies and policies for participating in and contributing to open source projects.
 
-ISO/IEC 5230 requires a documented open source contribution policy, as follows.
+ISO/IEC 5230 requires a documented open source contribution policy.
 
 <div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 5230 - License Compliance</div>
 
 
 
-* 3.5.1.1 - A documented open source contribution policy<br>`A documented open source contribution policy`
+* 3.5.1.1 - A documented open source contribution policy
 
 </div>
 
 
-This policy on open source contribution can be found in [7. Open Source Contribution](../../templates/1-policy/#7-contribution-to-external-open-source-projects) of the [Appendix 1] open source policy sample.
+
+You can check the open source contribution policy in [Appendix 1] Open Source Policy template [7. Open Source Contribution](https://korea-wg.openchainproject.org/en/guide/templates/1-policy/#7-open-source-contribution).
 
 ```
 7. Open Source Contribution
 
-The company encourages participation and contribution to external open source projects to create business value from open source. However, this process requires care to avoid unintended exposure of the company's intellectual property or infringement of third-party rights. To this end, when a program participant of the company contributes to an external open source project, the following must be observed.
+The company encourages participation and contribution to external open source projects to create business value from open source. However, care must be taken to avoid unintentional exposure of the company’s intellectual property or infringement of third-party rights during this process. To this end, members of the company must comply with the following when contributing to external open source projects:
 
-(1) Review Request and Approval
+(1) Request for Review and Approval
 
-From a copyright standpoint, an open source contribution grants the open source project the right to modify, use, and distribute the work. In some cases, copyright must even be assigned to the open source project. Generally, the copyright of a work created during employment is owned by the employer. In other words, a work created by a program participant is owned by the company. A program participant contributing a work to open source on their own judgment can cause unnecessary copyright infringement issues.
+Contributing to open source is granting the open source project the right to modify, use, and distribute the work from a copyright perspective. Sometimes, you may need to transfer your copyright to the open source project. However, the copyright of works created during the employment period is generally owned by the employer. In other words, the works created by company members are owned by the company. The act of arbitrarily contributing works to open source can trigger unnecessary copyright infringement issues.
 
-Therefore, if there is an open source project you wish to contribute to, follow the review request and approval procedure before the first contribution, in accordance with the open source contribution process.
+Therefore, if there is an open source project you want to contribute to, you must comply with the review request and approval process before making the initial contribution according to the open source contribution process.
 
-However, in the following simple cases, since the risk of copyright infringement is not significant, a program participant may contribute based on their own judgment without going through the review procedure.
+However, in the case of simple content such as the following, you can contribute according to the judgment of the member without the review process because the risk of copyright infringement is not high:
 
-- A small code snippet of 10 lines or fewer
-- Questions/answers on Stack Overflow
-- Administrative activity on GitHub: creating issues, reviewing/approving pull requests, etc.
+- Small code snippets of 10 lines or less
+- Questions / Answers on Stack Overflow
+- Management activities on GitHub: Creating Issues, Reviewing / Approving Pull Requests, etc.
 
 ...
-```
-
-The open source contribution policy must include the contribution procedure, approval process, measures for protecting intellectual property rights, and guidance on signing a [CLA (Contributor License Agreement)](https://en.wikipedia.org/wiki/Contributor_License_Agreement). It must also provide guidelines for behavior when program participants engage with the open source community on behalf of the company.
-
-### (11) SBOM Generation and Management
-
-A procedure for generating and managing the [SBOM (Software Bill of Materials)](https://www.cisa.gov/sbom) must be established:
-
-- Select the SBOM generation tool and methodology
-- Ensure the accuracy and completeness of SBOM information
-- Establish an SBOM update and version management process
-- Define a method for sharing and distributing the SBOM
-
-An enterprise can reflect content on SBOM generation and management in the open source policy as in the example below:
 
 ```
-6. Use of Open Source
 
-(4) Generate the Software Bill of Materials (SBOM)
 
-There must be a process to generate and maintain an SBOM (Software Bill of Materials) that includes the details of each open source software component making up the supplied software.
+Companies should refer to this and include principles for open source contributions that suit the company's situation in the open source policy.
 
-The company's open source process can use open source tools to generate and retain the SBOM.
+## Summary
+ 
+Documenting the open source policy is the most important process for effective open source management.
 
-- The SBOM is generated using a standard format such as [SPDX](https://spdx.dev/) or [CycloneDX](https://cyclonedx.org/).
-- An SBOM is generated and managed for all supplied software.
-- The SBOM is updated and version-controlled with each release of the supplied software.
-- The accuracy of SBOM information is periodically verified.
-- Preparations are made to share the SBOM with customers and regulators when necessary.
-```
+The next page provides a sample open source policy document that meets the requirements mentioned above in ISO/IEC 5230 and ISO/IEC 18974: [[Appendix 1] Open Source Policy template](https://korea-wg.openchainproject.org/en/guide/templates/1-policy)
 
-SBOM generation and management are core elements of open source license compliance and security assurance. Through this, an enterprise can accurately understand the open source components in use and respond promptly to known vulnerabilities or license issues.
+It is necessary to establish appropriate principles for each requirement according to the company's situation and to consider executable procedures, not just documents. A policy that is only spoken is useless.
 
-An enterprise must include these SBOM-related principles in its open source policy to build a systematic SBOM management system.
-
-## 3. Summary
-
-Documenting an open source policy is the single most important process for effective open source management.
-
-The next page provides a sample open source policy document that meets the requirements of ISO/IEC 5230 and ISO/IEC 18974 mentioned above: [[Appendix 1] Open Source Policy (template)](../../templates/1-policy)
-
-Referring to the content above, it is necessary to establish appropriate principles for each requirement that fit the company's situation. It is also important to go beyond documentation alone and consider actionable procedures. A policy that is words alone is of no use.
-
-An open source policy must include the following core elements:
-
-1. Open source license compliance principles
-2. Open source security assurance principles
-3. Response to open source risk
-4. Internal responsibility assignment procedure
-5. Response to non-compliant cases
-6. Staffing and budget support plan
-7. Method of providing expert advice
-8. Specification of the policy's scope of application
-9. External inquiry response procedure
-10. Open source contribution guidelines
-11. Method for generating and managing the SBOM (Software Bill of Materials)
-
-Establishing and documenting an open source policy that includes these elements makes it possible to meet the key requirements of the ISO/IEC 5230 and ISO/IEC 18974 standards.
+By establishing and documenting an open source policy like this, you can meet the requirements marked in orange in the ISO standard specifications.
 
 ![Side-by-side clause comparison of ISO/IEC 5230 (license compliance) and ISO/IEC DIS 18974 (security assurance) with policy-related clauses highlighted](./spec_number_02.png)
-
-A policy must not stop at documentation alone; it must actually be implemented within the organization. This requires regular review and updates, along with training for program participants. An effective open source policy will help systematically manage the organization's use of and contribution to open source, and minimize potential legal and security risks.

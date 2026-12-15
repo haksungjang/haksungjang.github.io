@@ -4,6 +4,14 @@ Site [llms.txt](/llms.txt)
 
 ---
 
+<div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">이 섹션이 다루는 요구사항</div>
+
+
+**ISO/IEC 5230**: 3.1.1.2, 3.1.2.3, 3.1.3.1, 3.5.1.3  
+**ISO/IEC 18974**: 4.1.1.2 · 4.1.2.4 · 4.1.3.1
+</div>
+
+
 ## 1. 교육
 
 아무리 훌륭한 정책과 프로세스를 구축하였다고 해도 기업의 구성원이 아무도 신경쓰지 않는다면 무용지물일 것입니다. 오픈소스 정책과 오픈소스 프로세스가 기업에서 효과적으로 동작하기 위해서는 구성원 교육이 중요합니다.
@@ -26,7 +34,7 @@ Site [llms.txt](/llms.txt)
 
 
 
-* 3.1.1.2: A documented procedure to make Program Participants aware of the Security Assurance policy.<br>`프로그램 참가자에게 보안 보증 정책을 알리기 위한 문서화된 절차.`
+* 4.1.1.2: A documented procedure to make Program Participants aware of the Security Assurance policy.<br>`프로그램 참가자에게 보안 보증 정책을 알리기 위한 문서화된 절차.`
 
 </div>
 
@@ -61,7 +69,7 @@ ISO 표준은 공통적으로 다음과 같이 프로그램 참여자의 인식�
 
 
 
-* 3.1.3.1: Documented Evidence of assessed awareness for the Program Participants - which should include the Program’s objectives, one’s contribution within the Program, and implications of Program non-conformance.<br>`다음 사항에 대한 프로그램 참여자의 인식을 평가하였음을 나타내는 문서화된 증거 : 프로그램의 목표, 프로그램 내에서의 참여자 기여 방법 및 프로그램을 준수하지 않을 경우 미치는 영향.`
+* 4.1.3.1: Documented Evidence of assessed awareness for the Program Participants - which should include the Program’s objectives, one’s contribution within the Program, and implications of Program non-conformance.<br>`다음 사항에 대한 프로그램 참여자의 인식을 평가하였음을 나타내는 문서화된 증거 : 프로그램의 목표, 프로그램 내에서의 참여자 기여 방법 및 프로그램을 준수하지 않을 경우 미치는 영향.`
 
 </div>
 
@@ -103,7 +111,7 @@ ISO 표준은 공통적으로 다음과 같이 프로그램 참여자의 인식�
 
 ```
 
-평가에 대해서는 아래에서 한번 더 자세히 설명합니다.
+평가는 아래에서 한번 더 자세히 설명합니다.
 
 오픈소스 교육에는 오픈소스 기여 정책에 대한 내용도 포함됩니다. 오픈소스 기여 정책을 만들었다 해도 사내 구성원이 이에 대한 존재를 알지 못한다면 무분별한 기여 활동으로 개인과 회사에 피해가 발생할 우려가 있습니다.
 
@@ -173,7 +181,7 @@ ISO 표준은 공통적으로 다음과 같이 프로그램 참여자의 인식�
 
 
 
-* 3.1.2.4 - Documented evidence of assessed competence for each Program Participant; <br>`각 프로그램 참여자의 역량을 평가한 문서화된 증거`
+* 4.1.2.4 - Documented evidence of assessed competence for each Program Participant; <br>`각 프로그램 참여자의 역량을 평가한 문서화된 증거`
 
 </div>
 
@@ -294,3 +302,15 @@ SK텔레콤의 오픈소스 가이드 내 [라이선스별 의무사항](https:/
 이러한 교육 및 평가 체계를 통해 기업은 프로그램 참여자들의 오픈소스 라이선스 컴플라이언스와 보안 보증에 대한 이해도를 높이고, 역량을 지속적으로 개선할 수 있습니다. 또한, 정기적인 평가와 개선 활동을 통해 프로그램의 효과성을 지속적으로 향상시킬 수 있습니다.
 
 이는 궁극적으로 기업의 오픈소스 관리 수준을 높이고, 오픈소스 사용에 따른 법적 위험을 최소화하며, 보안 취약점에 대한 대응 능력을 강화하는 데 기여할 것입니다.
+
+---
+
+> **ISO/IEC 5230 / 18974 준수 가이드** — 이 섹션과 관련된 조항:
+> - [§3.1.3 인식](https://korea-wg.openchainproject.org/guide/iso5230_guide/1-program-foundation/3-awareness/) — 프로그램 참여자 인식 제고 절차
+> - [§3.1.4 프로그램 범위](https://korea-wg.openchainproject.org/guide/iso5230_guide/1-program-foundation/4-scope/) — 교육 대상 범위 정의
+> - [§3.5.1 기여](https://korea-wg.openchainproject.org/guide/iso5230_guide/5-community/1-contributions/) — 기여 정책 인식 절차(3.5.1.3)
+>
+> **AI 사용 시 추가 고려:**
+> - [§7. AI 컴플라이언스](../7-ai-compliance/) — AI 라이선스·AI 코딩 도구·AI SBOM 교육 항목 추가
+> - [ISO/IEC 42001 §7.2 역량](https://korea-wg.openchainproject.org/guide/iso42001_guide/3-support/) — AI 거버넌스 역량 정의
+> - [SC 42 패밀리 매핑](https://korea-wg.openchainproject.org/guide/iso42001_guide/compare/#3-sc-42-패밀리-매핑) — 22989 용어 기반 교육 자료 일관화

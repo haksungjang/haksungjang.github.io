@@ -4,6 +4,14 @@ Site [llms.txt](/llms.txt)
 
 ---
 
+<div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">이 섹션이 다루는 요구사항</div>
+
+
+**ISO/IEC 5230**: 3.6.1.1 · 3.6.2.1  
+**ISO/IEC 18974**: 4.4.1.1 · 4.4.2.1
+</div>
+
+
 ISO/IEC 5230과 ISO/IEC 18974의 모든 요구사항을 준수하는 오픈소스 프로그램(오픈소스 정책 / 프로세스 / 도구 / 조직)을 구축한 기업은 다음 두 가지를 문서화하여 명시해야 합니다.
 
 ### (1) 표준 요구사항 충족 확인
@@ -23,7 +31,7 @@ ISO/IEC 5230과 ISO/IEC 18974는 다음과 같이 프로그램이 모든 요구�
 
 
 
-* 3.4.1.1: Documented Evidence affirming the Program specified in §3.1.4 satisfies all the requirements of this document.<br>`§3.1.4에 명시된 프로그램이 이 문서의 모든 요구 사항을 충족함을 확인하는 문서화된 증거.`
+* 4.4.1.1: Documented Evidence affirming the Program specified in §4.1.4 satisfies all the requirements of this document.<br>`§4.1.4에 명시된 프로그램이 이 문서의 모든 요구 사항을 충족함을 확인하는 문서화된 증거.`
 
 </div>
 
@@ -48,7 +56,7 @@ ISO/IEC 5230과 ISO/IEC 18974는 다음과 같이 프로그램이 모든 요구�
 
 ### (2) 지속적 준수 보장 선언
 
-ISO/IEC 5230과 ISO/IEC 18974는 또한 적합성 인증 획득 후 18개월 동안 모든 요구사항을 충족하고 있음을 확인하는 문서를 요구합니다:
+ISO/IEC 5230과 ISO/IEC 18974는 또한 적합성 인증 획득 후 **지난 18개월 동안** 모든 요구사항을 **충족해 왔음**을 확인하는 회고형 문서를 요구합니다 (미래형 보장 선언이 아닌 과거 사실 확인 문서):
 
 <div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 5230 - License Compliance</div>
 
@@ -63,7 +71,7 @@ ISO/IEC 5230과 ISO/IEC 18974는 또한 적합성 인증 획득 후 18개월 동
 
 
 
-* 3.4.2.1: A document affirming the Program meets all the requirements of this specification, within the past 18 months of obtaining conformance validation.<br>`프로그램이 적합성 인증을 획득한 후 지난 18개월 동안 이 규격의 모든 요구사항을 충족하고 있음을 확인하는 문서`
+* 4.4.2.1: A document affirming the Program meets all the requirements of this specification, within the past 18 months of obtaining conformance validation.<br>`프로그램이 적합성 인증을 획득한 후 지난 18개월 동안 이 규격의 모든 요구사항을 충족하고 있음을 확인하는 문서`
 
 </div>
 
@@ -71,7 +79,7 @@ ISO/IEC 5230과 ISO/IEC 18974는 또한 적합성 인증 획득 후 18개월 동
 이를 위해 기업은 다음과 같은 내용을 포함하는 문서를 작성하고 주기적으로 갱신해야 합니다:
 
 ```
-[회사명]은 ISO/IEC 5230:2020(오픈소스 라이선스 컴플라이언스)과 ISO/IEC 18974(오픈소스 보안 보증)의 적합성 인증을 획득한 후 18개월 이상 모든 요구사항을 충족하는 상태를 유지할 것을 보장합니다.
+[회사명]은 ISO/IEC 5230:2020(오픈소스 라이선스 컴플라이언스)과 ISO/IEC 18974(오픈소스 보안 보증)의 적합성 인증을 획득한 후 **지난 18개월 동안** 모든 요구사항을 **지속적으로 충족해 왔음**을 확인합니다. 다음 재확인 예정일: [YYYY-MM-DD]. 18개월 주기 미준수 시 적합성 인증 효력이 상실될 수 있습니다.
 
 이를 위해 다음과 같은 활동을 수행합니다:
 1. 최소 6개월마다 내부 감사를 실시하여 모든 요구사항 충족 여부를 확인
@@ -90,3 +98,10 @@ ISO/IEC 5230과 ISO/IEC 18974는 또한 적합성 인증 획득 후 18개월 동
 이러한 문서화를 통해 기업은 ISO/IEC 5230과 ISO/IEC 18974의 모든 요구사항을 충족하게 되며, 오픈소스 라이선스 컴플라이언스와 보안 보증에 대한 지속적인 관리와 개선을 보장할 수 있습니다.
 
 ![ISO/IEC 5230과 ISO/IEC DIS 18974 요구사항 전체를 카테고리별 색상으로 구분하고, 준수(Conformance)·유지 기간 조항을 파란색으로 강조한 대조표](totalno.png)
+
+---
+
+> **ISO/IEC 5230 / 18974 준수 가이드** — 이 섹션과 관련된 조항:
+> - [§3.6.1 준수 선언](https://korea-wg.openchainproject.org/guide/iso5230_guide/6-conformance/1-conformance/) — 표준 요구사항 충족 확인 문서
+> - [§3.6.2 지속적 준수](https://korea-wg.openchainproject.org/guide/iso5230_guide/6-conformance/2-duration/) — 18개월 준수 유지 선언
+> - [§4.1.4 프로그램 범위(18974)](https://korea-wg.openchainproject.org/guide/iso18974_guide/1-program-foundation/4-scope/) — 성과 메트릭 및 지속적 개선 증거

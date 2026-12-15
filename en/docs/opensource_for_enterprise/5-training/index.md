@@ -1,22 +1,22 @@
-# 5. Training
+# 5. Education
 
 Site [llms.txt](/en/llms.txt)
 
 ---
 
-## 1. Training
+## 1. Education
 
-No matter how excellent the policy and process an enterprise builds, they are useless if none of its employees pay any attention to them. For open source policy and process to work effectively within an enterprise, employee training is essential.
+No matter how excellent the policies and processes are, they will be useless if no one in the organization pays attention to them. For open source policies and processes to work effectively in a company, member education is crucial.
 
-An enterprise must provide practical means, such as training and internal wikis, so that every program participant is aware that an open source policy exists within the organization and can carry out the necessary activities. Here, program participants refers to all employees involved in the enterprise's software development, distribution, and contribution activities, including software developers, release engineers, and quality engineers.
+Companies should provide practical means such as education and internal wikis so that all program participants are aware of the existence of open source policies within the organization and can perform necessary activities. Program participants here refer to all employees involved in the development, distribution, and contribution of software, including software developers, distribution engineers, and quality engineers.
 
-To this end, the ISO standards commonly require a documented procedure for communicating the open source policy, as follows.
+For this, the ISO standard commonly requires the following documented procedures to inform about the open source policy:
 
 <div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 5230 - License Compliance</div>
 
 
 
-* 3.1.1.2 - A documented procedure that makes program participants aware of the existence of the open source policy (e.g., via training, internal wiki, or other practical communication method).<br>`A documented procedure that makes program participants aware of the existence of the open source policy (e.g., via training, internal wiki, or other practical communication method)`
+* 3.1.1.2 - A documented procedure that makes program participants aware of the existence of the open source policy (e.g., via training, internal wiki, or other practical communication method).
 
 </div>
 
@@ -26,32 +26,31 @@ To this end, the ISO standards commonly require a documented procedure for commu
 
 
 
-* 3.1.1.2: A documented procedure to make Program Participants aware of the Security Assurance policy.<br>`A documented procedure to make Program Participants aware of the Security Assurance policy.`
+* 3.1.1.2: A documented procedure to make Program Participants aware of the Security Assurance policy.
 
 </div>
 
 
-Many enterprises publish their open source policy document on an internal wiki site so that any employee can check what they need. In addition, they mandate open source policy training during new hire onboarding, and provide periodic training to program participants once a year or once every two years, so that every program participant is aware that the open source policy exists.
+Many companies make their open source policy documents available through internal wiki sites so that any employee can check the necessary items. In addition, they mandate education on open source policies during the orientation of new hires and provide regular education once a year or every two years to all program participants, ensuring that all program participants are aware of the existence of the open source policy.
 
-An enterprise must write up these methods and include them in the open source policy document, as in the example below.
-
-```
-5. Training and Assessment
-
-All members holding a role defined in Chapter 4 must complete the advanced open source training course offered on the [Learning Portal]. This ensures familiarity with the open source policy, the related training policy, and how to look it up. Training records and assessment results are retained on the [Learning Portal] for at least 3 years.
-
+Companies should include these methods in the open source policy document as follows:
 
 ```
+5. Education and Evaluation
 
-An enterprise must make program participants aware of its open source policy, its open-source-related objectives, how participants can contribute to making the open source program effective, and the implications of failing to comply with program requirements. To this end, the enterprise must provide training, conduct assessments to confirm that program participants have correctly understood these points, and document and retain the assessment results.
+All members in charge of each role defined in Chapter 4 must take the advanced open source education course provided by [Learning Portal]. Through this, they will familiarize themselves with the open source policy, related education policy, and inquiry methods. The education history and evaluation results are kept in [Learning Portal] for at least 3 years.
 
-The ISO standards commonly require documented evidence showing that program participants' awareness has been assessed, as follows.
+```
+
+Companies should ensure that program participants are aware of the company's open source policy, open source-related goals, participant's contribution methods for an effective open source program, and the impact of non-compliance with program requirements. To do this, companies should provide education, perform evaluations to confirm correct understanding by program participants, and document and keep the evaluation results.
+
+The ISO standard commonly requires the following documented evidence indicating the assessed awareness of program participants:
 
 <div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 5230 - License Compliance</div>
 
 
 
-* 3.1.3.1 - Documented evidence of assessed awareness for the program participants - which should include the program's objectives, one's contribution within the program, and implications of program non-conformance.<br>`Documented evidence that the program participants' awareness of the following has been assessed: the program's objectives, how participants contribute within the program, and the implications of program non-conformance`
+* 3.1.3.1 - Documented evidence of assessed awareness for the program participants - which should include the program's objectives, one's contribution within the program, and implications of program non-conformance.
 
 </div>
 
@@ -61,66 +60,68 @@ The ISO standards commonly require documented evidence showing that program part
 
 
 
-* 3.1.3.1: Documented Evidence of assessed awareness for the Program Participants - which should include the Program's objectives, one's contribution within the Program, and implications of Program non-conformance.<br>`Documented evidence that the program participants' awareness of the following has been assessed: the program's objectives, how participants contribute within the program, and the implications of program non-conformance.`
+* 3.1.3.1: Documented Evidence of assessed awareness for the Program Participants - which should include the Program’s objectives, one’s contribution within the Program, and implications of Program non-conformance.
 
 </div>
 
 
-
-Accordingly, an enterprise can include content such as the following example in its open source policy.
+Therefore, companies can include the following content in the company's open source policy:
 
 ```
 1. Purpose
 
-(1) Purpose of the Policy 
+(1) Purpose of the policy
 
-This policy provides the following principles for the entire organization involved in software development, service, and distribution at OOO Corporation (hereinafter "the Company") to properly use open source software (hereinafter "open source").
+This policy provides the following principles for the entire organization involved in software development, service, and distribution at OOO Co., Ltd. (hereinafter referred to as "the company") to properly utilize open source software (hereinafter referred to as "open source").
 
-1. Principles of open source compliance / security assurance
+1. Open source compliance / security assurance principles
 2. Principles for contributing to external open source projects
-3. Principles for releasing internal projects as open source
+3. Principles for disclosing in-house projects as open source
 
-These principles provide a way for every member of the Company to understand the value of open source, use open source correctly, and contribute to the open source community.
+These principles provide a way for all members of the company to understand the value of open source, use open source correctly, and contribute to the open source community.
 
-Every member of the Company can check the open source policy at the following link on the internal wiki: [internal_link]
+All members of the company can check the open source policy at the following link on the internal wiki: [internal_link]
 
-(2) Consequences of Non-Compliance
-Failure to comply with this policy may result in the following situations.
+(2) Impact of non-compliance
 
-- The Company may receive external requests for open source license compliance.
-- The Company may be forced to unintentionally disclose source code it developed.
-- The Company may be sued by open source copyright holders.
-- The Company may be fined for copyright infringement or breach of contract, or ordered to halt product sales.
-- The Company's reputation may be damaged.
-- The Company may breach a contract with a supplier and be subject to a claim for damages.
-- The Company may be exposed to a serious security incident, causing substantial harm to the Company.
+If this policy is not complied with, the following situations may occur:
 
-For these reasons, the Company regards violations of the open source policy seriously, and members or organizations that violate it may be subject to disciplinary action.
+- You may receive a request for open source license compliance from the outside.
+- You may have to disclose the source code developed by the company against your will.
+- You may be sued by the open source copyright holder.
+- You may be fined for copyright infringement and contract violation, or receive a product sales suspension order.
+- The company's reputation may be damaged.
+- You may be claimed for damages due to a contract violation with the supplier.
+- You may be exposed to serious security incidents, causing significant damage to the company.
 
-(3) How Members Can Contribute
+For these reasons, the company takes violations of the open source policy seriously, and members or organizations that violate this may be subject to disciplinary procedures.
 
-Every member of the Company can contribute to the effectiveness of this policy and to improving the Company's compliance level by understanding the rationale and content of this policy and faithfully carrying out the required activities.
+(3) Contribution method of members
+
+All members of the company can contribute to the effectiveness of the policy and the improvement of the company's compliance level by understanding the basis and content of this policy and faithfully performing the necessary activities.
 
 ```
 
-Assessment is explained in more detail again below.
+The evaluation will be explained in more detail below.
 
-Open source training also includes content on the open source contribution policy. Even if an enterprise has created an open source contribution policy, if internal members are unaware that it exists, there is a risk that indiscriminate contribution activity could cause harm to both individuals and the company.
+The open source education includes content on the open source contribution policy. Even if an open source contribution policy is created, if no one in the company is aware of its existence, there is a risk of damage to individuals and companies due to indiscriminate contribution activities.
 
-To address this, the ISO/IEC 5230 standard requires a documented procedure that makes all program participants aware of the existence of the open source contribution policy, as follows.
+For this, the ISO/IEC 5230 standard requires the following documented procedure to make all program participants aware of the existence of the open source contribution policy.
 
 <div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 5230 - License Compliance</div>
 
 
 
-* 3.5.1.3 - A documented procedure that makes all program participants aware of the existence of the open source contribution policy (e.g., via training, internal wiki, or other practical communication method).<br>`A documented procedure that makes all program participants aware of the existence of the open source contribution policy (e.g., via training, internal wiki, or other practical communication method)`
+* 3.5.1.3 - A documented procedure that makes all program participants aware of the existence of the open source contribution policy (e.g., via training, internal wiki, or other practical communication method).
 
 </div>
 
 
-Accordingly, an enterprise must provide open source training so that all in-house developers are aware that the open source contribution policy exists.
 
-Creating training materials from scratch can also be difficult for someone new to the role. To help with this difficulty, NCSOFT made its internal open source training materials available to anyone by publishing the lesson slides (PPT) and lecture scripts on GitHub.
+Therefore, companies should provide open source education so that all in-house developers are aware of the existence of an open source contribution policy.
+
+Creating new educational materials may not be easy for those who are just starting out. To help with these difficulties, NCSoft has made its in-house open source educational materials available to everyone by publishing the lecture (PPT) and lecture script on GitHub.
+
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 910px">
 <img class="card-img-top" src="/docs/opensource_for_enterprise/5-training/ncsofttraining_hu_21e2117934546a07.png" width="900" height="483" alt="Ncsofttraining">
@@ -135,8 +136,7 @@ Creating training materials from scratch can also be difficult for someone new t
 </figure>
 
 
-Additionally, Kakao, a leading domestic platform company, has also made its open source training materials for in-house developers publicly available for anyone to view.
-
+In addition, Kakao, a leading platform company in Korea, has also made its open source educational materials available for anyone to view.
 
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 910px">
 <img class="card-img-top" src="/docs/opensource_for_enterprise/5-training/kakaotraining_hu_9f5bd2a14896c044.png" width="900" height="507" alt="Kakaotraining">
@@ -151,19 +151,19 @@ Additionally, Kakao, a leading domestic platform company, has also made its open
 </figure>
 
 
-If an enterprise has not yet created its own training materials, making use of the open source training materials from these leading enterprises is also a good approach.
+If you haven't created educational materials yet, it's a good idea to use the open source educational materials from these excellent open source management companies.
 
-## 2. Assessment
+## 2. Evaluation
 
-Once an enterprise has assigned an owner for each role, it must confirm that the assigned owner is qualified to perform the role based on education, training, and experience. Program participants with insufficient competency must also be given training to build sufficient competency. The enterprise must then assess whether each participant has the required competency and retain the results.
+Once a company has assigned roles, it must ensure that the assigned individuals are qualified to perform their roles based on education, training, and experience. Adequate education should be provided to program participants who lack competence. And the company must evaluate whether each participant is competent and keep the results.
 
-To this end, the ISO standards commonly require documented evidence that program participants' competency has been assessed, as follows.
+For this, the ISO standard commonly requires documented evidence of assessed competence for each program participant.
 
 <div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 5230 - License Compliance</div>
 
 
 
-* 3.1.2.3 - Documented evidence of assessed competence for each program participant.<br>`Documented evidence of assessed competence for each program participant`
+* 3.1.2.3 - Documented evidence of assessed competence for each program participant.
 
 </div>
 
@@ -173,124 +173,66 @@ To this end, the ISO standards commonly require documented evidence that program
 
 
 
-* 3.1.2.4 - Documented evidence of assessed competence for each Program Participant; <br>`Documented evidence of assessed competence for each Program Participant`
+* 3.1.2.4 - Documented evidence of assessed competence for each Program Participant;
 
 </div>
 
 
-Accordingly, an enterprise must carry out training and assessment and retain the results, as follows.
+Therefore, companies should perform education and evaluation as follows:
 
-1. The enterprise provides training so that each participant can acquire the necessary competencies.
-2. An assessment is conducted based on the training content.
-3. The assessment results are retained by the enterprise's training system or HR department.
+1. The company provides education so that each participant can have the necessary competence.
+2. Perform an evaluation based on the content of the education.
+3. The evaluation results are kept in the company's education system or HR department.
 
-When there are hundreds or more program participants, making delivering training difficult, using the enterprise's online training and assessment system is also a good approach.
+If there are hundreds of program participants and it is not easy to provide education, it is a good idea to use the company's online education and evaluation system.
 
-Content such as this can be included in an enterprise's open source policy as follows.
-
+This content can be included in the company's open source policy as follows:
 
 ```
 4. Roles, Responsibilities, and Competencies
 
-To ensure the effectiveness of this policy, the roles and responsibilities and the competencies required of the owner of each role are defined as follows.
+To ensure the effectiveness of the policy, we define the roles and responsibilities and the competencies that each role's manager should have.
 
-The responsible organization/owner and the required competency level for each role are defined in [Appendix 1. Assigned Owners].
+The organization/manager in charge of each role and the required competency level are defined in [Appendix 1. Manager Status].
 
+5. Education and Evaluation
 
-5. Training and Assessment
+All members who are in charge of each role defined in Chapter 4 must take the advanced open source education course provided by [Learning Portal]. Through this, you will be familiar with the open source policy, related education policy, and how to inquire.
 
-All members holding a role defined in Chapter 4 must complete the advanced open source training course offered on the [Learning Portal]. This ensures familiarity with the open source policy, the related training policy, and how to look it up. 
-
-Training records and assessment results are retained on the [Learning Portal] for at least 3 years.
-
-
+The education history and evaluation results are kept in [Learning Portal] for at least 3 years.
 ```
-
 
 ## 3. Open Source License Guide
 
-To properly comply with open source licenses, one must accurately know the requirements of each open source license. However, since it is difficult for individual software developers to grasp all of this on their own, it is advisable for the Open Source Program Manager to summarize the requirements and cautions for common use cases of frequently used open source licenses and share them within the company.
+To properly comply with open source licenses, you need to know exactly what each open source license requires. However, it is difficult for individual software developers to identify this on a daily basis, so the open source program manager should summarize the requirements/precautions for common use cases for frequently used open source licenses and share them internally.
 
-The open source license guide should include the requirements for common open source license use cases, enabling development teams to properly comply with license obligations while using open source.
+The open source license guide should enable development departments to perform correct license compliance activities when using open source, including general requirements for common open source license use cases.
 
-To this end, the ISO/IEC 5230 standard requires a documented procedure for handling common open source license use cases for the open source components within software to be distributed, as follows.
+For this, the ISO/IEC 5230 standard requires a documented procedure for handling common open source license use cases for the open source components of the supplied software.
+
+
 
 <div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">ISO/IEC 5230 - License Compliance</div>
 
 
 
-* 3.3.2.1 - A documented procedure for handling the common open source license use cases for the open source components of the supplied software.<br>`A documented procedure for handling the common open source license use cases for the open source components of the supplied software`
+* 3.3.2.1 - A documented procedure for handling the common open source license use cases for the open source components of the supplied software.
 
 </div>
 
 
-To handle open source license use cases, a license guide organized by open source license is needed. For a general guide to open source licenses and a summary of license obligations, the [License Guide](https://www.olis.or.kr/license/licenseGuide.do) provided by the Korea Copyright Commission can be referenced.
 
-The [Obligations by License](https://sktelecom.github.io/guide/use/obligation/) document within SK telecom's open source guide is also a good resource.
+To handle open source license use cases, you need a license guide classified by open source license. General guides and license obligation summary materials for open source licenses can be referred to the [License Guide](https://www.olis.or.kr/license/licenseGuide.do) provided by the Korea Copyright Commission.
 
+The [License Obligation](https://sktelecom.github.io/guide/use/obligation/) document in the open source guide of SK Telecom is also a good resource.
 
 ![SK Telecom's open source guide site explaining notice and modification obligations when redistributing GPL-2.0 source](sktlicenseguide.png)
 [https://sktelecom.github.io/guide/use/obligation/gpl-2.0/](https://sktelecom.github.io/guide/use/obligation/gpl-2.0/)
 
-An enterprise must provide the open source license guide in a location that members can easily access and reference.
+Companies should provide an open source license guide in a space where members can easily access and refer to.
 
+## 4. Summary
 
-## 4. Awareness-Raising Activities
-
-To continuously raise program participants' awareness of open source license compliance and security assurance, the following activities are carried out:
-
-### (1) Regular Newsletter Publication
-
-- The Open Source Program Manager publishes an open-source-related newsletter once a month.
-- The newsletter includes the latest open source trends, license compliance cases, security vulnerability information, and more.
-- It is distributed by email to all program participants and also posted on the internal intranet.
-
-### (2) Workshops and Seminars
-
-- Open-source-related workshops or seminars are held quarterly.
-- External experts are invited to give talks on open source licenses, security, and the latest technology trends.
-- Program participants are encouraged to attend, and attendance records are kept.
-
-### (3) Open Source Contribution Encouragement Program
-
-- A program encouraging program participants to contribute to external open source projects is run.
-- An incentive system for contribution activity is established, and outstanding contributors are selected and rewarded quarterly.
-- Contribution activities are shared within the company and reflected in performance evaluations.
-
-## 5. Measuring and Improving Training Effectiveness
-
-To continuously measure and improve the effectiveness of the open source training program, the following activities are carried out:
-
-### (1) Training Program Evaluation Metrics
-
-- The training program is evaluated using the following quantitative and qualitative metrics:
-  - Training completion rate
-  - Assessment test scores
-  - Reduction rate in the number of license compliance violations
-  - Reduction rate in security vulnerability response time
-  - Program participant satisfaction score
-
-### (2) Feedback Collection and Analysis
-
-- Feedback is collected from participants after every training program ends.
-- Opinions on the training content, instructor, and training method are collected through an online survey.
-- The collected feedback is analyzed to identify areas for improvement.
-
-### (3) Establishing a Continuous Improvement Plan
-
-- Based on the evaluation metric results and feedback analysis, a training program improvement plan is established semiannually.
-- The Open Source Program Manager reports the improvement plan to the OSRB and obtains approval.
-- The approved improvements are reflected in the next training program, and their effectiveness is monitored.
-
-Through these activities, program participants' awareness of open source can be raised, and the effectiveness of the training program can be continuously improved.
-
-## 6. Summary
-
-By building the training, assessment, awareness-raising activities, and training-effectiveness measurement and improvement process described so far, an enterprise can satisfy the key requirements of the ISO/IEC 5230 and ISO/IEC 18974 standards. 
+If you have built up to the education, evaluation, and guide provision environment, you can meet the requirements of the ISO standard specifications indicated in sky blue.
 
 ![Side-by-side clause comparison of ISO/IEC 5230 and ISO/IEC DIS 18974 with policy-awareness and training clauses (3.1.1.2, 3.1.2.3, 3.1.3.1, 3.5.1.3, etc.) highlighted in cyan](trainingno.png)
-
-
-Through this training and assessment system, an enterprise can raise program participants' understanding of open source license compliance and security assurance and continuously improve their competency. In addition, through regular assessment and improvement activities, the effectiveness of the program can be continuously enhanced.
-
-Ultimately, this will help raise an enterprise's level of open source management, minimize the legal risk arising from open source use, and strengthen its ability to respond to security vulnerabilities.

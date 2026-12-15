@@ -4,6 +4,14 @@ Site [llms.txt](/llms.txt)
 
 ---
 
+<div class="alert alert-success" role="alert"><div class="h4 alert-heading" role="heading">이 섹션이 다루는 요구사항</div>
+
+
+**ISO/IEC 5230**: 3.3.1.2  
+**ISO/IEC 18974**: 4.3.1.2
+</div>
+
+
 ## 1. 소스 코드 스캔 도구
 
 오픈소스 프로세스의 오픈소스 식별 및 검사 단계에서는 소스 코드 스캔 도구를 사용할 수 있습니다. 소스 코드 스캔 도구는 공급 소프트웨어에 포함된 오픈소스를 식별하고, 라이선스 및 저작권 정보를 추출하는 데 도움을 줍니다. 이러한 도구는 무료로 사용할 수 있는 오픈소스 기반 도구부터 상용 도구까지 다양합니다. 각 도구는 특장점이 있지만, 어떤 도구도 모든 문제를 해결할 수 있는 완벽한 기능을 제공하지 않습니다. 따라서 기업은 공급 소프트웨어의 특성과 요구사항에 맞는 적합한 도구를 선택해야 합니다.
@@ -37,7 +45,7 @@ Site [llms.txt](/llms.txt)
 
 FOSSology는 기업들이 무료로 사용할 수 있으며, 오픈소스 커뮤니티의 지속적인 개선과 지원을 받고 있습니다.
 
-FOSSology의 설치 및 사용 방법은 [FOSSology 가이드](https://korea-wg.openchainproject.org/guide/archive/governance_iso5230/appendix/3-tools/fossology/)를 참조하시기 바랍니다.
+FOSSology의 설치 및 사용 방법은 [FOSSology 가이드](https://korea-wg.openchainproject.org/guide/tools/1-fossology/)를 참조하시기 바랍니다.
 
 ### (2) SCANOSS
 
@@ -50,6 +58,8 @@ FOSSology의 설치 및 사용 방법은 [FOSSology 가이드](https://korea-wg.
 - SBOM(Software Bill of Materials) 생성
 
 SCANOSS는 무료 버전과 유료 버전을 제공하며, 클라우드 기반 서비스와 온프레미스 솔루션을 모두 지원합니다.
+
+SCANOSS의 설치 및 사용 방법은 [SCANOSS 가이드](https://korea-wg.openchainproject.org/guide/tools/9-scanoss/)를 참조하시기 바랍니다.
 
 이러한 소스 코드 스캔 도구를 활용하여 공급 소프트웨어의 오픈소스 컴포넌트를 효과적으로 식별하고 관리할 수 있습니다. 그러나 도구의 결과만을 전적으로 신뢰하기보다는, 프로그램 참여자의 전문적인 검토와 판단이 함께 이루어져야 합니다.
 
@@ -103,6 +113,30 @@ Analyzer의 주요 기능:
 
 
 
+### (3) cdxgen
+
+[cdxgen](https://github.com/CycloneDX/cdxgen)은 OWASP CycloneDX 프로젝트의 일환으로 개발된 오픈소스 SBOM 생성 도구입니다. 다양한 언어와 패키지 관리자를 지원하며, CI/CD 파이프라인에 쉽게 통합할 수 있습니다.
+
+주요 기능:
+- Java, JavaScript, Python, Go, Rust 등 20여 개 언어 및 패키지 생태계 지원
+- CycloneDX 및 SPDX 형식의 SBOM 생성
+- 컨테이너 이미지 및 바이너리 분석 지원
+- GitHub Actions, Jenkins 등 CI/CD 통합
+
+cdxgen의 설치 및 사용 방법은 [cdxgen 가이드](https://korea-wg.openchainproject.org/guide/tools/5-cdxgen/)를 참조하시기 바랍니다.
+
+### (4) Syft
+
+[Syft](https://github.com/anchore/syft)는 Anchore에서 개발한 오픈소스 SBOM 생성 도구로, 컨테이너 이미지와 파일시스템을 분석하여 SBOM을 생성합니다.
+
+주요 기능:
+- 컨테이너 이미지, 파일시스템, 아카이브 등 다양한 소스 분석
+- SPDX, CycloneDX, Syft JSON 등 다양한 SBOM 형식 출력
+- Grype(취약점 스캐너)와 연동하여 취약점 분석 가능
+- Kubernetes, CI/CD 파이프라인 통합 지원
+
+Syft의 설치 및 사용 방법은 [Syft 가이드](https://korea-wg.openchainproject.org/guide/tools/6-syft/)를 참조하시기 바랍니다.
+
 이러한 Dependency 분석 도구를 활용하여 공급 소프트웨어에 포함된 오픈소스 컴포넌트를 정확히 식별하고, SBOM을 생성할 수 있습니다. 이는 ISO/IEC 5230과 ISO/IEC 18974의 요구사항을 충족하는 데 도움이 됩니다.
 
 ## 3. 오픈소스 거버넌스 / SBOM 관리 도구
@@ -123,7 +157,7 @@ Analyzer의 주요 기능:
 
 
 
-* 3.3.1.2: Open Source Software Component Records for the Supplied Software that demonstrates the documented procedure was properly followed.<br>`문서화된 절차가 적절히 준수되었음을 보여주는 공급 소프트웨어에 대한 오픈소스 소프트웨어 컴포넌트 기록`
+* 4.3.1.2: Open Source Software Component Records for the Supplied Software that demonstrates the documented procedure was properly followed.<br>`문서화된 절차가 적절히 준수되었음을 보여주는 공급 소프트웨어에 대한 오픈소스 소프트웨어 컴포넌트 기록`
 
 </div>
 
@@ -144,7 +178,7 @@ SBOM은 스프레드시트 프로그램으로도 관리할 수 있지만, 공급
 
 
 
-SW360의 설치 및 사용 방법은 [SW360 가이드](https://korea-wg.openchainproject.org/guide/archive/governance_iso5230/appendix/3-tools/sw360/)에서 확인할 수 있습니다.
+SW360의 설치 및 사용 방법은 [SW360 가이드](https://korea-wg.openchainproject.org/guide/tools/2-sw360/)에서 확인할 수 있습니다.
 
 ### (2) FOSSLight
 
@@ -171,6 +205,8 @@ SW360의 설치 및 사용 방법은 [SW360 가이드](https://korea-wg.openchai
 
 LG전자는 FOSSLight를 수년간 사용하여 전사적으로 SBOM을 관리해왔으며, 2021년 6월에 이를 오픈소스로 공개했습니다. 한국어 가이드를 제공하여 국내 기업들의 사용을 돕고 있습니다.
 
+FOSSLight의 설치 및 사용 방법은 [FOSSLight 가이드](https://korea-wg.openchainproject.org/guide/tools/3-fosslight/)를 참조하시기 바랍니다.
+
 <figure class="card rounded p-2 td-post-card mb-4 mt-4" style="max-width: 849px">
 <img class="card-img-top" src="/docs/opensource_for_enterprise/4-tool/fosslight_hu_f16700d5b68b0b61.png" width="839" height="600" alt="Fosslight">
 <figcaption class="card-body px-0 pt-2 pb-0">
@@ -184,11 +220,25 @@ LG전자는 FOSSLight를 수년간 사용하여 전사적으로 SBOM을 관리�
 </figure>
 
 
+### (3) Dependency-Track
+
+[Dependency-Track](https://dependencytrack.org/)은 OWASP에서 관리하는 오픈소스 SBOM 관리 및 취약점 분석 플랫폼입니다. SBOM을 수집·관리하고, 각 컴포넌트의 취약점을 지속적으로 모니터링합니다.
+
+주요 기능:
+- CycloneDX 및 SPDX 형식의 SBOM 수집 및 관리
+- NVD, OSV 등 취약점 데이터베이스와 연동한 자동 취약점 탐지
+- 프로젝트별 컴포넌트 및 라이선스 현황 대시보드
+- REST API 및 CI/CD 파이프라인 통합
+
+Dependency-Track의 설치 및 사용 방법은 [Dependency-Track 가이드](https://korea-wg.openchainproject.org/guide/tools/7-dependency-track/)를 참조하시기 바랍니다.
+
+> **빠른 시작**: cdxgen으로 SBOM을 생성하고 Dependency-Track에 업로드하여 라이선스 정책 및 취약점 모니터링 환경을 처음부터 구축하려면 [오픈소스 관리 자동화 환경 구성: cdxgen + Dependency-Track](https://korea-wg.openchainproject.org/guide/tools/8-cdxgen-dt/)을 참조하시기 바랍니다.
+
 이러한 도구들을 활용하여 기업은 효과적으로 오픈소스 거버넌스를 수행하고 SBOM을 관리할 수 있으며, ISO/IEC 5230과 ISO/IEC 18974의 요구사항을 충족할 수 있습니다.
 
-## 4. 오픈소스 보안취약점 관리 도구
+## 4. 오픈소스 보안 취약점 관리 도구
 
-공급 소프트웨어에 포함된 알려진 취약점 또는 새로 발견된 취약점을 효과적으로 관리하기 위해 기업은 자동화된 도구 환경을 구축해야 합니다. 여기서는 세 가지 주요 오픈소스 보안취약점 관리 도구를 소개합니다.
+공급 소프트웨어에 포함된 알려진 취약점 또는 새로 발견된 취약점을 효과적으로 관리하기 위해 기업은 자동화된 도구 환경을 구축해야 합니다. 여기서는 세 가지 주요 오픈소스 보안 취약점 관리 도구를 소개합니다.
 
 ### (1) OWASP Dependency-Check
 
@@ -210,12 +260,24 @@ LG전자는 FOSSLight를 수년간 사용하여 전사적으로 SBOM을 관리�
 - 프로젝트별 보안 취약점 조회
 - 새로 공개된 취약점의 기존 제품 영향 추적
 
-SW360으로 보안취약점을 관리하는 방법은 [SW360 가이드](https://korea-wg.openchainproject.org/guide/archive/governance_iso5230/appendix/3-tools/sw360/)를 참고할 수 있습니다.
+SW360으로 보안 취약점을 관리하는 방법은 [SW360 가이드](https://korea-wg.openchainproject.org/guide/tools/2-sw360/)를 참고할 수 있습니다.
 
 ### (3) FOSSLight
 
-[FOSSLight](https://fosslight.org/)도 이와 유사하게 보안취약점 정보를 자동으로 취득하고, 보안취약점이 검출된 프로젝트 정보를 자동으로 확인하여 필요 시 메일 등 알림을 제공합니다.
+[FOSSLight](https://fosslight.org/ko/)도 이와 유사하게 보안 취약점 정보를 자동으로 취득하고, 보안 취약점이 검출된 프로젝트 정보를 자동으로 확인하여 필요 시 메일 등 알림을 제공합니다.
 
+
+### (4) OSV-SCALIBR
+
+[OSV-SCALIBR](https://github.com/google/osv-scalibr)은 Google에서 개발한 오픈소스 소프트웨어 컴포지션 분석(SCA) 라이브러리로, 파일시스템과 컨테이너 이미지에서 오픈소스 컴포넌트를 추출하고 OSV(Open Source Vulnerabilities) 데이터베이스와 연동하여 취약점을 탐지합니다.
+
+주요 기능:
+- 파일시스템, 컨테이너 이미지, 아카이브에서 패키지 추출
+- OSV 데이터베이스 기반 취약점 탐지
+- Python, Go, Java, npm 등 주요 패키지 생태계 지원
+- 라이브러리 형태로 기존 도구에 통합 가능
+
+OSV-SCALIBR의 설치 및 사용 방법은 [OSV-SCALIBR 가이드](https://korea-wg.openchainproject.org/guide/tools/4-osvscalibr/)를 참조하시기 바랍니다.
 
 이러한 도구들을 활용하여 기업은 ISO/IEC 18974의 요구사항을 충족하면서 효과적으로 오픈소스 보안 취약점을 관리할 수 있습니다.
 
@@ -240,6 +302,8 @@ SW360으로 보안취약점을 관리하는 방법은 [SW360 가이드](https://
 ![glibc, Saxon, zlib 등 컴포넌트별 이름·라이선스·저작권 정보를 표로 정리한 샘플 애플리케이션 오픈소스 고지문](./noticesample.png)
 <center><i>onot 생성 오픈소스 고지문 샘플</i></center><br>
 
+onot의 설치 및 사용 방법은 [onot 가이드](https://korea-wg.openchainproject.org/guide/tools/10-onot/)를 참조하시기 바랍니다.
+
 ### (2) FOSSLight
 
 [FOSSLight](https://fosslight.org/)도 취득한 SBOM을 기반으로 오픈소스 고지문을 자동으로 생성하는 기능을 제공합니다.
@@ -262,7 +326,7 @@ SW360으로 보안취약점을 관리하는 방법은 [SW360 가이드](https://
 
 ## 6. 오픈소스 컴플라이언스 산출물 보관
 
-오픈소스 컴플라이언스 산출물을 체계적으로 보관하고 관리하는 것은 오픈소스 라이선스 컴플라이언스를 위해 매우 중요합니다. 특히 GPL, LGPL 등 소스 코드 공개를 요구하는 라이선스의 경우, 공급 소프트웨어 배포 후 최소 3년간 소스 코드를 제공할 수 있어야 합니다. 
+오픈소스 컴플라이언스 산출물을 체계적으로 보관하고 관리하는 것은 오픈소스 라이선스 컴플라이언스를 위해 중요합니다. 특히 GPL, LGPL 등 소스 코드 공개를 요구하는 라이선스의 경우, 공급 소프트웨어 배포 후 최소 3년간 소스 코드를 제공할 수 있어야 합니다. 
 
 이를 위해 ISO/IEC 5230 표준은 다음과 같이 배포용 소프트웨어의 컴플라이언스 산출물 사본을 보관하기 위한 문서화된 절차를 요구합니다.
 
@@ -343,7 +407,7 @@ GitHub Pages를 활용하여 오픈소스 컴플라이언스 산출물을 보관
 - [OWASP Dependency-Check Plugin](https://plugins.jenkins.io/dependency-check-jenkins-plugin/): 알려진 취약점 또는 새로 발견된 취약점 검사를 자동화합니다.
 - [SW360 Plugin](https://github.com/eclipse/sw360/tree/main/jenkins-pipeline): SW360와 Jenkins를 연동하여 SBOM 관리를 자동화합니다.
 
-Jenkins 파이프라인 예시:
+Jenkins 파이프라인 예시 (**개념도 — 실제 적용 시 각 플러그인의 공식 문서를 참조하여 검증된 step 이름과 파라미터로 교체 필요**):
 
 ```groovy
 pipeline {
@@ -384,7 +448,7 @@ pipeline {
 
 [GitLab CI/CD](https://docs.gitlab.com/ee/ci/)는 GitLab에 내장된 지속적 통합/배포 도구로, `.gitlab-ci.yml` 파일을 통해 파이프라인을 정의합니다.
 
-GitLab CI/CD 파이프라인 예시:
+GitLab CI/CD 파이프라인 예시 (**개념도 — 실제 적용 시 공식 이미지·CLI 명령을 참조하여 검증된 명령으로 교체 필요**):
 
 ```yaml
 stages:
@@ -441,7 +505,7 @@ CI/CD 파이프라인에 이러한 프로세스를 통합함으로써, 오픈소
 
 2. 오픈소스 거버넌스 및 SBOM 관리 도구를 사용하여 공급 소프트웨어의 오픈소스 컴포넌트를 체계적으로 관리하고 추적할 수 있습니다.
 
-3. 오픈소스 보안취약점 관리 도구를 통해 알려진 취약점 또는 새로 발견된 취약점을 지속적으로 모니터링하고 대응할 수 있습니다.
+3. 오픈소스 보안 취약점 관리 도구를 통해 알려진 취약점 또는 새로 발견된 취약점을 지속적으로 모니터링하고 대응할 수 있습니다.
 
 4. 오픈소스 컴플라이언스 산출물 생성 및 보관 도구를 활용하여 라이선스 의무사항을 준수하는 데 필요한 문서를 효율적으로 생성하고 관리할 수 있습니다.
 
@@ -450,3 +514,15 @@ CI/CD 파이프라인에 이러한 프로세스를 통합함으로써, 오픈소
 이러한 도구 환경 구축을 통해 기업은 오픈소스 라이선스 컴플라이언스와 보안 보증 활동을 체계적이고 효율적으로 수행할 수 있으며, ISO/IEC 5230과 ISO/IEC 18974의 요구사항을 충족하는 데 큰 도움을 받을 수 있습니다.
 
 오픈소스 관리 도구를 효과적으로 활용함으로써, 기업은 오픈소스 사용에 따른 법적 위험을 최소화하고, 보안 취약점에 신속하게 대응하며, 투명하고 신뢰할 수 있는 소프트웨어 공급망을 구축할 수 있습니다. 이는 궁극적으로 기업의 경쟁력 향상과 고객 신뢰 증진으로 이어질 것입니다.
+
+---
+
+> **ISO/IEC 5230 / 18974 준수 가이드** — 이 섹션과 관련된 조항:
+> - [§3.4.1 컴플라이언스 산출물](https://korea-wg.openchainproject.org/guide/iso5230_guide/4-artifacts/1-compliance-artifacts/) — 산출물 보관 기간·버전 관리 절차
+> - [§4.1.5 표준 관행 구현](https://korea-wg.openchainproject.org/guide/iso18974_guide/1-program-foundation/5-standard-practice/) — SCA·SAST·DAST 도구 활용 방법
+> - [§4.3.2 보안 보증](https://korea-wg.openchainproject.org/guide/iso18974_guide/3-content-review/2-security-assurance/) — SBOM 기반 취약점 탐지 및 기록
+>
+> **AI 사용 시 추가 고려:**
+> - [§7. AI 컴플라이언스](../7-ai-compliance/) — AI 코딩 도구 사용 정책·CI/CD 자동 차단
+> - [AI SBOM 가이드](https://korea-wg.openchainproject.org/guide/iso42001_guide/4-operation/2-ai-sbom/) — cdxgen·Syft·Dependency-Track으로 AI SBOM 생성
+> - [§6.3 OpenSSF Model Signing](https://korea-wg.openchainproject.org/guide/iso42001_guide/4-operation/3-supply-chain/#63-openssf-model-signing-도입-절차) — 모델 가중치 서명 도구
