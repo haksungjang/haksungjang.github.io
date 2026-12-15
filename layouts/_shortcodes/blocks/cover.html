@@ -1,7 +1,7 @@
 {{/*
   Docsy blocks/cover 오버라이드 — 원본(docsy v0.15) + 타이틀 위 배지 슬롯.
-  badge_text / badge_url 파라미터를 주면 OpenChain KWG 히어로처럼 타이틀 위에
-  pill 배지를 렌더한다. 스타일은 assets/scss/_styles_project.scss(.hero-badge).
+  badge_text / badge_url (두 번째는 badge2_text / badge2_url) 파라미터를 주면
+  OpenChain KWG 히어로처럼 타이틀 위에 pill 배지를 렌더한다. 스타일은 assets/scss/_styles_project.scss(.hero-badge).
 */ -}}
 {{ $blockID := printf "td-cover-block-%d" .Ordinal -}}
 {{ $promo_image := (.Page.Resources.ByType "image").GetMatch "**background*" -}}
@@ -40,12 +40,15 @@
   <div class="col-12">
     <div class="container td-overlay__inner">
       <div class="text-center">
-        {{ with .Get "badge_text" -}}
-          {{ $burl := $.Get "badge_url" -}}
-          {{ if $burl -}}
-            <a class="hero-badge" href="{{ $burl }}" target="_blank" rel="noopener">{{ . | html }}</a>
-          {{- else -}}
-            <span class="hero-badge">{{ . | html }}</span>
+        {{ range slice (slice ($.Get "badge_text") ($.Get "badge_url")) (slice ($.Get "badge2_text") ($.Get "badge2_url")) -}}
+          {{ $btext := index . 0 -}}
+          {{ $burl := index . 1 -}}
+          {{ with $btext -}}
+            {{ if $burl -}}
+              <a class="hero-badge mx-1" href="{{ $burl }}" target="_blank" rel="noopener">{{ . | html }}</a>
+            {{- else -}}
+              <span class="hero-badge mx-1">{{ . | html }}</span>
+            {{- end }}
           {{- end }}
         {{- end }}
         {{ with .Get "title" -}}

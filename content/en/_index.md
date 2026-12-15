@@ -1,11 +1,11 @@
 ---
 title: 장학성 | Haksung Jang - 오픈소스 프로그램 매니저
-description: SK텔레콤 오픈소스 프로그램 매니저이자 OpenChain Ambassador 장학성의 공식 웹사이트입니다.
-keywords: 장학성, Haksung Jang, 오픈소스, OpenChain, SK텔레콤, Open Source Program Manager
+description: SK텔레콤 오픈소스 프로그램 매니저이자 Linux Foundation Evangelist, OpenChain Ambassador 장학성의 공식 웹사이트입니다.
+keywords: 장학성, Haksung Jang, 오픈소스, OpenChain, Linux Foundation, Linux Foundation Evangelist, SK텔레콤, Open Source Program Manager
 author: 장학성
 ---
 
-{{< blocks/cover title="Haksung Jang" title_ko="장학성" image_anchor="top" height="full" badge_text="OpenChain Ambassador" badge_url="https://openchainproject.org/openchain-ambassadors" >}}
+{{< blocks/cover title="Haksung Jang" title_ko="장학성" image_anchor="top" height="full" badge_text="Linux Foundation Evangelist" badge_url="https://www.linuxfoundation.org/korea-evangelist-program" badge2_text="OpenChain Ambassador" badge2_url="https://openchainproject.org/openchain-ambassadors" >}}
 <p class="lead mt-1">Open Source Program Manager at SK telecom </p>
 <p class="lead mt-1">SK텔레콤 오픈소스 매니저 장학성</p>
 
