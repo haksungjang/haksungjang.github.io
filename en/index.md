@@ -163,6 +163,6 @@ Section pages:
 - [Guide](/en/docs/): Guides for applying SBOM, open source security assurance (ISO/IEC 18974), and open source license compliance (ISO/IEC 5230) in enterprise practice.
 - [Research](/en/research/): Analysis of open source regulation and policy, centered on software supply chain security and SBOM and grounded in primary sources. Covers recent developments such as the CISA SBOM minimum elements, the EU Cyber Resilience Act, and the US AI executive order.
 - [Tools](/en/tools/): Open source management tools I contribute to. They cover SBOM generation, open source risk analysis, vulnerability and license management, and notice generation.
-- [About](/en/about/): About Haksung Jang, Open Source Program Manager at SK telecom, Linux Foundation Evangelist and OpenChain Ambassador.
+- [About](/en/about/): I'm Haksung Jang, an Open Source Program Manager at SK telecom. I work on enterprise open source management and software supply chain security.
 - [Blog](/en/blog/): A collection of posts on software supply chain security, SBOM, open source licensing, and policy trends drawn from real-world practice.
 - [Search Results](/en/search/)

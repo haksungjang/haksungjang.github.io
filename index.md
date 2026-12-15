@@ -163,6 +163,6 @@ Section pages:
 - [Guide](/docs/): SBOM, 오픈소스 보안 보증(ISO/IEC 18974), 오픈소스 라이선스 컴플라이언스(ISO/IEC 5230)를 기업 실무에 적용하는 방법을 정리한 가이드 모음입니다.
 - [Research](/research/): 소프트웨어 공급망 보안과 SBOM을 중심으로 오픈소스 규제와 정책을 1차 출처에 근거해 분석한 자료입니다. CISA SBOM 최소 요소, EU CRA, 미국 AI 행정명령 등 최신 동향을 다룹니다.
 - [Tools](/tools/): 개발에 참여하고 있는 오픈소스 관리 도구입니다. SBOM 생성, 오픈소스 위험 분석, 취약점과 라이선스 관리, 고지문 생성을 다룹니다.
-- [소개](/about/): SK텔레콤 오픈소스 프로그램 매니저이자 Linux Foundation Evangelist, OpenChain Ambassador 장학성을 소개합니다.
+- [소개](/about/): SK텔레콤 오픈소스 프로그램 매니저 장학성입니다. 기업 오픈소스 관리, 소프트웨어 공급망 보안 업무를 담당하고 있습니다.
 - [Blog](/blog/): 소프트웨어 공급망 보안, SBOM, 오픈소스 라이선스와 관련해 실무에서 마주치는 사례와 최신 동향을 정리한 글 모음이다.
 - [Search Results](/search/)

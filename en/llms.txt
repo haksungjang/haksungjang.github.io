@@ -9,7 +9,7 @@
 - [Research](https://haksungjang.github.io/en/research/index.md): Analysis of open source regulation and policy, centered on software supply chain security and SBOM and grounded in primary sources. Covers recent developments such as the CISA SBOM minimum elements, the EU Cyber Resilience Act, and the US AI executive order.
 - [Tools](https://haksungjang.github.io/en/tools/index.md): Open source management tools I contribute to. They cover SBOM generation, open source risk analysis, vulnerability and license management, and notice generation.
 - [Blog](https://haksungjang.github.io/en/blog/index.md): A collection of posts on software supply chain security, SBOM, open source licensing, and policy trends drawn from real-world practice.
-- [About](https://haksungjang.github.io/en/about/index.md): About Haksung Jang, Open Source Program Manager at SK telecom, Linux Foundation Evangelist and OpenChain Ambassador.
+- [About](https://haksungjang.github.io/en/about/index.md): I'm Haksung Jang, an Open Source Program Manager at SK telecom. I work on enterprise open source management and software supply chain security.
 
 ## Documentation index
 
