@@ -1,6 +1,6 @@
 # 장학성 Haksung Jang
 
-> SK텔레콤 오픈소스 프로그램 매니저이자 OpenChain Ambassador 장학성의 공식 웹사이트입니다.
+> SK텔레콤 오픈소스 프로그램 매니저이자 Linux Foundation Evangelist, OpenChain Ambassador 장학성의 공식 웹사이트입니다.
 
 ## Site index
 

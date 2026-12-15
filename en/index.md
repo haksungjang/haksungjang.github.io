@@ -1,6 +1,6 @@
 # Haksung Jang - Open Source Program Manager
 
-> The official website of Haksung Jang, Open Source Program Manager at SK telecom and OpenChain Ambassador.
+> The official website of Haksung Jang, Open Source Program Manager at SK telecom, Linux Foundation Evangelist and OpenChain Ambassador.
 
 ---
 
@@ -24,7 +24,7 @@ Site [llms.txt](/en/llms.txt)
   <div class="col-12">
     <div class="container td-overlay__inner">
       <div class="text-center">
-        <a class="hero-badge" href="https://openchainproject.org/openchain-ambassadors" target="_blank" rel="noopener">OpenChain Ambassador</a>
+        <a class="hero-badge mx-1" href="https://www.linuxfoundation.org/korea-evangelist-program" target="_blank" rel="noopener">Linux Foundation Evangelist</a><a class="hero-badge mx-1" href="https://openchainproject.org/openchain-ambassadors" target="_blank" rel="noopener">OpenChain Ambassador</a>
         <h1 class="display-1 mt-0 mt-md-5 pb-4">Haksung Jang<span class="td-cover-title-ko">장학성</span>
           </h1>
         <div class="pt-3 lead">
