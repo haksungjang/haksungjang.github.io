@@ -1,57 +1,64 @@
+
 ---
-title: "[2025] Enterprise Open Source Management Guide Based on ISO Standards"
-linkTitle: "2025 Enterprise Open Source Management Guide"
-weight: 20
+title: "[2026] ISO Standard-Based Enterprise Open Source Management Guide"
+linkTitle: "2026 Open Source Management Guide"
+weight: 3
 type: docs
 description: >
-  Introduces measures for enterprises to effectively manage open source based on ISO international standards. 
+  This guide introduces ways for enterprises to effectively manage open source based on ISO international standards.
 ---
-
 
 {{% pageinfo %}}
 
-Open source is an essential element of modern software development. However, using open source without proper management can expose an enterprise to serious risks, including license compliance violations and security vulnerability exposure.
+Open source is an essential element of modern software development. However, without proper management, organizations can face serious risks such as license compliance violations and security vulnerability exposures.
 
-This guide presents the core requirements and specific implementation methods that enterprises must follow to effectively manage open source, based on ISO international standards.
+This guide presents the core requirements and concrete implementation methods that enterprises need to perform to effectively manage open source, based on ISO international standards.
 
-**Author: Haksung Jang (haksung@sk.com) / [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**
+**Author: OpenChain Korea Work Group / [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)**
 
-**Recent Updates (January 6, 2025):**
-- Added content related to ISO/IEC 18974 (OpenChain Security Assurance Specification)
-- Detailed the open source security assurance process and requirements
-- Strengthened content on SBOM (Software Bill of Materials) management
-- Improved the open source contribution and release process
-- Added measures for measuring program effectiveness and continuous improvement
+**Recent Updates (2026.3.26):**
+- Tools: New tool pages added for cdxgen, Syft, Dependency-Track, and OSV-SCALIBR
+- Policy Template: Missing ISO/IEC 5230·18974 clauses supplemented
+  (compliance artifact retention period, CVSS action deadlines, SBOM standard format declaration, etc.)
+- Process Template: SBOM procedure improvements and new contribution, release, and training processes added
+- Guide: Internal link improvements and new tool integrations
+
+**Recent Updates (2025.1.6):**
+- Added ISO/IEC 18974 (OpenChain Security Assurance Specification) content
+- Detailed open source security assurance processes and requirements
+- Enhanced SBOM (Software Bill of Materials) management content
+- Improved open source contribution and release processes
+- Added program effectiveness measurement and continuous improvement methods
 
 {{% /pageinfo %}}
 
 ## International Standards for Open Source Management
 
-There are two ISO international standards for open source management:
+There are two global standards for open source management:
 
-1. [ISO/IEC 5230](https://www.iso.org/standard/81039.html): OpenChain Specification - the international standard for open source compliance
-2. [ISO/IEC 18974](https://www.iso.org/standard/86450.html): OpenChain Security Assurance Specification - the international standard for open source security
+1. [ISO/IEC 5230](https://www.iso.org/standard/81039.html): OpenChain Specification - International standard for open source compliance.
+2. [ISO/IEC 18974](https://www.iso.org/standard/86450.html): OpenChain Security Assurance Specification - International standard for Open Source Security
 
 ## OpenChain and ISO/IEC 5230
 
-ISO/IEC 5230 is the sole international standard for open source compliance, defining the core requirements enterprises must meet to build an effective open source program. For details, see the [Understanding OpenChain](./0-openchain/) page.
+ISO/IEC 5230 is the only international standard for open source compliance, defining the core requirements for organizations to build an effective open source program. For details, see the [OpenChain Overview](./0-openchain/) page.
 
-## Enterprise Open Source Management Approach
+## How Should Companies Manage Open Source?
 
-By complying with the requirements of ISO/IEC 5230 and ISO/IEC 18974, an enterprise can build an effective open source management system. To do so, an enterprise must have the following six core elements:
+By complying with the requirements of ISO/IEC 5230 and ISO/IEC 18974, companies can establish an effective open source management system. To do this, companies need the following six core elements:
 
-1. **Organization**: Establish a dedicated organization for open source management
-2. **Policy**: Establish and document a clear open source policy
-3. **Process**: Build systematic processes for open source use, contribution, and distribution
-4. **Tools**: Adopt automated tools for open source scanning, tracking, and management
-5. **Training**: Conduct training for employees to raise open source awareness and build competency
-6. **Conformance**: Maintain standard conformance through continuous monitoring and improvement
+1. **Organization**: Dedicated team for open source management
+2. **Policy**: Clear open source policy established and documented
+3. **Process**: Systematic processes for open source use, contribution, and distribution
+4. **Tools**: Automated tools for open source inspection, tracking, and management
+5. **Education**: Awareness and capability-building training for employees
+6. **Conformance**: Maintaining standards compliance through continuous monitoring and improvement
 
-This guide provides detailed methods and examples for how enterprises can concretely implement each element.
+This guide provides detailed methods and examples for how companies can implement each element.
+
+You can also work through these six elements with an AI agent producing the deliverables as you go. See [Trusted OSS](https://korea-wg.openchainproject.org/en/guide/trustedoss/), published by the author of this guide out of KWG community work.
 
 ## References
-
-This guide was written with reference to the following authoritative sources:
 
 {{% pageinfo %}}
 1. [OpenChain Project Website](https://www.openchainproject.org/)

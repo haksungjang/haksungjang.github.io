@@ -3,172 +3,176 @@ title: "1. Organization"
 linkTitle: "1. Organization"
 weight: 10
 type: docs
-categories: ["guide"]
-tags: ["Organization"]
 description: >
 ---
 
-First, an enterprise must establish an organization responsible for open source management.
+First, companies need to establish an organization responsible for managing open source.
 
-The following should be considered when forming the organization:
+The following should be considered when organizing:
 
 - Roles and responsibilities of the organization
-- Competencies required for each role
-- The organization/person responsible for each role
+- Required competencies for each role
+- The organization/person in charge of each role
 
-## 1. Defining the Roles and Responsibilities of the Organization
+## 1. Defining the roles and responsibilities of the organization
 
-The ISO standards commonly require a document that describes the roles and responsibilities of the various participants in the program, as follows.
+ISO standards commonly require a document describing the roles and responsibilities of various participants in the program.
 
 {{% alert title="ISO/IEC 5230 - License Compliance" color="success" %}}
-* 3.1.2.1 - A documented list of roles with corresponding responsibilities for the different participants in the program.<br>`A document listing the roles of the various participants in the program and the responsibilities of each role`
+* 3.1.2.1 - A documented list of roles with corresponding responsibilities for the different participants in the program.
 
 {{% /alert %}}
-
 
 {{% alert title="ISO/IEC 18974 - Security Assurance" color="warning" %}}
 
-* 3.1.2.1: A documented list of roles with corresponding responsibilities for the different Program Participants<br>`A document listing the responsibilities of each of the various program participants`
+* 3.1.2.1: A documented list of roles with corresponding responsibilities for the different Program Participants
 
 {{% /alert %}}
 
+
 ### Open Source Program Manager
 
-To build an open source management system, an enterprise first needs someone responsible for leading and carrying it out. This person is called by titles such as `Open Source Program Manager` or `Open Source Compliance Officer`; this guide uses the term `Open Source Program Manager`.
+To build an open source management system, you first need a person responsible for it. This person is called the `Open Source Program Manager` or `Open Source Compliance Officer`, and here we use the term `Open Source Program Manager`.
 
-The Open Source Program Manager is in charge of the enterprise's Open Source Program Office (OSPO). `Open Source Program Office` refers to the organization responsible for an enterprise's open source management, and is also referred to by the term `Open Source Secretariat`.
+The Open Source Program Manager is in charge of the company's Open Source Program Office. The `Open Source Program Office` refers to the organization responsible for managing the company's open source, and is also referred to as the `Open Source Office`.
 
-A person with the following competencies can be considered well-suited for the role of Open Source Program Manager.
+A person with the following competencies may be suitable for the role of open source program manager.
 
 - Understanding of the open source ecosystem and development experience
-- Broad understanding of the enterprise's business
-- Passion and communication skills to spread effective open source use among employees
+- Broad understanding of the company's business
+- Passion and communication skills to propagate effective open source utilization to company members
 
-It is best for the Open Source Program Manager to be guaranteed the ability to perform the role full-time whenever possible.
+It is best to ensure that the Open Source Program Manager can perform the role full-time if possible.
 
-Global ICT enterprises are making efforts to hire capable Open Source Program Managers of this kind. Various job postings can be found at the following site: [https://github.com/todogroup/job-descriptions](https://github.com/todogroup/job-descriptions)
+Global ICT companies are striving to hire excellent Open Source Program Managers. You can check various job postings on the following site: [https://github.com/todogroup/job-descriptions](https://github.com/todogroup/job-descriptions)
 
 
-### Documenting Roles and Responsibilities
+### Documenting roles and responsibilities
 
-An enterprise must define each role needed for the OSPO and determine what responsibilities to assign to it.
+Companies need to define the roles needed for the Open Source Program Office and determine what responsibilities to assign.
 
-In a small enterprise, it is possible for the Open Source Program Manager alone to perform all the roles. Depending on the size of the enterprise, an IT staff member to operate open source tools may also be needed, and a legal role may be required to provide specialized legal counsel.
+In the case of small companies, it is possible for the Open Source Program Manager to perform all roles alone. Depending on the size of the company, there may also be a need for an IT officer to operate open source tools, and the role of a legal officer may be required to provide professional legal advice.
 
-In general, the following roles are needed to build an enterprise's open source management system.
+{{% alert title="Considerations When One Person Holds Multiple Roles" color="warning" %}}
+ISO standards permit one person to hold multiple roles, but certification auditors will additionally check the following.
 
-- Legal
-- IT
-- Security
-- Developer Relations
+- **Time allocation**: Specify the percentage of work time allocated to each role (weekly basis) in the §3.2.2.2 staffing adequacy verification material.
+- **Expertise verification**: Certifications, training records, and practical experience demonstrating that the same person possesses the competencies required for each role (especially §4.2.2.3 vulnerability resolution expertise).
+- **External supplementation**: Supplement expertise not personally held with external advisory contracts (legal, security, tool operation) and retain the contracts.
+- **Conflict with separation of duties**: In §3.2.2.4 responsibility allocation procedure, operate partial delegation (e.g., external OSRB advisors) to prevent decision/approval/execution authorities from being concentrated in the same person.
+{{% /alert %}}
+
+Generally, the following roles are needed to build a company's open source management system.
+
+- Legal officer
+- IT officer
+- Security officer
+- Development culture officer
 
 {{< imgproc complianceofficer Fit "900x600" >}}
 <center><i>Individuals and teams involved in ensuring open source compliance : https://www.linuxfoundation.org/wp-content/uploads/OpenSourceComplianceHandbook_2018_2ndEdition_DigitalEdition.pdf</i></center>
 {{< /imgproc >}}
 
 
-To this end, the roles and responsibilities that make up the OSPO must be documented as follows.
+For this, companies should document the roles and responsibilities of the Open Source Program Office as follows.
 
-| No | Role | Responsibility |
-|---|:---|:---|
-| 1 | Open Source Program Manager | Holds overall responsibility for the company's open source program. |
-| 2 | Legal | Interprets open source licenses and obligations. Provides advice to mitigate legal risks that may arise from open source use, including fulfilling these obligations in practice. | 
-| 3 | IT | Operates and automates open source scanning tools, building a system so that open source analysis is performed smoothly for all software to be distributed. |
-| 4 | Security | Operates open source vulnerability scanning tools, builds a system so that vulnerability analysis is performed for all software to be distributed, and takes action to ensure that identified vulnerabilities are remediated according to defined criteria. |
-| 5 | Developer Relations | Supports in-house developers in actively using open source and participating in internal and external communities to adopt advanced development practices.  | 
-| 6 | Business Unit | Software development/distribution organizations comply with open source policy and process to ensure proper open source use.  |
+| No | Role | Responsibility | ISO Mapping |
+|---|:---|:---|:---|
+| 1 | Open Source Program Manager | Responsible for the company's open source program. | §3.1.2.1 · §4.1.2.1 |
+| 2 | Legal Officer (in-house legal team or external attorney) | Interprets open source licenses and obligations. Provides advice to mitigate legal risks. **If no in-house legal team exists, can be substituted by external attorney/law firm advisory contract** (allowed by §3.2.2.3). | §3.2.2.3 |
+| 3 | IT Officer | Operates and automates open source analysis tools to ensure that open source analysis is smoothly performed for all software to be distributed. | §3.1.2.1 |
+| 4 | Security Officer (incl. PSIRT) | Operates open source vulnerability analysis tools and possesses **vulnerability resolution expertise** (PSIRT operation · CVE analysis · external security advisory access · CVD handling). Mere tool operation is insufficient — **vulnerability resolution capability** must be included to satisfy §4.2.2.3. | §4.2.2.3 |
+| 5 | Development Culture Officer | Supports company developers to actively use open source and participate in internal and external communities to acquire advanced development culture. | §3.1.3.1 |
+| 6 | Business Department (1 champion per team) | The software development/distribution organization complies with open source policies and processes for proper open source use. **Per-team 1-champion model** recommended — "everyone" notation does not satisfy §3.2.2.1 "name" requirement. | §3.2.2.1 |
+| 7 | **Internal Best Practices Verification Officer** ★ | **Periodically verifies that internal processes align with external best practices** (OpenChain · NIST SSDF · OWASP, etc.). Quarterly or semi-annual comparison reports are retained as §4.1.2.6 verification material. | **§4.1.2.6** ★ |
 
+## 2. Definition of Required Competencies
 
-## 2. Defining Required Competencies
+Once you have defined each role and its responsibilities, you need to identify what essential competencies are required for the personnel to perform that role.
 
-Once each role and its responsibilities have been defined, the essential competencies that the person performing that role must have need to be identified.
-
-The ISO standards commonly require a document that describes the competencies needed for each role, as follows.
+The ISO standard commonly requires a document that describes the competencies needed for each role.
 
 {{% alert title="ISO/IEC 5230 - License Compliance" color="success" %}}
 
-* 3.1.2.2 - A document that identifies the competencies for each role.<br>`A document that describes the competencies needed for each role`
+* 3.1.2.2 - A document that identifies the competencies for each role.
 
 {{% /alert %}}
 
 
 {{% alert title="ISO/IEC 18974 - Security Assurance" color="warning" %}}
 
-* 3.1.2.2: A document that identifies the competencies for each role.<br>`A document that describes the competencies needed for each role`
+* 3.1.2.2: A document that identifies the competencies for each role.
 
 {{% /alert %}}
 
-This is because it is necessary to assess whether the person assigned to each role has the competencies to perform it, and to provide training if needed.
+This is to evaluate whether the person in charge of each role has the ability to perform that role, and to provide education if necessary.
 
-To this end, an enterprise must document the competencies needed for each role, as follows.
+For this, companies should document the competencies needed for each role as follows:
 
 
 | No | Role | Required Competencies |
-|---|:---|:---|
-| 1 | Open Source Program Manager  | 1. Understanding of the software development process<br>2. Understanding of intellectual property related to open source licenses, including copyright and patents<br>3. Expert knowledge of open source compliance<br>4. Open source development experience<br>5. Communication skills<br>6. Basic knowledge of open source security assurance  |
-| 2 | Legal | 1. Basic knowledge of the open source ecosystem<br>2. Expert knowledge of software copyright<br>3. Expert knowledge of open source licenses<br>4. Ability to assess open-source-related legal risk |
-| 3 | IT | 1. Basic knowledge of the open source compliance process<br>2. Understanding of open source scanning tools<br>3. Expert knowledge of IT infrastructure<br>4. Understanding of automation and CI/CD pipelines |
-| 4 | Security | 1. Broad understanding of [DevSecOps](https://www.redhat.com/ko/topics/devops/what-is-devsecops)<br>2. Understanding of open source vulnerability scanning tools<br>3. Expert knowledge of open source vulnerabilities<br>4. Communication skills<br>5. Risk assessment and management ability |
-| 5 | Developer Relations | 1. Understanding of the software development process<br>2. Basic knowledge of open source compliance<br>3. Understanding of open source policy<br>4. Ability to design education and training<br>5. Experience participating in open source communities |
-| 6 | Business Unit | 1. Understanding of the software development process<br>2. Basic knowledge of open source compliance<br>3. Understanding of open source policy<br>4. Basic knowledge of open source licenses<br>5. Understanding of the business impact of open source use |
+|---|:---|:---|:---|:---|
+| 1 | Open Source Program Manager  | 1. Understanding of software development process<br>2. Understanding of intellectual property related to open source licenses such as copyright, patent, etc.<br>3. Expert knowledge on open source compliance<br>4. Open source development experience<br>5. Communication skills  |
+| 2 | Legal Officer | 1. Basic knowledge of the open source ecosystem<br>2. Expert knowledge on software copyright<br>3. Expert knowledge on open source licenses |
+| 3 | IT Officer | 1. Basic knowledge of open source compliance process<br>2. Understanding of open source analysis tools<br>3. Expert knowledge on IT infrastructure |
+| 4 | Security Officer | 1. Broad understanding of DevSecOps<br>2. Understanding of open source vulnerability analysis tools<br>3. Expert knowledge on open source security vulnerabilities<br>43. Communication skills |
+| 5 | Development Culture Officer | 1. Understanding of software development process<br>2. Basic knowledge on open source compliance<br>3. Understanding of open source policy |
+| 6 | Business Department | 1. Understanding of software development process<br>2. Basic knowledge on open source compliance<br>3. Understanding of open source policy<br>4. Basic knowledge on open source licenses |
 
 
+## 3. Appointment of Responsible Person
 
-## 3. Assigning Owners
+The Open Source Program Manager consults with the relevant departments to appoint a person in charge for each role and documents it. Of course, to do this, you need to report the goals and directions for establishing an open source compliance system to the CEO or other top decision-makers and receive the necessary support.
 
-The Open Source Program Manager consults with the relevant departments to assign an owner for each role and document this. To do so, the goals and direction for building the open source compliance system must be reported to the top decision-maker, such as the CEO, in order to obtain the necessary support.
+The organization and person in charge of open source do not necessarily have to participate in open source work full-time. It is also possible to form a virtual organization in the form of an OSRB (Open Source Review Board) to perform the necessary roles.
 
-The organization and owners related to open source do not necessarily need to work on open source full-time. It is also possible to form a virtual organization in the form of an OSRB (Open Source Review Board) to carry out the necessary roles.
-
-The ISO standards commonly require a document naming the persons, groups, or functions responsible for each role in the program, as follows.
+For this, the ISO standard commonly requires a document that lists the names of the persons, groups, or functions in the program roles.
 
 {{% alert title="ISO/IEC 5230 - License Compliance" color="success" %}}
 
-* 3.2.2.1 - Document with name of persons, group or function in program role(s) identified.<br>`A document naming the persons, group, or function responsible for each role in the program`
+* 3.2.2.1 - Document with name of persons, group or function in program role(s) identified.
 
 {{% /alert %}}
 
 
 {{% alert title="ISO/IEC 18974 - Security Assurance" color="warning" %}}
 
-* 3.1.2.3: List of participants and their roles<br>`A list of participants and their roles`
-* 3.2.2.1: Document with name of persons, group or function in Program role(s) identified<br>`A document naming the persons, group, or function responsible for each role in the program`
+* 3.1.2.3: List of participants and their roles
+* 3.2.2.1: Document with name of persons, group or function in Program role(s) identified
 
 {{% /alert %}}
 
-To this end, an enterprise must document the names of the persons, groups, or functions responsible for each role in the program, as follows.
+For this, companies should document the names of the persons, groups, or functions in the program roles as follows:
 
-| No | Role | Responsible Organization | Owner | 
-|---|:---|:---|:---|
+
+| No | Role | Responsible Organization | Responsible Person | 
+|---|:---|:---|:---|:---|:---|
 | 1 | Open Source Program Manager | CTO | OOO |
-| 2 | Legal |  Legal Team | OOO | 
-| 3 | IT |  IT Infrastructure Team | OOO | 
-| 4 | Security | Security Team | OOO | 
-| 5 | Developer Relations | DR | OOO | 
-| 6 | Business Unit | Development Team | All members | 
+| 2 | Legal Officer |  Legal Team | OOO | 
+| 3 | IT Officer |  IT Infrastructure Team | OOO | 
+| 4 | Security Officer | Security Team | OOO | 
+| 5 | Development Culture Officer | DR | OOO | 
+| 6 | Business Department | Development Team | All | 
 
-A documented sample of roles, responsibilities, required competencies, and owner assignments can be found on the next page. [[Appendix 1] Open Source Policy (Sample) - Appendix 1. Assigned Owners](../../templates/1-policy/)
 
-[SK telecom](https://www.sktelecom.com/) has formed an [OSRB](https://sktelecom.github.io/about/osrb/) to create open source policies and processes within the company, and collaborates to prepare response plans when issues arise.
+You can refer to the sample that documented the roles, responsibilities, required competencies, and appointment of responsible persons in the next page. [[Appendix 1] Open Source Policy template - Appendix 1. Status of Responsible Persons](https://korea-wg.openchainproject.org/en/guide/templates/1-policy/#appendix-1-status-of-responsible-persons)
+
+
+SK Telecom has formed an [OSRB](https://sktelecom.github.io/about/osrb/) to create open source policies and processes within the company, and collaborates to develop countermeasures when issues arise.
 
 {{< imgproc sktosrb Fit "600x300" >}}
 <center><i>https://sktelecom.github.io/about/osrb/</i></center>
 {{< /imgproc >}}
 
-## 4. Summary
 
-A documented sample of roles, responsibilities, required competencies, and owner assignments can be found in the open source policy template document: [Appendix 1. Assigned Owners](../../templates/1-policy/)
+## Summary
 
-An enterprise can refer to this to organize its open source management structure to fit its own situation.
+You can check the sample that documented the roles, responsibilities, required competencies, and appointment of responsible persons in the Open Source Policy template: [Appendix 1. Status of Responsible Persons](https://korea-wg.openchainproject.org/en/guide/templates/1-policy/#appendix-1-status-of-responsible-persons)
 
-By designating and documenting the OSPO organization in this way, an enterprise satisfies the requirements marked in red below among the ISO standard specifications.
+Companies can refer to this to form an open source management organization suitable for their situation.
 
+By designating and documenting the open source program office organization in this way, you will meet the requirements marked in red in the ISO standard specification.
 
+![Clause comparison of ISO/IEC 5230 and ISO/IEC DIS 18974 with the competence (3.1.2) and resourcing (3.2.2.1) clauses marked in red](./spec_number_01.png)
 
-In fact, more important than the documentation itself is appointing an owner who will faithfully carry out the actual work, and supporting that owner in acquiring the necessary competencies.
-
-Taking part in systematic training, such as the [Open Source License Professional Training](https://www.olis.or.kr/consulting/openswStudy.do) offered by the Korea Copyright Commission or the [NIPA Open Software Management Academy](https://web.archive.org/web/20251117160309/https://www.oss.kr/oss_data/show/448d2e96-6819-45f4-b114-73cd41b3e9d3), is also very helpful.
-
-The roles of the Open Source Program Manager and the Security role are becoming increasingly important. The Open Source Program Manager must also have a basic understanding of open source security assurance, and the Security role needs an understanding of new security requirements such as [SBOM](https://www.cisa.gov/sbom) (Software Bill of Materials) management.
-
-In addition, continuous learning and staying current with the latest trends are becoming important across every role. The open source ecosystem and related technologies and regulations are changing rapidly, so each owner must continuously update their knowledge in their own field. Participating in international communities such as [OpenChain](https://www.openchainproject.org/) or the [TODO Group](https://todogroup.org/), or attending [domestic open source conferences](https://www.oss.kr/), is also a good approach.
+In fact, it is more important to appoint a person who will faithfully perform the actual work and support the person in charge to secure the competency than to document it.

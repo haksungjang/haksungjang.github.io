@@ -7,8 +7,6 @@ images: [og-card.jpg]
 ---
 
 {{< blocks/cover title="Haksung Jang" title_ko="장학성" image_anchor="top" height="full" badge_text="Linux Foundation Evangelist" badge_url="https://www.linuxfoundation.org/korea-evangelist-program" badge2_text="OpenChain Ambassador" badge2_url="https://openchainproject.org/openchain-ambassadors" >}}
-<p class="lead mt-1">Haksung Jang, Open Source Program Manager at SK telecom, working on software supply chain security and SBOM.</p>
-
 <div class="mt-4">
 <a class="btn btn-lg btn-primary me-3 mb-3" href="/en/docs/">
   View Guide <svg class="td-icon ms-2" viewBox="0 0 512 512" aria-hidden="true"><path d="M0 256a256 256 0 1 0 512 0A256 256 0 1 0 0 256zm395.3 11.3l-112 112c-4.6 4.6-11.5 5.9-17.4 3.5s-9.9-8.3-9.9-14.8l0-64-96 0c-17.7 0-32-14.3-32-32l0-32c0-17.7 14.3-32 32-32l96 0 0-64c0-6.5 3.9-12.3 9.9-14.8s12.9-1.1 17.4 3.5l112 112c6.2 6.2 6.2 16.4 0 22.6z"/></svg>

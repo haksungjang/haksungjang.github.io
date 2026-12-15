@@ -3,253 +3,255 @@ title: "3. Process"
 linkTitle: "3. Process"
 weight: 30
 type: docs
-categories: ["guide"]
-tags: ["Process"]
 description: >
 ---
 
-The open source process is an actionable procedure that enables an enterprise to comply with its open source policy throughout software development and distribution.
+The open source process is an executable procedure that allows companies to comply with open source policies during the software development and distribution process.
 
-From the standpoint of open source license compliance, the enterprise carries out activities to comply with the conditions required by each license governing the open source used while developing and distributing the supplied software, producing compliance artifacts such as the open source notice and the source code to be disclosed.
+From the perspective of open source license compliance, activities are carried out to comply with the conditions required by each license for the open source used in developing and distributing software, resulting in the creation of deliverables such as open source notices and source code to be disclosed.
 
 {{< imgproc input Fit "900x600" >}}
 <center><i>Simplified view of the compliance end-to-end process : https://www.linuxfoundation.org/wp-content/uploads/OpenSourceComplianceHandbook_2018_2ndEdition_DigitalEdition.pdf</i></center>
 {{< /imgproc >}}
 
-For open source security assurance, the enterprise must detect the presence of Known Vulnerabilities or Newly Discovered Vulnerabilities in the supplied software, identify structural and technical threats, and carry out activities to resolve issues before release.
+For open source security assurance, activities must be carried out to detect the presence of security vulnerabilities in the software to be distributed, identify structural/technical threats, and resolve issues before release.
 
-To achieve effective open source license compliance and security assurance, an enterprise must establish the following processes:
+In order for a company to effectively achieve open source license compliance and security assurance, the following processes must be established:
 
 * Open source process
-* Open source security vulnerability response process
+* Open source vulnerability process
 * External inquiry response process
 * Open source contribution process
 
-Let's look at how each process should be structured, one by one.
+Let's take a look at how each process should be structured.
+
 
 ## 1. Open Source Process
 
-An enterprise must establish an open source process for license compliance and security assurance that aligns with its software development process.
+Companies should establish an open source process for open source license compliance and security vulnerability management according to the software development process.
 
-The image below is a sample open source process that an enterprise can commonly adopt and use.
+The image below is a sample open source process that companies can generally adopt and use.
 
-![Eleven-step OSS process from identification to monitoring, mapped to the roles of the business unit, OSS program manager, infra team, and security team](./process-en.png) 
+![Eleven-step OSS process from identification to monitoring, mapped to the roles of the business unit, OSS program manager, infra team, and security team](./process-en.png)
 
-The procedures to be taken at each stage, in line with the open source process above, are as follows.
+The procedures to be taken at each stage according to the open source process are as follows:
 
-### (1) Open Source Identification and Inspection
+### (1) Identification and Inspection of Open Source
 
-In the open source identification and inspection stage, the enterprise must identify the license of the open source it intends to use, determine what obligations the license requires, and check whether Known Vulnerabilities exist.
+In the identification and inspection stage of open source, it is necessary to identify what license the open source you want to use is, what obligations the license requires, and whether there are known vulnerabilities.
 
-It reviews and records which open source it intends to use, what the license is, what obligations each license imposes, and what Known Vulnerabilities exist.
+Review and record which open source you want to use, what its license is, what obligations each license imposes, and what known vulnerabilities are.
 
-The ISO/IEC 5230 standard requires a documented procedure that can address common open source license use cases for license compliance, and that reviews and records the obligations, restrictions, and rights granted by each identified license.
+The ISO/IEC 5230 standard requires a documented procedure to handle common open source license use cases and to review and record the obligations, restrictions, and rights granted by each identified license.
 
 {{% alert title="ISO/IEC 5230 - License Compliance" color="success" %}}
 
-* 3.3.2.1 - A documented procedure for handling the common open source license use cases for the open source components of the supplied software.<br>`A documented procedure for handling the common open source license use cases for the open source components of the supplied software`
+* 3.3.2.1 - A documented procedure for handling the common open source license use cases for the open source components of the supplied software.
   
-* 3.1.5.1 - A documented procedure to review and document the obligations, restrictions and rights granted by each identified license.<br>`A documented procedure to review and document the obligations, restrictions and rights granted by each identified license`
+* 3.1.5.1 - A documented procedure to review and document the obligations, restrictions and rights granted by each identified license.
 
 {{% /alert %}}
 
-An example procedure for this is as follows:
+An example of a procedure for this is as follows:
 
-1. The Open Source Program Manager creates and provides a guide on the obligations, restrictions, and rights of major open source licenses. To manage common open source license use cases, this guide must cover the following use cases:
+1. The open source program manager provides a guide on the obligations, restrictions, and rights of major open source licenses. This guide should include the following use cases to handle common open source license use cases:
 
    - Distribution in binary form
    - Distribution in source form
    - Integration with other open source that triggers additional license obligations
    - Inclusion of modified open source
-   - Inclusion of open source or other software under a license incompatible with other components in the supplied software
-   - Inclusion of open source with attribution requirements
+2. The business unit checks the license and known vulnerabilities according to the criteria defined in the open source policy.
+3. The business unit consults with the open source program manager and security officer on any questions. If necessary, advice is sought from external experts.
+4. All decisions and related grounds are documented and kept.
 
-2. The business unit checks the license and Known Vulnerabilities according to the criteria defined in the open source policy.
-3. The business unit consults the Open Source Program Manager and the security officer with any questions. If necessary, it requests advice from external experts.
-4. All decisions and their rationale are documented and retained.
-
-To this end, an enterprise must establish a documented procedure, as in the example below, to review and record the obligations and restrictions imposed by each identified license and any Known Vulnerabilities, through the open source identification and inspection stage before releasing the supplied software.
+For this, companies should establish a documented procedure to review and record the obligations, restrictions, and known vulnerabilities granted by each identified license before product release through the open source identification and inspection stage.
 
 ```
+
 (1) Open Source Identification
 
-The business unit complies with the following during the software design stage:
+The business unit complies with the following matters at the software design stage.
 
-- While designing the software, it identifies the open source expected to be used and confirms the identified licenses.
-- It checks the obligations for each open source license. License-specific obligations can be found in the company's open source license guide: https://sktelecom.github.io/guide/use/obligation/
-- It designs the software taking into account the source code disclosure scope required by each open source license.
+- Identify the anticipated open source usage status and check the license while designing the software.
+- Check the obligations of each open source license. The obligations of each license can be checked in the company's open source license guide. : https://sktelecom.github.io/guide/use/obligation/
+- Design the software considering the source code disclosure range of each open source license.
 
-The Open Source Program Manager creates and publishes a guide on the obligations, restrictions, and rights of major open source licenses so that business units across the company can refer to it. To manage common open source license use cases, this guide must cover the following use cases:
+The open source program manager creates and publishes a guide on the obligations, restrictions, and rights of major open source licenses so that the business units of the company can refer to it. This guide should include the following use cases to handle common open source license use cases:
 
 - Distribution in binary form
 - Distribution in source form
 - Integration with other open source that triggers additional license obligations
 - Inclusion of modified open source
-- Inclusion of open source or other software under a license incompatible with other components in the supplied software
-- Inclusion of open source with attribution requirements
 
-The business unit marks copyright and license notices in the source code according to company rules. The company's rules for copyright and license notices in source code can be found on the following page. (insert_link)
+The business unit marks copyright and license in the source code according to the company rules. The marking rules refer to the company's internal guide, and the [SPDX-License-Identifier](https://spdx.dev/) or [REUSE-3.0](https://reuse.software/) specification is generally recommended.
 
-When reviewing the adoption of new open source, the business unit first identifies the license. It checks the license obligations, restrictions, and rights according to the company's open source license guide. If the license is not covered by the company's open source license guide, it consults the Open Source Program Manager on whether adoption is possible and what precautions apply. It creates a Jira Ticket for the inquiry. 
+When the business unit considers introducing new open source, it first identifies the license. According to the company's open source license guide, check the obligations, restrictions, and rights of the license. If the license is not explained in the company's open source license guide, ask the open source program manager about the possibility of introduction and precautions. Create a Jira Ticket for inquiries.
 
-The Open Source Program Manager analyzes the open source license obligations and provides guidance to the software development organization.
+The open source program manager analyzes the obligations of the open source license and guides the software development organization.
 
-- If there are questions, it requests advice from the legal department to provide clear guidance.
-- Newly analyzed license information is reflected in the company-wide license guide.
+- If there is any doubt, consult with the legal officer and provide clear guidance.
+- The newly analyzed license information is reflected in the company-wide license guide.
 
 The security officer provides a guide for the company's security assurance.
 
 (2) Source Code Inspection
 
-The business unit requests an open source inspection according to the guidance of the IT staff and provides the source code.
+The business unit requests an open source check according to the guidance of the IT manager and provides the source code.
 
-The IT staff performs the open source inspection using an open source analysis tool and generates an SBOM (Software Bill of Materials).
+The IT manager uses the open source analysis tool to check the open source and create an SBOM (Software Bill of Materials).
 
-The Open Source Program Manager reviews whether the open source license obligations can be complied with and whether there are open source license conflicts, and requests the business unit to resolve any issues found. Issues are created as Jira Tickets and assigned to the business unit.
+The open source program manager reviews the possibility of complying with the open source license obligations, checks for conflicts between open source licenses, and if there are issues, requests the business unit to resolve them. Issues are created as Jira Tickets and assigned to the business unit.
 
-The security officer reviews the detected Known Vulnerabilities and provides response guidance to the business unit according to predefined risk classification criteria. Risk is classified by CVSS (Common Vulnerability Scoring System) score, and for Critical Risk, the business unit is guided to establish a remediation plan within one week.
+The security officer reviews the detected known vulnerabilities and provides a response guide to the business unit according to the pre-defined Risk classification criteria. Risk is classified by the CVSS (Common Vulnerability Scoring System) v3.1 or v4.0 Score, and Critical Risk is guided to establish a plan that can be addressed within 1 week.
+
 ```
 
-In the open source identification and inspection stage, a source code scan tool can be used. This is described in detail in "[1. Source Code Scan Tools](../4-tool/#1-source-code-scanning-tools)".
+When detecting and evaluating known vulnerabilities, query multiple public vulnerability databases in parallel to minimize gaps: NVD (NIST, the standard CVE database), OSV.dev (Google, covering package ecosystems such as npm, PyPI, Go, and Maven), GitHub Security Advisories (GHSA), and KISA KNVD (Korea Internet & Security Agency). When assessing severity, use the CVSS v3.1 or v4.0 score, and reflect real-world exploitability by also considering the EPSS (Exploit Prediction Scoring System) score and inclusion in the CISA KEV (Known Exploited Vulnerabilities) catalog as supplementary indicators.
 
-### (2) Issue Resolution
+In the open source identification and inspection stage, source code scanning tools can be used. More details on this can be found in "[1. Source Code Scanning Tools](../4-tool/#1-source-code-scanning-tools)".
 
-After identifying open source and confirming license and security vulnerability risks through open source identification and inspection, a procedure to resolve issues is needed. All detected issues must be resolved using the following methods:
+### (2) Problem Solving
 
-- Remove the open source causing the issue.
-- Replace it with open source under a different license to resolve the license issue. 
-- Replace it with a version of the open source in which the Known Vulnerability or Newly Discovered Vulnerability has been resolved. 
+After identifying open source through open source identification and inspection, and confirming the risks of licenses and security vulnerabilities, a procedure is needed to solve the problem. All detected problems should be solved in the following ways:
+
+- Remove the open source that is causing the issue.
+- Replace with open source under a different license to resolve open source license issues.
+- Replace with a version of open source where known vulnerabilities have been resolved.
 
 An example of a documented process for this is as follows:
 
 ```
-(3) Issue Resolution
+(3) Problem Solving
 
-The business unit resolves all issues found during the source code inspection stage. 
+The business department solves all problems found in the source code inspection stage.
 
-It removes the open source causing the issue or replaces it with open source under a different license. For issues involving a Known Vulnerability or a Newly Discovered Vulnerability, it takes measures such as replacing the component with a version in which the vulnerability has been fixed.
+Remove the open source that is causing the issue, or replace it with open source under a different license. In the case of security vulnerability issues, measures such as replacing with a version where known vulnerabilities have been fixed are taken.
 
-Once the business unit resolves all issues found, it resolves the Jira Ticket issue and requests a re-review.
+Once the business department has resolved all discovered issues, they resolve the Jira Ticket issue and request a re-review.
+
 ```
 
-### (3) SBOM Identification, Review, and Retention
+### (3) SBOM Identification, Review, and Storage
 
-The most fundamental part of open source license compliance activities is understanding the open source contained in the supplied software. An enterprise must establish a process to identify the open source and its licenses contained in the supplied software, and to create and manage an SBOM (Software Bill of Materials) that holds this information. This is because knowing which open source is included in each version of the supplied software is necessary to comply with the obligations required by each open source license when distributing the software. This is also an essential process for discovering and responding to open source security vulnerabilities.
+The most basic of open source license compliance activities is to understand the status of open source included in the distributed software. You need to build a process to create and manage an SBOM (Software Bill of Materials) that contains information identifying the open source and its licenses included in the distributed software. Knowing which open source is included in each version of the distributed software is essential for complying with the obligations required by each open source license when distributing software. This is also an essential process for discovering and responding to open source security vulnerabilities.
 
-All open source must be reviewed and approved before being integrated into the supplied software. In addition to the functionality and quality of the open source, it must be reviewed beforehand for its origin, whether it can meet license requirements, and whether Known Vulnerabilities or Newly Discovered Vulnerabilities have been resolved. This requires a review request → review → approval process.
+All open source must be reviewed and approved before being integrated into the distributed software. Not only the functionality and quality of the open source, but also whether the origin, license requirements can be met, and whether known vulnerabilities have been resolved, etc., must be reviewed in advance. A review request → review → approval process is required for this.
 
-The ISO standards commonly require a documented procedure ensuring that all open source software used in the supplied software is continuously recorded throughout the software life cycle, as follows.
+ISO standards commonly require a documented procedure that ensures that all open source software used in the supplied software is continuously recorded during the lifecycle of the supplied software.
 
 {{% alert title="ISO/IEC 5230 - License Compliance" color="success" %}}
 
-* 3.3.1.1 - A documented procedure for identifying, tracking, reviewing, approving, and archiving information about the collection of open source components from which the supplied software is comprised. <br>`A documented procedure for identifying, tracking, reviewing, approving, and archiving information about the open source components that make up the supplied software`
+* 3.3.1.1 - A documented procedure for identifying, tracking, reviewing, approving, and archiving information about the collection of open source components from which the supplied software is comprised. 
 
 {{% /alert %}}
 
 
 {{% alert title="ISO/IEC 18974 - Security Assurance" color="warning" %}}
 
-* 3.3.1.1: A documented procedure ensuring all Open Source Software used in the Supplied Software is continuously recorded across the lifecycle of the Supplied Software. This includes an archive of all Open Source Software used in the Supplied Software;<br>`A documented procedure ensuring that all open source software used in the supplied software is continuously recorded throughout the lifecycle of the supplied software. This includes an archive of all open source software used in the supplied software.`
+* 3.3.1.1: A documented procedure ensuring all Open Source Software used in the Supplied Software is continuously recorded across the lifecycle of the Supplied Software. This includes an archive of all Open Source Software used in the Supplied Software;
 
 {{% /alert %}}
 
-To this end, an enterprise can reflect SBOM-related content in its open source process, as in the example below:
+For this, companies can reflect the following content about SBOM in the open source process:
 
 ```
+
 (4) Review
 
-The Open Source Program Manager reviews whether all issues have been properly remediated. If necessary, it re-runs the source code inspection using an open source analysis tool.
+The open source program manager reviews whether all issues have been properly supplemented. If necessary, the source code inspection is re-performed using the open source analysis tool.
 
-The security officer reviews whether all serious vulnerabilities have been resolved. If vulnerabilities that are difficult to resolve remain, it reviews whether approval is possible, taking into account the type of business and the extent of service exposure.
+The security officer reviews whether all serious vulnerabilities have been resolved. If there are vulnerabilities that are difficult to resolve, they review whether they can be approved considering the business form and service exposure status.
 
 (5) Approval
 
-The Open Source Program Manager gives final approval or rejection of whether the open source license compliance procedure was performed properly. In the case of rejection, it explains the reason to the business unit and proposes a way to remediate it.
+The open source program manager finally approves or rejects whether the open source compliance procedure has been properly performed. If rejected, they propose a reason and a modification method to the business department.
 
 (6) Registration
 
-The Open Source Program Manager finalizes the SBOM to track the list of open source used, by version, in the supplied software.
+The open source program manager finalizes the BOM to track the list of open source used in each version of the software.
 
-The IT staff registers the finalized SBOM in the system. The SBOM includes the list of open source contained in the supplied software along with the following information:
+The IT officer registers the finalized BOM in the system. The BOM includes a list of open source included in the distributed software and the following information:
 
-- The product (or service) name and version of the supplied software
-- List of open source
+- Product (or service) name and version of the distributed software
+- Open source list
   - Open source name / version
   - Open source license
 
-The Open Source Program Manager finalizes the SBOM to track the list of open source used, by version, in the supplied software.
+The open source program manager finalizes the BOM to track the list of open source used in each version of the software.
+
 ```
 
-Tools for SBOM management are described in detail in "[SBOM Management Tools](../4-tool/#3-open-source-governance--sbom-management-tools)".
+For more details on tools for managing SBOM, see "[SBOM Management Tools](../4-tool/#3-open-source-governance--sbom-management-tools)".
 
-In addition, every process and result of this open source process must be documented. Rather than using email, using an issue tracking system such as [Jira](https://www.atlassian.com/software/jira) or [Bugzilla](https://www.bugzilla.org/) can document this process more efficiently.
+Also, all processes and results of such open source processes must be documented. It is more efficient to use an issue tracking system such as [Jira](https://www.atlassian.com/software/jira), [Bugzilla](https://www.bugzilla.org/) than using email.
 
+### (4) Creation of License Compliance Artifacts
 
-### (4) Creating License Compliance Artifacts
+As mentioned above, the most basic of open source license compliance activities is to understand the status of open source included in the distributed software. This is precisely because it is the core of open source license compliance to properly meet the requirements of open source licenses. In other words, a process must be established to create a set of compliance artifacts for the open source included in the distributed software.
 
-The most fundamental part of open source license compliance activities is understanding the open source contained in the supplied software. This is to correctly meet open source license requirements, which are at the core of open source license compliance. In other words, a process must be established to produce a set of compliance artifacts for the open source contained in the supplied software.
-
-The ISO/IEC 5230 standard requires a documented procedure describing the process for preparing compliance artifacts and providing them together with the supplied software, as follows.
+The ISO/IEC 5230 standard requires a documented procedure that describes the process under which the compliance artifacts are prepared and distributed with the supplied software as required by the identified licenses.
 
 {{% alert title="ISO/IEC 5230 - License Compliance" color="success" %}}
 
-* 3.4.1.1 - A documented procedure that describes the process under which the compliance artifacts are prepared and distributed with the supplied software as required by the identified licenses.<br>`A documented procedure that describes the process under which the compliance artifacts required by the identified licenses are prepared and distributed with the supplied software`
+* 3.4.1.1 - A documented procedure that describes the process under which the compliance artifacts are prepared and distributed with the supplied software as required by the identified licenses.
 
 {{% /alert %}}
 
-Compliance artifacts are broadly divided into two types:
+Compliance artifacts are divided into two main categories:
 
-1. Open source notice: a document providing the full text of open source licenses and copyright information
+1. Open Source Notice: A document for providing open source license text and copyright information
 
     ![Sample open source notice listing components such as Activity and AgoraIO with their names, versions, and licenses](ossnotice.png)
 
+    * For how to create an open source notice that aggregates the SBOM using tools, see "[Open Source Compliance Artifact Generation Tools](../4-tool/#5-open-source-compliance-artifact-generation-tools)".
 
-* How to generate an open source notice corresponding to an SBOM compiled using a tool is further explained in "[Open Source Compliance Artifact Generation Tools](../4-tool/#5-open-source-compliance-artifact-generation-tools)".  
 
-2. Source code package to be disclosed: a package compiling the source code to be disclosed in order to fulfill the obligations of open source licenses such as GPL and LGPL that require source code disclosure
+Sure, here is the English translation of the Korean guide you provided, written in a professional style suitable for user manuals, help documents, and technical documents:
 
-Compliance artifacts must be provided together when distributing the supplied software.
+2. Source Code Package to be Disclosed: A package that consolidates source code to be disclosed in order to comply with the obligations of open source licenses that require source code disclosure, such as GPL, LGPL.
 
-To this end, an enterprise can reflect the creation of compliance artifacts, from the notice stage through the distribution stage, in its open source process, as in the example below:
+Compliance deliverables must be provided along with the distribution of the software for distribution.
+
+For this, companies can reflect the content on the creation of compliance deliverables from the notification stage to the distribution stage in the open source process as follows:
 
 ```
-(7) Notice
+(7) Notification
 
-The Open Source Program Manager creates an open source notice to comply with the notice obligation. The open source notice includes the following content:
+The open source program manager creates an open source notice to comply with the notification obligation. The open source notice includes the following:
 
-- An open source contact for open source-related inquiries
+- Open source contact point where open source related inquiries can be made
 - Notice content for each open source
-  - Copyright 
+  - Copyright
   - Open source license name
-  - Copy of the open source license
-  - (if applicable) a Written Offer to obtain a copy of the source code
+  - Copy of open source license
+  - (If applicable) Written agreement to obtain a copy of the source code (Written Offer)
 
-The Open Source Program Manager creates the open source notice and delivers it to the business unit. If source code disclosure is required, it also guides the business unit on how to compile the source code to be disclosed.
+The open source program manager creates an open source notice and delivers it to the business department. At this time, if source code disclosure is necessary, the method of collecting the source code to be disclosed is guided to the business department.
 
-The business unit includes the open source notice when distributing the product. For a product with a screen, it takes measures so that users can view it through a menu. (e.g., App > Menu > Settings > Copyright Information > Open Source Licenses)
+The business department includes the open source notice when distributing the product. If the product has a screen, measures are taken so that the user can check it through the menu. (Example: App > Menu > Settings > Copyright Information > Open Source License)
 
-If the business unit has used open source under a license requiring source code disclosure, such as GPL or LGPL, it checks the required scope of disclosure and compiles the source code to be disclosed.
+The business department, when using open source under a license that requires source code disclosure such as GPL, LGPL, checks the scope of source code disclosure for this and collects the source code to be disclosed.
 
-- The source code compiled to comply with obligations under licenses such as GPL and LGPL must match the source code that makes up the binary shipped in the product. In other words, building the compiled source code must produce the same result as the binary shipped in the product.
+- The source code collected to comply with the obligations of licenses such as GPL, LGPL must match the source code that constitutes the binary loaded on the product. In other words, if you build the collected source code, it must be the same as the binary loaded on the product.
 
-(8) Pre-Distribution Check
+(8) Confirmation before distribution
 
-The business unit submits the following compliance artifacts demonstrating that open source license compliance activities were properly performed:
+The business department submits the following deliverables to prove that the open source compliance activities have been properly performed.
 
-1. The final open source notice included in the product
-2. Materials confirming that the open source notice is included in the product (e.g., a screenshot showing the open source notice)
-3. (if applicable) the source code to be disclosed (submitted compressed into a single file)
+1. Final open source notice included in the product
+2. Materials confirming that the open source notice is included in the product (Example: Screen capture image showing the open source notice)
+3. (If applicable) Source code to be disclosed (Submit as a single file compressed)
 
-The Open Source Program Manager reviews the materials submitted by the business unit to confirm there are no issues.
+The open source program manager reviews the materials submitted by the business department and checks for any abnormalities.
 
 (9) Distribution
 
-The Open Source Program Manager submits the compliance artifacts submitted by the business unit to the IT staff.
+The open source program manager submits the compliance deliverables submitted by the business department to the IT manager.
 
-The IT staff registers the compliance artifacts on the company's open source distribution site.
+The IT manager registers the compliance deliverables on the company's open source distribution site.
 ```
 
-When distributing the supplied software, it may be difficult to enclose the source code package to be disclosed. In this case, this can be replaced by providing a Written Offer to supply the source code for at least three years. A Written Offer is generally provided through the product's user manual, and an example is as follows:
+When distributing software for distribution, it may be difficult to include a package of source code to be disclosed. In this case, you can substitute it by providing a written agreement (Written Offer) that you will provide the source code for at least 3 years. Typically, the written agreement is provided through the product's user manual, and the example is as follows:
 
 ```
 The software included in this product contains copyrighted software 
@@ -263,414 +265,289 @@ GPL Compliance Division
 Our Company
 Any Town, US 99999
 
-Please write"source for product Y" in the memo line of your payment.
+Please write“source for product Y” in the memo line of your payment.
 You may also find a copy of the source at http://www.example.com/sources/Y/.
 This offer is valid to anyone in receipt of this information.
 
 <Source: SFLC Guide to GPL Compliance>
 ```
 
-Therefore, compliance artifacts must be retained for at least three years, and a process must be established for this. 
+Therefore, compliance deliverables must be kept for more than 3 years, and a process for this must be established.
 
-To this end, an enterprise can consider building an open source website. Details can be found in "[Open Source Compliance Artifact Retention](../4-tool/#6-archiving-open-source-compliance-artifacts)".
+For this, companies can consider building an open source website. You can check the details in "[Open Source Compliance Artifact Storage](../4-tool/#6-open-source-compliance-artifact-storage)".
 
-### (5) Security Vulnerability Inspection and Assessment
+### (5) Vulnerability Inspection and Assessment
 
-The security officer must establish a process to inspect and assess Known Vulnerabilities or Newly Discovered Vulnerabilities in the open source software components of the supplied software. This process must include the following stages:
+The security officer must establish a process for inspecting and assessing known vulnerabilities and newly discovered vulnerabilities in the open source software components of the supplied software. This process should include the following steps:
 
-1. Vulnerability database search: Use a public vulnerability database such as the [National Vulnerability Database (NVD)](https://nvd.nist.gov/) to search for Known Vulnerabilities in the open source components in use.
+1. Search vulnerability databases: Query the following public vulnerability databases **in parallel** to minimize gaps.
+   - [National Vulnerability Database (NVD)](https://nvd.nist.gov/) — the standard CVE database
+   - [OSV.dev](https://osv.dev/) — operated by Google, integrating package ecosystems such as npm, PyPI, Go, and Maven
+   - [GitHub Security Advisories (GHSA)](https://github.com/advisories) — package-ecosystem-first disclosures
+   - [KISA KNVD](https://knvd.krcert.or.kr/) — Korea Internet & Security Agency, Korean-language advisories
 
-2. Use of automated vulnerability scanning tools: Use a tool such as [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/) to scan the dependencies of the supplied software and identify Known Vulnerabilities.
+2. Use automated vulnerability scanning tools: Use tools such as [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/) to scan the dependencies of the supplied software and identify known vulnerabilities.
 
-3. Vulnerability severity assessment: Use [CVSS (Common Vulnerability Scoring System)](https://www.first.org/cvss/) to assess the severity of discovered vulnerabilities.
+3. Assess vulnerability severity: Use [CVSS (Common Vulnerability Scoring System)](https://www.first.org/cvss/) v3.1 or v4.0 to assess the severity of the discovered vulnerabilities.
+   - As supplementary indicators, also consider the [EPSS](https://www.first.org/epss/) (Exploit Prediction Scoring System) score and inclusion in the [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) catalog to reflect real-world exploitability.
 
 4. Risk analysis: Analyze the potential impact of the identified vulnerabilities on the supplied software.
 
-5. Response plan development: Establish a response plan for each vulnerability based on its severity and risk analysis results.
+5. Establish a response plan: Establish a response plan for each vulnerability based on the severity and the results of the risk analysis.
 
 ```
 (2) Source Code Inspection
 
-The security officer reviews the detected Known Vulnerabilities and provides response guidance to the business unit according to predefined risk classification criteria. Risk is classified by CVSS (Common Vulnerability Scoring System) score, and for Critical Risk, the business unit is guided to establish a remediation plan within one week.
+The security officer reviews the detected known vulnerabilities and provides a response guide to the business department according to the pre-defined Risk classification criteria. Risk is classified by the CVSS (Common Vulnerability Scoring System) Score, and Critical Risk is guided to establish a plan that can be addressed within 1 week.
 
-| Risk | CVSS 2.0 | CVSS 3.0 | Recommended Remediation Timeline |
+| Risk | CVSS 2.0 | CVSS 3.1 / 4.0 | Recommended Remediation Timeline |
 |---|:---:|:---:|:---:|
 | Low | 0.0 - 3.9 | 0.0 - 3.9 | - |
 | Medium | 4.0 - 6.9 | 4.0 - 6.9 | - |
-| High | 7.0 - 10.0 | 7.0 - 8.9 | Within 4 weeks | 
+| High | 7.0 - 10.0 | 7.0 - 8.9 | Within 4 weeks |
 | Critical | - | 9.0 - 10.0 | Within 1 week |
 ```
 
-6. Reporting and documentation: Document the inspection results, assessment content, and response plan, and report them to relevant stakeholders.
+{{% alert title="CVSS 4.0 Adoption Recommended (released 2023-11)" color="info" %}}
+[CVSS 4.0](https://www.first.org/cvss/v4-0/) was released in 2023-11 to address the limitations of CVSS 3.1
+(insufficient effectiveness of the Temporal and Environmental metrics, and insufficient differentiation in
+environments with many vulnerable components). Since the score range (0-10) itself is identical, the table above
+applies to both v3.1 and v4.0. New CVEs are progressively being assigned v4.0 scores from 2026 onward, so it is
+recommended to assess using both versions in parallel and to determine remediation priority based on the
+**higher score**.
+{{% /alert %}}
 
-7. Continuous monitoring: Establish a continuous monitoring system, since new vulnerabilities may be discovered or the severity of existing vulnerabilities may change.
+6. Reporting and documentation: Document the inspection results, assessment details, and response plan, and report them to the relevant stakeholders.
 
-Through this process, an enterprise can effectively manage security vulnerabilities in the supplied software and meet the requirements of ISO/IEC 18974.
+7. Continuous monitoring: Since new vulnerabilities may be discovered or the severity of existing vulnerabilities may change, establish a continuous monitoring system.
 
-## 2. Open Source Security Vulnerability Response Process
+Through this process, you can effectively manage the security vulnerabilities of the supplied software and meet the requirements of ISO/IEC 18974.
 
-While developing the supplied software, an enterprise must carry out activities for security assurance, such as detecting and resolving open source security vulnerabilities.
+## 2. Open Source Security Vulnerability Process
 
-The ISO/IEC 18974 standard requires a documented procedure for the security assurance method and a record of the actions taken, as follows.
+Companies must perform activities for security assurance, such as detecting and resolving open source security vulnerabilities, while developing products/services.
+
+The ISO/IEC 18974 standard requires documented procedures and records of actions taken for security assurance methods as follows:
 
 {{% alert title="ISO/IEC 18974 - Security Assurance" color="warning" %}}
 
-3.1.5 - Standard Practice Implementation  `3.1.5 - Standard Practice Implementation`
+4.1.5 - Standard Practice Implementation
 
-The Program demonstrates a sound and robust handling procedures of Known Vulnerabilities and Secure Software Development by defining and implementing following procedures:<br>`The Program defines and implements the following procedures to demonstrate sound and robust handling of Known Vulnerabilities and Secure Software Development.`
+The Program demonstrates a sound and robust handling procedures of Known Vulnerabilities and Secure Software Development by defining and implementing following procedures:
 
-* Method to identify structural and technical threats to the Supplied Software is defined;<br>`A method to identify structural and technical threats to the Supplied Software`
-* Method for detecting existence of Known Vulnerabilities in Supplied Software;<br>`A method for detecting the existence of Known Vulnerabilities in the Supplied Software`
-* Method for following up on identified Known Vulnerabilities;<br>`A method for following up on identified Known Vulnerabilities`
-* Method to communicate identified Known Vulnerabilities to customer base when warranted;<br>`A method to communicate identified Known Vulnerabilities to the customer base under warranty when warranted`
-* Method for analyzing Supplied Software for newly published Known Vulnerabilities post release of the Supplied Software;<br>`A method for checking whether newly published Known Vulnerabilities exist in already-released Supplied Software after a new Known Vulnerability is published following the release of the Supplied Software`
-* Method for continuous and repeated Security Testing is applied for all Supplied Software before release;<br>`A method for applying continuous and repeated Security Testing to all Supplied Software before release`
-* Method to verify that identified risks will have been addressed before release of Supplied Software;<br>`A method to verify that identified risks are addressed before release of the Supplied Software`
-* Method to export information about identified risks to third parties as appropriate.<br>`A method to appropriately export information about identified risks to third parties`
+* Method to identify structural and technical threats to the Supplied Software is defined;
+* Method for detecting existence of Known Vulnerabilities in Supplied Software;
+* Method for following up on identified Known Vulnerabilities;
+* Method to communicate identified Known Vulnerabilities to customer base when warranted;
+* Method for analyzing Supplied Software for newly published Known Vulnerabilities post release of the Supplied Software;
+* Method for continuous and repeated Security Testing is applied for all Supplied Software before release;
+* Method to verify that identified risks will have been addressed before release of Supplied Software;
+* Method to export information about identified risks to third parties as appropriate.
 
-* 3.1.5.1: A documented procedure exists for each of the methods identified above.<br>`A documented procedure exists for each of the methods identified above`
+* 4.1.5.1: A documented procedure exists for each of the methods identified above.
 
 
-3.3.2 - Security Assurance `3.3.2 - Security Assurance`
+4.3.2 - Security Assurance
 
-* 3.3.2.1: A documented procedure for handling detection and resolution of Known Vulnerabilities for the Open Source Software components of the Supplied Software;<br>`A documented procedure for detecting and resolving Known Vulnerabilities in the open source software components of the Supplied Software`
-* 3.3.2.2: For each Open Source Software component a record is maintained of the identified Known Vulnerabilities and action(s) taken (including even if no action was required).<br>`For each open source software component, a record is maintained of the identified Known Vulnerabilities and the action(s) taken (including cases where no action was required).`
+* 4.3.2.1: A documented procedure for handling detection and resolution of Known Vulnerabilities for the Open Source Software components of the Supplied Software;
+* 4.3.2.2: For each Open Source Software component a record is maintained of the identified Known Vulnerabilities and action(s) taken (including even if no action was required).
 
 {{% /alert %}}
 
-To this end, an enterprise must have methods and procedures to detect the presence of Known Vulnerabilities or Newly Discovered Vulnerabilities in the supplied software, resolve identified risks before release, and also respond to vulnerabilities newly published after release.
 
+In order to address vulnerabilities in the deployed software, enterprises must detect the presence of known vulnerabilities in the distribution-ready software and resolve identified risks before release. Furthermore, they need to establish methods and procedures to respond to newly discovered vulnerabilities post-release.
 
-First, an enterprise must detect whether Known Vulnerabilities exist in the software to be distributed and resolve identified risks before release. This procedure for detecting and resolving Known Vulnerabilities can be carried out through the open source identification, source code inspection, and issue resolution stages of the [Open Source Process](#1-open-source-process).
+Initially, enterprises should detect known vulnerabilities in the distribution-ready software and resolve identified risks before release. The procedure for detecting and addressing these known vulnerabilities can be carried out through the open-source identification phase, source code inspection phase, and issue resolution phase of the open-source process, as outlined in [Open Source Process](#1-open-source-process).
 
-In addition, to check whether a newly published Known Vulnerability exists in software that has already been distributed after the release of the distributed software, and to resolve it, an enterprise must establish a new security vulnerability response process.
+Additionally, when newly identified vulnerabilities are disclosed after the release of the deployed software, it is imperative to establish a process for confirming their existence in the already distributed software and taking necessary measures to address them.
 
-Below is a sample process for responding when a new security vulnerability is discovered.
+Below is a sample process for responding to the discovery of new security vulnerabilities:
+
+---
 
 ![Flow of the new-vulnerability response process, from disclosure through monitoring, initial response, remediation, review, approval, and release](./securityprocess-en.png)
-<center><i>New Security Vulnerability Response Process (Sample)</i></center><br>
-
-### (1) Monitoring Known Vulnerabilities and Newly Discovered Vulnerabilities
+<center><i>New Security Vulnerability Process (Sample)</i></center><br>
 
 ```
+1. New Security Vulnerability Process
+
+After a product/service is launched in the market, we adhere to the following process to take appropriate measures according to the risk level when a new security vulnerability is reported.
+
 (1) Monitoring
 
-The IT staff builds and operates a system to monitor new security vulnerabilities. This system performs the following functions.
+The IT department operates a system that monitors new security vulnerabilities. This system performs the following functions:
 
-- It periodically collects newly published security vulnerabilities.
-- If open source with a newly discovered Known Vulnerability is used in an already-released product/service, it sends a notification to the business unit responsible for that product/service. From notification through review, action, and resolution, everything is documented and recorded using the Jira Issue Tracker.
-```
+- Regularly collects information about newly disclosed security vulnerabilities from multiple public vulnerability databases (NVD, OSV.dev, GitHub Security Advisories, and KISA KNVD), and reinforces prioritization using the EPSS (Exploit Prediction Scoring System) score and inclusion in the CISA KEV (Known Exploited Vulnerabilities) catalog.
+- If an open source with a new known vulnerability is used in a product/service that has already been released, it sends a notification to the business department in charge of the product/service. From notification to review, action, and resolution, everything is documented and recorded using the Jira Issue Tracker.
 
-The IT staff builds and operates a system that monitors Known Vulnerabilities and Newly Discovered Vulnerabilities. This system performs the following functions:
-
-- It periodically collects new security vulnerability information from a public vulnerability database such as the [National Vulnerability Database (NVD)](https://nvd.nist.gov/).
-- If an open source software component with a Known Vulnerability or a Newly Discovered Vulnerability is used in already-released supplied software, it sends a notification to the business unit responsible for that supplied software. 
-- It uses an issue tracking system such as [Jira](https://www.atlassian.com/software/jira) so that everything from notification through review, action, and resolution is documented and recorded.
-
-### (2) Vulnerability Assessment and Response
-
-```
 (2) Initial Response
 
-The security officer provides response guidance to the business unit according to predefined risk classification criteria. Risk is classified by CVSS (Common Vulnerability Scoring System) score, and for Critical Risk, the business unit is guided to establish a remediation plan within one week.
+The security officer provides a response guide to the business department according to the pre-defined risk classification criteria. Risks are classified by the CVSS (Common Vulnerability Scoring System) v3.1 or v4.0 score, and Critical Risk is guided to establish a plan that can be implemented within 1 week.
 
-If a new security vulnerability is discovered in a previously released product/service, the business unit establishes a remediation plan according to the response guidance provided by the security officer.
+If a new security vulnerability is found in a product/service that has already been released, the business department establishes a response plan according to the response guide provided by the security officer.
 
-If there are customers under warranty, the business unit notifies them of the identified Known Vulnerability by email or other means, as necessary, according to the risk level.
-```
+If there are customers who need assurance, the business department notifies the confirmed known vulnerabilities by email or other means as needed, depending on the risk level. When notifying supply chain partners and customers of whether they are affected, use the VEX (Vulnerability Exploitability eXchange) standard format (CSAF 2.0 or CycloneDX VEX), which expresses the impact status with four status values: `not_affected` (justification required), `affected`, `fixed`, and `under_investigation`.
 
-The security officer assesses each vulnerability according to predefined risk/impact assessment criteria and provides response guidance to the business unit. Risk is classified by [CVSS (Common Vulnerability Scoring System)](https://www.first.org/cvss/) score, and remediation deadlines are set according to severity.
+(3) Problem Solving
 
-If a Known Vulnerability or a Newly Discovered Vulnerability is identified in previously released supplied software, the business unit establishes a remediation plan according to the response guidance provided by the security officer.
-
-If necessary, the business unit notifies customers of identified vulnerabilities according to the risk/impact score.
-
-### (3) Applying Security Testing
-
-The IT staff builds and operates a system that applies continuous, repeated security testing to all supplied software before release. This system performs the following functions:
-
-- It identifies structural and technical threats to the supplied software.
-- It detects the presence of Known Vulnerabilities or Newly Discovered Vulnerabilities.
-- It verifies that identified risks are resolved before the supplied software is released.
-
-### (4) Vulnerability Resolution and Patch Management
-
-```
-(3) Issue Resolution
-
-The business unit resolves the security vulnerability issue according to the established remediation plan, by methods such as removing the problematic open source or replacing it with a patched version. Once all identified issues are resolved, it requests a re-review.
+The business department solves the security vulnerability problem by deleting the problematic open source or replacing it with a patched version, etc., according to the established response plan. Once all issues are resolved, a re-review is requested.
 
 (4) Review
 
-The IT staff uses an open source analysis tool to confirm that the issue has been properly resolved.
+The IT department uses an open source analysis tool to check whether the problem has been properly resolved.
 
 (5) Approval
 
-The security officer reviews whether all serious vulnerabilities have been resolved. If vulnerabilities that are difficult to resolve remain, it reviews whether approval is possible, taking into account the type of business and the extent of service exposure.
+The security officer reviews whether all serious vulnerabilities have been resolved. If there are vulnerabilities that are difficult to resolve, the approval is reviewed considering the business form and service exposure status.
 
 (6) Registration
 
-The IT staff registers the SBOM, with the open source security vulnerability resolved, in the system.
-```
+The IT department registers the SBOM, which has resolved the open source security vulnerability, in the system.
 
-The business unit resolves the vulnerability issue according to the established remediation plan, by methods such as removing the problematic open source software component or replacing it with a patched version.
+(7) Notification
 
-The IT staff uses an open source analysis tool to confirm that the issue has been properly resolved.
+The open source program manager creates an open source notice based on the SBOM that has resolved the open source security vulnerability and delivers it to the business department.
 
-The security officer reviews whether all serious vulnerabilities have been resolved. If vulnerabilities that are difficult to resolve remain, it reviews whether approval is possible, taking into account the type of business and the extent of service exposure.
+The business department replaces the open source notice included in the product distribution.
 
-The IT staff registers the SBOM (Software Bill of Materials), with the vulnerability resolved, in the system.
-
-### (5) Customer Notification
-
-```
-(7) Notice
-
-The Open Source Program Manager creates an open source notice based on the SBOM in which the open source security vulnerability has been resolved, and delivers it to the business unit.
-
-The business unit replaces the open source notice included with the product distribution.
-
-The IT staff registers the revised open source notice on the company's open source distribution site.
+The IT department registers the modified open source notice on the company's open source distribution site.
 
 (8) Distribution
 
-The business unit redistributes the version of the software in which the open source security vulnerability has been resolved.
+The business department redistributes the software version that has resolved the open source security vulnerability.
 
-The security officer identifies whether there is risk information that needs to be disclosed to third parties, and if so, delivers it to the IT staff.
+The security officer identifies whether there is risk information that needs to be disclosed to third parties, and if so, delivers it to the IT department.
 
-The IT staff registers the identified risk information on the open source website so that third parties can review it.
+The IT department registers the identified risk information on the open source website so that third parties can check it.
+
 ```
-
-The Open Source Program Manager creates an updated open source notice based on the SBOM in which the vulnerability has been resolved, and delivers it to the business unit.
-
-The business unit notifies customers of the vulnerability resolution using the following methods:
-
-- It replaces the open source notice included with the product distribution.
-- If necessary, it notifies customers directly by email or other means.
-- It redistributes the version of the supplied software in which the vulnerability has been resolved.
-
-The IT staff registers the revised open source notice and vulnerability-related information on the company's open source distribution site so that third parties can review them.
-
-Through this process, continuous monitoring and response capability is maintained even after the supplied software has been released to the market.
-
-Through this systematic approach, an organization can gain the following benefits:
-
-1. Rapid response capability for new vulnerabilities
-2. Improved transparency and trust with customers
-3. Minimization and management of security risk
-4. Assurance of compliance with regulatory requirements
-5. Continuous improvement of product quality and security
-
-This process also satisfies the requirements of ISO/IEC 18974 and can continuously improve the effectiveness of the organization's open source security assurance program.
-
 
 ## 3. External Inquiry Response Process
 
-To prevent external claims from escalating into legal action, it is important for an enterprise to respond to external inquiries and requests as quickly and accurately as possible. To this end, an enterprise must establish a process for responding quickly and effectively to external open source inquiries.
+In order for a company not to lead to legal litigation due to external claims, it is important to respond as quickly and accurately as possible to external inquiries and requests. To this end, companies should establish a process that can respond quickly and effectively to external open source inquiries.
 
-The ISO standards commonly require an internal documented procedure for responding to third-party inquiries, as follows. 
+ISO standards commonly require the following internal documented procedures to respond to third-party inquiries.
 
 {{% alert title="ISO/IEC 5230 - License Compliance" color="success" %}}
 
-* 3.2.1.2 - An internal documented procedure for responding to third party open source license compliance inquiries.<br>`An internal documented procedure for responding to third-party open source license compliance inquiries`
+* 3.2.1.2 - An internal documented procedure for responding to third party open source license compliance inquiries.
 
 {{% /alert %}}
 
 
 {{% alert title="ISO/IEC 18974 - Security Assurance" color="warning" %}}
 
-* 3.2.1.2: An internal documented procedure exists for responding to third party Known Vulnerability or Newly Discovered Vulnerability inquiries.<br>`An internal documented procedure for responding to third-party inquiries about a Known Vulnerability or a Newly Discovered Vulnerability`
+* 3.2.1.2: An internal documented procedure exists for responding to third party Known Vulnerability or Newly Discovered Vulnerability inquiries.
 
 {{% /alert %}}
 
-The figure below is a sample process an enterprise should have in place to respond to external inquiries.  
+The following figure is a sample process that a company should have in order to respond to external inquiries.
 
 ![Flow of the external inquiry response process, from intake through internal investigation, legal review, reporting, and process improvement](general-inquiry-process-en.png)
-
 <center><i>External Inquiry Response Process (Sample)</i></center><br>
 
-The following is the external inquiry response process presented in the open source process template:
+```
+If you respond quickly and accurately to open source compliance inquiries from outside, you can greatly reduce the risk of proceeding to litigation. To this end, the company adheres to the following process to respond to external open source compliance inquiries.
+
+(1) Receipt Notification
+
+As soon as the open source program manager receives an inquiry, they notify the requester that the inquiry has been received. At this time, they also notify the expected date of action. If the inquiry is unclear, they request additional explanation.
+
+The main contents of the inquiries and requests that require response are as follows:
+
+- Inquiry whether open source has been used in a specific product or service
+- Request for source code provision under GPL, LGPL license mentioned in written agreement (Written Offer)
+- Explanation and source code disclosure request for open source found in the product but not specified in the open source notice
+- Request for missing files and build methods in the source code disclosed due to obligations such as GPL, LGPL
+- Copyright notice request
+
+The open source program manager creates a Jira Issue for the received request and records all the response situations in detail.
+
+(2) Investigation Notification
+
+The open source program manager notifies the requester that they are investigating the open source compliance. It is good to notify whenever the internal investigation progress is updated.
+
+(3) Internal Investigation
+
+The open source program manager conducts an internal investigation on the request. They check whether the compliance process has been properly performed for the version of the product in question through the BOM and documented review history. If necessary, they request advice from the legal department.
+
+If it is a matter that needs to be confirmed by a specific business department, the open source program manager requests an investigation from the business department. The business department immediately checks whether there is a problem with the compliance deliverables upon receiving the investigation request and reports the results to the open source program manager.
+
+(4) Report to Requester
+
+The open source compliance officer completes the internal investigation within the expected date of action and notifies the requester of the result.
+
+- If the requester's inquiry was a misdirected point due to misunderstanding, they notify the requester and end the process without any additional action.
+- If there is a problem, they notify the requester of the exact method and timing to fulfill the obligations of the open source license in question.
+
+(5) Problem Supplement / Notification
+
+If a compliance problem is actually found in the internal investigation, the relevant business department performs all procedures necessary to solve the compliance problem.
+
+(6) Problem Resolution Notification
+
+After solving the problem, they immediately notify the requester and provide the best way to confirm that the problem has been resolved.
+
+(7) Process Improvement
+
+If there was a compliance problem, the OSRB meeting reviews the case, identifies the circumstances of the problem, and improves the process so that the problem does not recur.
 
 ```
-Responding quickly and accurately to external inquiries related to open source license compliance and security assurance can greatly reduce the risk of escalation to legal action. To this end, the organization follows the process below:
-```
+Sure, here is the translation of the text you provided:
 
-### (1) Receipt Notification
-
-As soon as an inquiry is received, the Open Source Program Manager notifies the requester that the inquiry has been received. At this time, it specifies an appropriate response time. If the inquiry is unclear, it requests additional explanation to accurately understand the requester's intent.
-
-Major inquiries and requests include:
-- Whether specific open source is used in a particular supplied software
-- A request for the source code under a GPL or LGPL license mentioned in a Written Offer
-- A request for clarification and source code disclosure regarding open source missing from the open source notice
-- A request for missing files in the disclosed source code and instructions on how to build it
-- A request for copyright notice
-- An inquiry related to a Known Vulnerability or a Newly Discovered Vulnerability
-
-The Open Source Program Manager creates an issue for the received request and records the response status in detail.
-
-### (2) Investigation Notification
-
-The Open Source Program Manager notifies the requester that open source license compliance and security assurance are being faithfully carried out and that the inquiry is under investigation. It periodically updates and notifies the requester of the progress of the internal investigation.
-
-### (3) Internal Investigation
-
-The Open Source Program Manager conducts an internal investigation into the request. It checks, through the SBOM and documented review history, whether the license compliance and security assurance processes were properly carried out for the relevant supplied software. If necessary, it requests advice from the legal department and the security officer.
-
-If confirmation from a specific business unit is needed, the Open Source Program Manager requests that unit to investigate. The business unit that receives the request immediately checks whether there is a problem with the compliance artifacts and security-related matters, and reports the results.
-
-### (4) Reporting to the Requester
-
-The Open Source Program Manager completes the internal investigation within the specified response time and notifies the requester of the results.
-
-- If the requester's inquiry was a mistaken claim due to a misunderstanding, it explains this without further action and closes the matter.
-- If a problem is confirmed, it informs the requester of the exact method and timing for fulfilling the obligations of the relevant open source license or resolving the security vulnerability.
-
-### (5) Remediation / Notification
-
-If an actual license compliance or security problem is found during the internal investigation, the relevant business unit carries out all procedures necessary to resolve it.
-
-### (6) Resolution Notification
-
-After resolving the problem, it immediately notifies the requester and provides the best available means to confirm that the problem has been resolved.
-
-### (7) Process Improvement
-
-If there was a license compliance or security problem, the case is reviewed through an [OSRB (Open Source Review Board)](https://www.linuxfoundation.org/tools/open-source-glossary/#osrb) meeting to understand how the problem occurred, and process improvement measures are established to prevent recurrence.
-
-Through this systematic external inquiry response process, an enterprise can respond quickly and effectively to open source-related issues and minimize potential legal risk.
+---
 
 ## 4. Open Source Contribution Process
 
-If an enterprise has a policy that permits contributions to external open source projects, there must be a documented procedure governing how program participants can contribute to external projects.
+If a company has a policy that allows contributions to external open source projects, there should be a documented procedure for how in-house developers can contribute to external projects.
 
-The ISO/IEC 5230 standard requires a documented procedure governing open source contributions, as follows.
+The ISO/IEC 5230 standard requires a documented procedure for managing open source contributions.
 
 {{% alert title="ISO/IEC 5230 - License Compliance" color="success" %}}
 
-3.5.1.2 - A documented procedure that governs open source contributions; <br>`A documented procedure that governs open source contributions`
+3.5.1.2 - A documented procedure that governs open source contributions;
 
 {{% /alert %}}
 
-### (1) Establishing and Communicating the Contribution Policy
-
-The open source process template describes the establishment and communication of the contribution policy as follows:
-
-```
-(1) Establishing and Communicating the Contribution Policy
-- A documented policy governing contributions to open source projects must be established.
-- This policy must be communicated within the organization.
-- There must be a process for enforcing the policy.
-
-The Open Source Program Manager must do the following:
-- Draft a documented open source contribution policy.
-- Establish a documented procedure to ensure that all program participants are aware of the open source contribution policy (e.g., through training, an internal wiki, or other effective means of communication).
-```
-
-### (2) Contribution Review and Approval Procedure
-
-The open source process template describes the contribution review and approval procedure as follows:
-
-```
-(2) Contribution Review and Approval Procedure
-
-A documented procedure governing open source contributions must be established. This procedure must include the following:
-- Confirm the origin and license of the code to be contributed.
-- Review whether there is a right to contribute the code.
-- Review the license and contribution policy of the project to which the contribution is directed.
-- If necessary, obtain a legal team review.
-- Define an approval procedure for the contribution.
-- Specify how an approved contribution is to be submitted.
-
-The Open Source Program Manager must maintain records demonstrating that this procedure has been properly carried out.
-```
-
-Through this process, an organization can effectively manage contributions to external open source projects and minimize potential legal risk.
-
-The [open source contribution procedure](https://sktelecom.github.io/guide/contribute/process/) published by [SK telecom](https://www.sktelecom.com/) is a good example:
-
+The [Open Source Contribution Process](https://sktelecom.github.io/guide/contribute/process/) published by SK Telecom is a good example.
 
 ![Contribution workflow from internal approval and OSPO review to project contribution-guide review, rule check, and submission on GitHub](contribution-en.png)
-
 [https://sktelecom.github.io/guide/contribute/process/](https://sktelecom.github.io/guide/contribute/process/)
 
-This procedure clearly shows the process from the contribution review request through approval to submission of the contribution, making it easy for program participants to understand and follow.
 
+## 5. Process Modernization
 
-## 5. Keeping the Process Current
+It is not desirable for the process to be documented but not actually operated. Also, it is a problem if it does not fit the business situation or organizational composition. Companies should always keep the process up-to-date to match the internal organization and situation of the company.
 
-A process is not effective if it exists only on paper without being actually operated, or if it no longer fits the work situation or organizational structure. An enterprise must ensure that its processes are always kept up to date to match its internal organization and circumstances.
-
-The ISO/IEC 18974 standard requires that the process be periodically reviewed and improved, as follows:
+The ISO/IEC 18974 standard requires periodic review and improvement of the process.
 
 {{% alert title="ISO/IEC 18974 - Security Assurance" color="warning" %}}
 
-* 3.1.2.5: Documented Evidence of periodic reviews and changes made to the process;<br>`Documented evidence that the process has been periodically reviewed and improved`
-* 3.1.2.6: Documented verification that these processes are current with company internal best practices and who is assigned to accomplish them.<br>`Documented evidence that these processes are kept current with the company's internal best practices, specifying who is responsible for carrying them out`
+* 4.1.2.5: Documented Evidence of periodic reviews and changes made to the process;
+* 4.1.2.6: Documented verification that these processes are current with company internal best practices and who is assigned to accomplish them.
 
 {{% /alert %}}
 
-### (1) Periodic Process Review
-
-The open source process template describes periodic process review as follows:
+Companies can define in the open source policy document that they improve the open source policy and open source process every year and document and record all processes.
 
 ```
-The OSRB (Open Source Review Board) is a body composed of the Open Source Program Manager and the heads of related organizations, such as the legal team, patent team, development team, and infrastructure team, for the company's open source management.
+1. Roles, Responsibilities, and Competencies
 
-The OSRB reviews the policy and process annually on a regular basis and improves them. All improvement processes are documented and recorded.
+To ensure the effectiveness of the policy, we define the roles and responsibilities and the competencies that each role holder should have as follows.
+
+(1) OSRB
+
+The OSRB (Open Source Review Board) is a consultative body composed of the open source program manager and the heads of related organizations such as the legal team, patent team, development team, and infrastructure team for the company's open source management.
+
+The OSRB improves policies and processes on a regular basis every year. All improvement processes are documented and recorded.
+  - The OSRB always modernizes the company's process performance results, shortcomings, best practices, and reflects the business environment.
+  - The policy and process for open source compliance are managed by the open source program manager.
+  - The policy and process for open source security assurance are managed by the security officer.
+
 ```
-
-### (2) Identifying and Implementing Improvements
-
-The following activities are carried out to improve the process:
-
-- The OSRB analyzes the company's process performance, shortcomings, and best practices.
-- It improves the process to reflect changes in the business environment.
-- The Open Source Program Manager is responsible for managing the policy and process for open source license compliance.
-- The security officer is responsible for managing the policy and process for open source security assurance.
-
-### (3) Documenting Process Updates
-
-The process improvement and update process is documented and recorded. This must include:
-
-- Review date and participants
-- Identified improvements
-- Implemented changes
-- Reason for the change
-- Approver of the change
-
-These documented records can be managed using tools such as [Jira](https://www.atlassian.com/software/jira) or [Confluence](https://www.atlassian.com/software/confluence).
-
-By keeping its processes current, an enterprise can continuously improve the effectiveness of its open source license compliance and security assurance programs and meet the requirements of ISO/IEC 5230 and ISO/IEC 18974.
 
 ## 6. Summary
 
-By establishing the processes described so far, an enterprise can meet the key requirements of the ISO/IEC 5230 and ISO/IEC 18974 standards.
+By building the process up to this point, you can meet the requirements marked in yellow in the ISO standard specifications.
 
 ![Side-by-side clause comparison of ISO/IEC 5230 (license compliance) and ISO/IEC DIS 18974 (security assurance) with process-related clauses highlighted](./processno.png)
-
- Through establishing these processes, an enterprise can gain the following benefits:
-
-1. Establishing an open source license compliance framework
-   - Accurately understanding the open source usage status of the supplied software
-   - Minimizing legal risk by complying with license obligations
-   - Systematic creation and management of compliance artifacts
-
-2. Strengthening open source security assurance
-   - Continuous monitoring of Known Vulnerabilities and Newly Discovered Vulnerabilities
-   - Establishing a vulnerability assessment and response framework
-   - Preventing risk in advance through security testing
-
-3. Effective response to external inquiries
-   - Establishing a systematic external inquiry handling process
-   - Reducing legal risk through fast and accurate response
-
-4. Systematizing open source contribution activities
-   - Ensuring consistent contribution activity through an established contribution policy
-   - Protecting intellectual property through a contribution review and approval procedure
-
-5. Continuous process improvement
-   - Improving efficiency through periodic process review and improvement
-   - Strengthening responsiveness to the latest open source trends and technological changes
-
-By establishing these processes, an enterprise can systematically manage open source license compliance and security assurance, and build a foundation for continuous improvement. In addition, by having processes that align with international standard initiatives such as the [OpenChain Project](https://www.openchainproject.org/), it can enhance its credibility within the global software supply chain.

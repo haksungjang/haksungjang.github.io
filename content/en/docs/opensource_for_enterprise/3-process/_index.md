@@ -8,6 +8,11 @@ tags: ["프로세스"]
 description: >
 ---
 
+{{% alert title="이 섹션이 다루는 요구사항" color="success" %}}
+**ISO/IEC 5230**: 3.1.5.1, 3.2.1.2, 3.3.1.1, 3.3.2.1, 3.4.1.1, 3.5.1.2  
+**ISO/IEC 18974**: 4.1.2.5, 4.1.2.6, 4.1.5.1, 4.2.1.2, 4.3.1.1, 4.3.2.1, 4.3.2.2
+{{% /alert %}}
+
 오픈소스 프로세스는 소프트웨어 개발 및 배포 과정에서 기업이 오픈소스 정책을 준수할 수 있도록 하는 실행 가능한 절차입니다. 
 
 오픈소스 라이선스 컴플라이언스 측면에서는 공급 소프트웨어를 개발하고 배포하면서 사용한 오픈소스에 대해 각 라이선스가 요구하는 조건을 준수하기 위한 활동을 수행하여 오픈소스 고지문(Notice), 공개할 소스 코드 (Source Code) 등의 컴플라이언스 산출물을 생성하게 됩니다.
@@ -43,7 +48,7 @@ description: >
 
 어떤 오픈소스를 사용하려고 하는지, 그 라이선스는 무엇인지, 각 라이선스가 부여하는 의무는 무엇인지, 알려진 취약점은 무엇인지 검토하고 기록합니다.
 
-ISO/IEC 5230 표준은 라이선스 컴플라이언스를 위해 일반적인 오픈소스 라이선스의 사용 사례를 다룰 수 있어야 하고, 각 식별된 라이선스에 의해 부여된 의무, 제한 및 권리를 검토하고 기록하기 위한 문서화된 절차를 요구합니다.
+ISO/IEC 5230 표준은 라이선스 컴플라이언스를 위해 일반적인 오픈소스 라이선스의 사용 사례를 다룰 수 있어야 하고, 각 식별된 라이선스가 부여하는 의무, 제한, 권리를 검토하고 기록하기 위한 문서화된 절차를 요구합니다.
 
 {{% alert title="ISO/IEC 5230 - License Compliance" color="success" %}}
 
@@ -88,7 +93,7 @@ ISO/IEC 5230 표준은 라이선스 컴플라이언스를 위해 일반적인 �
 - 공급 소프트웨어 내의 다른 컴포넌트와 서로 호환되지 않는 라이선스 하의 오픈소스 또는 다른 소프트웨어를 포함
 - 저작자 표시 요구사항을 갖는 오픈소스 포함
 
-사업 부서는 회사 규칙에 맞게 소스 코드에 저작권 및 라이선스를 표기합니다. 회사의 소스 코드 내 저작권 및 라이선스 표기 규칙은 다음 페이지에서 확인할 수 있습니다. (insert_link)
+사업 부서는 회사 규칙에 맞게 소스 코드에 저작권 및 라이선스를 표기합니다. 표기 규칙은 회사 내부 가이드를 참조하며, 일반적으로 [SPDX-License-Identifier](https://spdx.dev/) 또는 [REUSE-3.0](https://reuse.software/) 명세를 권장합니다.
 
 사업 부서는 새로운 오픈소스 도입 검토 시, 먼저 라이선스를 식별합니다. 회사의 오픈소스 라이선스 가이드에 따라 라이선스 의무, 제한 및 권리를 확인합니다. 회사의 오픈소스 라이선스 가이드에서 설명하지 않는 라이선스일 경우, 오픈소스 프로그램 매니저에게 도입 가능 여부 및 주의 사항을 문의합니다. 문의를 위해서 Jira Ticket을 생성합니다. 
 
@@ -136,7 +141,7 @@ IT 담당은 오픈소스 분석 도구를 사용하여 오픈소스 점검을 �
 
 오픈소스 라이선스 컴플라이언스 활동의 가장 기본은 공급 소프트웨어에 포함된 오픈소스 현황을 파악하는 것입니다. 공급 소프트웨어에 포함된 오픈소스와 그 라이선스를 식별하여 그 정보를 담고 있는 SBOM(Software Bill of Materials)을 작성하고 관리하는 프로세스를 구축해야 합니다. 공급 소프트웨어의 버전마다 어떤 오픈소스가 포함되어 있는지 알고 있어야 소프트웨어를 배포할 때 각 오픈소스의 라이선스가 요구하는 의무 사항을 준수할 수 있기 때문입니다. 이는 오픈소스 보안 취약점을 발견하고 대응하기 위해서도 꼭 필요한 과정입니다.
 
-모든 오픈소스는 공급 소프트웨어에 통합하기 전에 검토 및 승인되어야 합니다. 오픈소스의 기능, 품질뿐만 아니라 출처, 라이선스 요건을 충족할 수 있는지, 알려진 취약점 또는 새로 발견된 취약점을 해결하였는지 등에 대해 사전 검토가 되어야 합니다. 이를 위해 검토 요청 → 리뷰 → 승인 과정이 필요합니다.
+모든 오픈소스는 공급 소프트웨어에 통합하기 전에 검토 및 승인되어야 합니다. 오픈소스의 기능, 품질뿐만 아니라 출처, 라이선스 요건을 충족할 수 있는지, 알려진 취약점 또는 새로 발견된 취약점을 해결하였는지 등에 대해 사전 검토가 되어야 합니다. 이를 위해 `검토 요청 → 리뷰 → 승인` 과정이 필요합니다.
 
 ISO 표준은 공통적으로 다음과 같이 공급 소프트웨어에 사용된 모든 오픈소스 소프트웨어가 소프트웨어 수명 주기 동안 지속적으로 기록되도록 하는 문서화된 절차를 요구합니다.
 
@@ -149,7 +154,7 @@ ISO 표준은 공통적으로 다음과 같이 공급 소프트웨어에 사용�
 
 {{% alert title="ISO/IEC 18974 - Security Assurance" color="warning" %}}
 
-* 3.3.1.1: A documented procedure ensuring all Open Source Software used in the Supplied Software is continuously recorded across the lifecycle of the Supplied Software. This includes an archive of all Open Source Software used in the Supplied Software;<br>`공급 소프트웨어에 사용된 모든 오픈소스 소프트웨어가 공급 소프트웨어의 수명 주기 동안 지속적으로 기록되도록 하는 문서화된 절차. 여기에는 공급 소프트웨어에 사용된 모든 오픈소스 소프트웨어의 저장소도 포함된다.`
+* 4.3.1.1: A documented procedure ensuring all Open Source Software used in the Supplied Software is continuously recorded across the lifecycle of the Supplied Software. This includes an archive of all Open Source Software used in the Supplied Software;<br>`공급 소프트웨어에 사용된 모든 오픈소스 소프트웨어가 공급 소프트웨어의 수명 주기 동안 지속적으로 기록되도록 하는 문서화된 절차. 여기에는 공급 소프트웨어에 사용된 모든 오픈소스 소프트웨어의 저장소도 포함된다.`
 
 {{% /alert %}}
 
@@ -180,7 +185,7 @@ IT 담당은 확정된 SBOM을 시스템에 등록합니다. SBOM에는 공급 �
 오픈소스 프로그램 매니저는 공급 소프트웨어의 버전별 오픈소스 사용 목록을 추적하기 위한 SBOM을 확정합니다.
 ```
 
-SBOM 관리를 위한 도구에 대해서는 "[SBOM 관리 도구](../4-tool/#3-오픈소스-거버넌스--sbom-관리-도구)"에서 자세히 설명합니다.
+SBOM 관리를 위한 도구는 "[SBOM 관리 도구](../4-tool/#3-오픈소스-거버넌스--sbom-관리-도구)"에서 자세히 설명합니다.
 
 또 이와 같은 오픈소스 프로세스의 모든 과정과 결과는 문서화가 되어야 합니다. 이메일을 사용하는 것보다는 [Jira](https://www.atlassian.com/software/jira), [Bugzilla](https://www.bugzilla.org/) 등의 이슈 트래킹 시스템을 이용하는 것이 이러한 과정을 효율적으로 문서화 할 수 있습니다.
 
@@ -278,11 +283,16 @@ This offer is valid to anyone in receipt of this information.
 
 보안 담당은 공급 소프트웨어의 오픈소스 소프트웨어 컴포넌트에 대한 알려진 취약점 또는 새로 발견된 취약점을 검사하고 평가하는 프로세스를 구축해야 합니다. 이 프로세스는 다음과 같은 단계를 포함해야 합니다:
 
-1. 취약점 데이터베이스 검색: [National Vulnerability Database (NVD)](https://nvd.nist.gov/)와 같은 공개 취약점 데이터베이스를 활용하여 사용 중인 오픈소스 컴포넌트의 알려진 취약점을 검색합니다.
+1. 취약점 데이터베이스 검색: 다음 공개 취약점 데이터베이스를 **병행 조회**하여 누락을 최소화합니다.
+   - [National Vulnerability Database (NVD)](https://nvd.nist.gov/) — CVE 표준 DB
+   - [OSV.dev](https://osv.dev/) — Google 운영, npm, PyPI, Go, Maven 등 패키지 생태계 통합
+   - [GitHub Security Advisories(GHSA)](https://github.com/advisories) — 패키지 생태계 최우선 공개
+   - [KISA KNVD](https://knvd.krcert.or.kr/) — 한국인터넷진흥원, 한국어 권고문
 
 2. 자동화된 취약점 스캔 도구 사용: [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/)와 같은 도구를 사용하여 공급 소프트웨어의 의존성을 스캔하고 알려진 취약점을 식별합니다.
 
-3. 취약점 심각도 평가: [CVSS (Common Vulnerability Scoring System)](https://www.first.org/cvss/)를 사용하여 발견된 취약점의 심각도를 평가합니다.
+3. 취약점 심각도 평가: [CVSS (Common Vulnerability Scoring System)](https://www.first.org/cvss/) v3.1 또는 v4.0을 사용하여 발견된 취약점의 심각도를 평가합니다.
+   - 보조 지표로 [EPSS](https://www.first.org/epss/)(Exploit Prediction Scoring System) 점수와 [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) 등재 여부를 함께 고려하여 실제 익스플로잇 가능성을 반영합니다.
 
 4. 위험 분석: 식별된 취약점이 공급 소프트웨어에 미치는 잠재적 영향을 분석합니다.
 
@@ -293,13 +303,21 @@ This offer is valid to anyone in receipt of this information.
 
 보안 담당은 검출된 알려진 취약점을 검토하고 사전 정의한 Risk 분류 기준에 따라 사업 부서에 대응 가이드를 제공합니다. Risk는 CVSS(Common Vulnerability Scoring System) Score로 분류하며, Critical Risk는 1주 이내 조치할 수 있는 계획을 수립하도록 안내합니다.
 
-| Risk | CVSS 2.0 | CVSS 3.0 | 조치 권고 일정 |
+| Risk | CVSS 2.0 | CVSS 3.1 / 4.0 | 조치 권고 일정 |
 |---|:---:|:---:|:---:|
 | Low | 0.0 - 3.9 | 0.0 - 3.9 | - |
 | Medium | 4.0 - 6.9 | 4.0 - 6.9 | - |
-| High | 7.0 - 10.0 | 7.0 - 8.9 | 4주 이내 | 
+| High | 7.0 - 10.0 | 7.0 - 8.9 | 4주 이내 |
 | Critical | - | 9.0 - 10.0 | 1주 이내 |
 ```
+
+{{% alert title="CVSS 4.0 도입 권장 (2023-11 발행)" color="info" %}}
+[CVSS 4.0](https://www.first.org/cvss/v4-0/)은 CVSS 3.1의 한계(Temporal·Environmental 메트릭의
+실효성 부족, 대량 vulnerable 환경의 차등화 부족)를 보완하기 위해 2023-11 발행되었다.
+점수 구간(0-10) 자체는 동일하므로 위 표는 v3.1과 v4.0에 모두 적용된다. 신규 CVE는
+2026년 이후 점진적으로 v4.0 점수가 함께 부여되고 있으므로, 두 버전을 병기하여 평가하고
+**더 높은 점수를 기준**으로 조치 우선순위를 결정하는 것을 권장한다.
+{{% /alert %}}
 
 6. 보고 및 문서화: 검사 결과, 평가 내용, 대응 계획을 문서화하고 관련 이해관계자에게 보고합니다.
 
@@ -315,7 +333,7 @@ ISO/IEC 18974 표준은 다음과 같이 보안 보증 방법에 대한 문서�
 
 {{% alert title="ISO/IEC 18974 - Security Assurance" color="warning" %}}
 
-3.1.5 - Standard Practice Implementation  `3.1.5 - 표준 사례 구현`
+4.1.5 - Standard Practice Implementation  `4.1.5 - 표준 사례 구현`
 
 The Program demonstrates a sound and robust handling procedures of Known Vulnerabilities and Secure Software Development by defining and implementing following procedures:<br>`프로그램은 다음 절차를 정의하고 구현하여 알려진 취약점 및 보안 소프트웨어 개발을 건전하고 강력하게 처리하는 절차를 갖춘다.`
 
@@ -328,13 +346,13 @@ The Program demonstrates a sound and robust handling procedures of Known Vulnera
 * Method to verify that identified risks will have been addressed before release of Supplied Software;<br>`식별된 위험이 공급 소프트웨어의 출시 전에 해결되었는지 확인하는 방법`
 * Method to export information about identified risks to third parties as appropriate.<br>`식별된 위험에 대한 정보를 제3자에게 적절하게 내보내는 방법`
 
-* 3.1.5.1: A documented procedure exists for each of the methods identified above.<br>`위에서 식별된 각 방법에 대한 문서화된 절차가 존재한다.`
+* 4.1.5.1: A documented procedure exists for each of the methods identified above.<br>`위에서 식별된 각 방법에 대한 문서화된 절차가 존재한다.`
 
 
-3.3.2 - Security Assurance `3.3.2 - 보안 보증`
+4.3.2 - Security Assurance `4.3.2 - 보안 보증`
 
-* 3.3.2.1: A documented procedure for handling detection and resolution of Known Vulnerabilities for the Open Source Software components of the Supplied Software;<br>`공급 소프트웨어의 오픈소스 소프트웨어 컴포넌트에 대한 알려진 취약점의 탐지 및 해결을 위한 문서화된 절차`
-* 3.3.2.2: For each Open Source Software component a record is maintained of the identified Known Vulnerabilities and action(s) taken (including even if no action was required).<br>`각 오픈소스 소프트웨어 컴포넌트에 대해 식별된 알려진 취약점 및 수행된 조치에 대한 기록을 유지한다(조치가 필요하지 않은 경우도 포함).`
+* 4.3.2.1: A documented procedure for handling detection and resolution of Known Vulnerabilities for the Open Source Software components of the Supplied Software;<br>`공급 소프트웨어의 오픈소스 소프트웨어 컴포넌트에 대한 알려진 취약점의 탐지 및 해결을 위한 문서화된 절차`
+* 4.3.2.2: For each Open Source Software component a record is maintained of the identified Known Vulnerabilities and action(s) taken (including even if no action was required).<br>`각 오픈소스 소프트웨어 컴포넌트에 대해 식별된 알려진 취약점 및 수행된 조치에 대한 기록을 유지한다(조치가 필요하지 않은 경우도 포함).`
 
 {{% /alert %}}
 
@@ -363,8 +381,8 @@ IT 담당은 새로운 보안 취약점을 모니터링하는 시스템을 구�
 
 IT 담당은 알려진 취약점 및 새로 발견된 취약점을 모니터링하는 시스템을 구축하여 운영합니다. 이 시스템은 다음과 같은 기능을 수행합니다:
 
-- [National Vulnerability Database (NVD)](https://nvd.nist.gov/)와 같은 공개 취약점 데이터베이스에서 새로운 보안 취약점 정보를 주기적으로 수집합니다.
-- 알려진 취약점 또는 새로 발견된 취약점을 갖고 있는 오픈소스 소프트웨어 컴포넌트가 이미 출시된 공급 소프트웨어에 사용된 경우, 해당 공급 소프트웨어의 사업 부서 담당자에게 알림을 보냅니다. 
+- 복수의 공개 취약점 데이터베이스([NVD](https://nvd.nist.gov/) · [OSV.dev](https://osv.dev/) · [GitHub Advisories](https://github.com/advisories) · [KISA KNVD](https://knvd.krcert.or.kr/))에서 새로운 보안 취약점 정보를 주기적으로 수집하고, [EPSS](https://www.first.org/epss/)·[CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)로 우선순위를 보강합니다.
+- 알려진 취약점 또는 새로 발견된 취약점이 있는 오픈소스 소프트웨어 컴포넌트가 이미 출시된 공급 소프트웨어에 사용된 경우, 해당 공급 소프트웨어의 사업 부서 담당자에게 알림을 보냅니다. 
 - 알림부터 검토, 조치, 해결 사항이 모두 문서화되어 기록될 수 있도록 [Jira](https://www.atlassian.com/software/jira)와 같은 이슈 추적 시스템을 사용합니다.
 
 ### (2) 취약점 평가 및 대응
@@ -464,7 +482,7 @@ IT 담당은 수정된 오픈소스 고지문과 취약점 관련 정보를 회�
 또한 이 프로세스는 ISO/IEC 18974의 요구사항을 충족시키며, 조직의 오픈소스 보안 보증 프로그램의 효과성을 지속적으로 향상시킬 수 있습니다.
 
 
-=## 3. 외부 문의 대응 프로세스
+## 3. 외부 문의 대응 프로세스
 
 기업이 외부 클레임으로 인해 법적 소송에까지 이르지 않기 위해서는 외부 문의 및 요청에 가능한 한 빠르고 정확하게 대응하는 것이 중요합니다. 이를 위해 기업은 외부 오픈소스 문의에 빠르고 효과적으로 대응할 수 있는 프로세스를 구축해야 합니다.
 
@@ -479,7 +497,7 @@ ISO 표준은 공통적으로 다음과 같이 제3자의 문의에 대응하기
 
 {{% alert title="ISO/IEC 18974 - Security Assurance" color="warning" %}}
 
-* 3.2.1.2: An internal documented procedure exists for responding to third party Known Vulnerability or Newly Discovered Vulnerability inquiries.<br>`제3자에 의한 알려진 취약점 또는 새로 발견된 취약점 문의에 대응하기 위한 내부의 문서화된 절차`
+* 4.2.1.2: An internal documented procedure exists for responding to third party Known Vulnerability or Newly Discovered Vulnerability inquiries.<br>`제3자에 의한 알려진 취약점 또는 새로 발견된 취약점 문의에 대응하기 위한 내부의 문서화된 절차`
 
 {{% /alert %}}
 
@@ -542,7 +560,7 @@ ISO 표준은 공통적으로 다음과 같이 제3자의 문의에 대응하기
 
 ## 4. 오픈소스 기여 프로세스
 
-기업이 외부 오픈소스 프로젝트에 기여를 허용하는 정책을 갖고 있다면, 프로그램 참여자들이 어떤 절차로 외부 프로젝트에 기여할 수 있을지 관리하는 문서화된 절차가 있어야 합니다.
+기업이 외부 오픈소스 프로젝트에 기여를 허용하는 정책이 있다면, 프로그램 참여자들이 어떤 절차로 외부 프로젝트에 기여할 수 있을지 관리하는 문서화된 절차가 있어야 합니다.
 
 ISO/IEC 5230 표준은 다음과 같이 오픈소스 기여를 관리하는 문서화된 절차를 요구합니다.
 
@@ -605,8 +623,8 @@ ISO/IEC 18974 표준은 다음과 같이 프로세스를 주기적으로 검토 
 
 {{% alert title="ISO/IEC 18974 - Security Assurance" color="warning" %}}
 
-* 3.1.2.5: Documented Evidence of periodic reviews and changes made to the process;<br>`프로세스를 주기적으로 검토하고 개선했음을 나타내는 문서화된 증거`
-* 3.1.2.6: Documented verification that these processes are current with company internal best practices and who is assigned to accomplish them.<br>`이러한 프로세스는 회사 내부 모범 사례를 반영하여 항상 현행화되어야 하고, 이를 누가 책임지고 수행해야 하는지를 명시한 문서화된 증거`
+* 4.1.2.5: Documented Evidence of periodic reviews and changes made to the process;<br>`프로세스를 주기적으로 검토하고 개선했음을 나타내는 문서화된 증거`
+* 4.1.2.6: Documented verification that these processes are current with company internal best practices and who is assigned to accomplish them.<br>`이러한 프로세스는 회사 내부 모범 사례를 반영하여 항상 현행화되어야 하고, 이를 누가 책임지고 수행해야 하는지를 명시한 문서화된 증거`
 
 {{% /alert %}}
 
@@ -674,3 +692,22 @@ OSRB는 매년 정기적으로 검토하여 정책과 프로세스를 개선합�
    - 최신 오픈소스 동향 및 기술 변화에 대한 대응력 강화
 
 이러한 프로세스 구축을 통해 기업은 오픈소스 라이선스 컴플라이언스와 보안 보증을 체계적으로 관리하고, 지속적으로 개선할 수 있는 기반을 마련할 수 있습니다. 또한, [OpenChain Project](https://www.openchainproject.org/)와 같은 국제 표준 이니셔티브에 부합하는 프로세스를 갖춤으로써 글로벌 소프트웨어 공급망에서의 신뢰도를 높일 수 있습니다.
+
+{{% alert title="참고" color="info" %}}
+각 프로세스의 실제 적용 예시는 [오픈소스 프로세스 템플릿](https://korea-wg.openchainproject.org/guide/templates/2-process-template/)에서 확인할 수 있습니다.
+{{% /alert %}}
+
+---
+
+> **ISO/IEC 5230 / 18974 준수 가이드** — 이 섹션과 관련된 조항:
+> - [§3.1.5 라이선스 의무](https://korea-wg.openchainproject.org/guide/iso5230_guide/1-program-foundation/5-license-obligations/) — 8가지 사용 사례별 처리 절차
+> - [§3.3.1 SBOM](https://korea-wg.openchainproject.org/guide/iso5230_guide/3-content-review/1-sbom/) — 오픈소스 컴포넌트 기록 절차
+> - [§3.4.1 컴플라이언스 산출물](https://korea-wg.openchainproject.org/guide/iso5230_guide/4-artifacts/1-compliance-artifacts/) — 산출물 보관 기간·버전 관리
+> - [§3.5.1 기여](https://korea-wg.openchainproject.org/guide/iso5230_guide/5-community/1-contributions/) — 기여 승인 절차
+> - [§4.1.5 표준 관행 구현](https://korea-wg.openchainproject.org/guide/iso18974_guide/1-program-foundation/5-standard-practice/) — 8가지 취약점 처리 방법
+> - [§4.3.2 보안 보증](https://korea-wg.openchainproject.org/guide/iso18974_guide/3-content-review/2-security-assurance/) — CVE `탐지 → 평가 → 조치 → 통보 → 모니터링`
+>
+> **AI 사용 시 추가 고려:**
+> - [§7. AI 컴플라이언스](../7-ai-compliance/) — AI 모델·데이터셋·코딩 도구 프로세스
+> - [ISO/IEC 42001 §8.5 AI 생애주기](https://korea-wg.openchainproject.org/guide/iso42001_guide/4-operation/1-oss-in-ai/) — 단계별 OSS 검토
+> - [§8.8 AI 공급망 검증](https://korea-wg.openchainproject.org/guide/iso42001_guide/4-operation/3-supply-chain/) — 외부 AI 모델 조달 프로세스 + 모델 공급망 공격 방어
