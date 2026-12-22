@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "hugo-extended": "0.166.0",
-    "sass-embedded": "1.109.0"
+    "sass-embedded": "2.2.0"
   },
   "optionalDependencies": {
     "npm-check-updates": "^23.1.1"
