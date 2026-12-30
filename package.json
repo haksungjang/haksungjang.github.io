@@ -46,7 +46,7 @@
   },
   "overrides": {
     "adm-zip": "^0.6.1",
-    "tar": "^8.1.8"
+    "tar": "^8.2.3"
   },
   "private": true,
   "prettier": {
