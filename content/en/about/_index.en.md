@@ -15,7 +15,9 @@ menu:
 - [Linux Foundation Evangelist](https://www.linuxfoundation.org/korea-evangelist-program) (since December 2026)
 - [OpenChain Ambassador](https://openchainproject.org/openchain-ambassadors) (since September 2025)
 
-From 2019 to 2026 I chaired the [OpenChain Korea Work Group](https://openchain-project.github.io/OpenChain-KWG/), a forum where Korean companies share their open source management experience.
+## Previous roles
+
+- Chair, [OpenChain Korea Work Group](https://openchain-project.github.io/OpenChain-KWG/) (2019 to 2026)
 
 ## Tools I build
 
