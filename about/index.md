@@ -14,7 +14,7 @@ Site [llms.txt](/llms.txt)
 - [Linux Foundation Evangelist](https://www.linuxfoundation.org/korea-evangelist-program) (2026년 12월부터)
 - [OpenChain Ambassador](https://openchainproject.org/openchain-ambassadors) (2025년 9월부터)
 
-2019년부터 [OpenChain Korea Work Group](https://openchain-project.github.io/OpenChain-KWG/) 운영에 참여하며 한국 기업들이 오픈소스 관리 경험을 나누는 자리를 만들어 왔습니다.
+2019년부터 2026년까지 [OpenChain Korea Work Group](https://openchain-project.github.io/OpenChain-KWG/) Chair를 맡아, 한국 기업들이 오픈소스 관리 경험을 나누는 자리를 만들어 왔습니다.
 
 ## 만들고 있는 도구
 
