@@ -23,7 +23,7 @@ Site [llms.txt](/llms.txt)
 ## 수상
 
 - 2021년 저작권기술 어워드 세계지식재산기구(WIPO)상
-- 2021년 소프트웨어 산업 보호 대상 [과학기술정보통신부 장관상](https://news.sktelecom.com/172875)
+- 2021년 소프트웨어 산업 보호 대상 [과학기술정보통신부 장관상](https://news.sktelecom.com/172875) ([디지털타임스 기사](https://www.dt.co.kr/article/11419153))
 - 2020년 공개SW 산업발전 유공자 [과학기술정보통신부 장관 표창](https://openchain-project.github.io/OpenChain-KWG/meeting/2020/8th/)
 
 ## 만들고 있는 도구

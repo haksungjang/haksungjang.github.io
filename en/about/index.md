@@ -23,7 +23,7 @@ Site [llms.txt](/en/llms.txt)
 ## Awards
 
 - 2021: World Intellectual Property Organization (WIPO) Award, Copyright Technology Awards, Korea
-- 2021: [Minister of Science and ICT Award](https://news.sktelecom.com/172875), Software Industry Protection Awards, Korea
+- 2021: [Minister of Science and ICT Award](https://news.sktelecom.com/172875), Software Industry Protection Awards, Korea ([Digital Times article](https://www.dt.co.kr/article/11419153))
 - 2020: [Minister of Science and ICT Commendation](https://openchain-project.github.io/OpenChain-KWG/meeting/2020/8th/) for contribution to the open source software industry, Korea
 
 ## Tools I build
