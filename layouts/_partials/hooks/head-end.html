@@ -30,24 +30,34 @@
 {{- end }}
 {{- end }}
 
+{{- $awards := slice
+  "World Intellectual Property Organization (WIPO) Award, Copyright Technology Awards, Korea (2021)"
+  "Minister of Science and ICT Award, Software Industry Protection Awards, Korea (2021)"
+  "Minister of Science and ICT Commendation for contribution to the open source software industry, Korea (2020)" -}}
+{{- if eq site.Language.Name "ko" }}{{ $awards = slice
+  "저작권기술 어워드 세계지식재산기구(WIPO)상 (2021)"
+  "소프트웨어 산업 보호 대상 과학기술정보통신부 장관상 (2021)"
+  "공개SW 산업발전 유공자 과학기술정보통신부 장관 표창 (2020)" }}{{ end -}}
 {{- $person := dict
   "@type" "Person"
+  "@id" "https://haksungjang.github.io/#person"
   "name" "장학성"
-  "alternateName" "Haksung Jang"
+  "alternateName" (slice "Haksung Jang" "Jang Haksung")
   "url" site.Home.Permalink
   "jobTitle" "Open Source Program Manager"
   "worksFor" (dict "@type" "Organization" "name" "SK telecom")
-  "description" "Open Source Program Manager at SK telecom, Linux Foundation Evangelist, OpenChain Ambassador"
+  "description" "Open Source Program Manager at SK telecom, Linux Foundation Evangelist, OpenChain Ambassador, OWASP BomLens Project Leader"
+  "award" $awards
   "knowsAbout" (slice "Software supply chain security" "SBOM" "Open source compliance")
   "memberOf" (slice
     (dict "@type" "Organization" "name" "The Linux Foundation" "url" "https://www.linuxfoundation.org/korea-evangelist-program")
-    (dict "@type" "Organization" "name" "OpenChain Project" "url" "https://openchainproject.org/openchain-ambassadors"))
+    (dict "@type" "Organization" "name" "OpenChain Project" "url" "https://openchainproject.org/openchain-ambassadors")
+    (dict "@type" "Organization" "name" "OWASP BomLens" "url" "https://owasp.org/www-project-bomlens/"))
   "sameAs" (slice
     "https://github.com/haksungjang"
-    "https://linkedin.com/in/haksung"
+    "https://www.linkedin.com/in/haksung"
     "https://twitter.com/haksungjang"
-    "https://www.facebook.com/haksung.jang"
-    "https://sktelecom.github.io/bomlens/")
+    "https://www.facebook.com/haksung.jang")
 -}}
 
 {{- if .IsHome }}
@@ -61,6 +71,15 @@
   "author" $person
   | jsonify | safeJS }}</script>
 <script type="application/ld+json">{{ merge $person (dict "@context" "https://schema.org") | jsonify | safeJS }}</script>
+{{- else if and .IsSection (eq .Section "about") }}
+<script type="application/ld+json">{{ dict
+  "@context" "https://schema.org"
+  "@type" "ProfilePage"
+  "name" .Title
+  "url" .Permalink
+  "inLanguage" site.Language.Locale
+  "mainEntity" $person
+  | jsonify | safeJS }}</script>
 {{- else if or .IsPage (and .IsSection .Params.date) }}
 {{- /* blog 글은 BlogPosting, docs·research 등 나머지 글은 TechArticle.
    research 보고서는 페이지 번들(_index.md)이라 섹션 페이지로 잡히므로, date가 있는 섹션도 글로 본다. */ -}}
